@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600;1,700&family=Cinzel:wght@500;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1398px;overflow:hidden}
+@page{size:letter;margin:0}
+html,body{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.c{position:relative;width:1080px;height:1398px;overflow:hidden;padding:0 60px;
+ background:radial-gradient(900px 700px at 95% 0%,#F3E3EC 0%,rgba(243,227,236,0) 60%),
+            radial-gradient(800px 700px at 0% 100%,#F6E4DC 0%,rgba(246,228,220,0) 60%),#FBF6F3;
+ font-family:Poppins,sans-serif;color:#3E1640}
+.serie{position:absolute;top:62px;left:60px;font-family:Cinzel;font-weight:500;font-size:20px;letter-spacing:.3em;color:#B06F66}
+.serie:after{content:"";display:inline-block;width:50px;height:2px;background:#C2806F;vertical-align:middle;margin-left:18px}
+.pin{position:absolute;top:50px;right:60px;transform:rotate(6deg);background:linear-gradient(135deg,#6A2A68,#3E1640);
+ color:#fff;font-weight:600;font-size:22px;padding:10px 22px;border-radius:30px;box-shadow:0 8px 20px rgba(62,22,64,.25)}
+h1{position:absolute;top:96px;left:60px;font-family:'Cormorant Garamond';font-weight:700;font-size:84px;line-height:.98;
+ background:linear-gradient(180deg,#6A2A68,#3E1640);-webkit-background-clip:text;color:transparent}
+h1 em{font-style:italic;background:linear-gradient(180deg,#C98A78,#A9645B);-webkit-background-clip:text;color:transparent}
+.sub{position:absolute;top:272px;left:60px;font-size:27px;font-weight:500;color:#4A2148}
+.sub b{color:#B06F66;font-weight:600}
+
+/* plato */
+.plato{position:absolute;top:330px;left:56px;width:300px;height:300px}
+.leg{position:absolute;top:340px;left:390px;right:60px}
+.leg h3,.card h3{font-family:Cinzel;font-weight:700;font-size:21px;letter-spacing:.16em;color:#6A2A68;margin-bottom:12px}
+.li{display:flex;align-items:flex-start;gap:14px;margin-bottom:12px}
+.dot{flex:none;width:54px;height:34px;border-radius:20px;color:#fff;font-weight:700;font-size:20px;display:flex;align-items:center;justify-content:center}
+.li p{font-size:20px;line-height:1.3;color:#4A2148}
+.li p b{font-weight:600;color:#3E1640}
+.dato{margin-top:2px;background:#fff;border-radius:22px;padding:14px 20px;box-shadow:0 10px 26px rgba(62,22,64,.10);
+ border-left:6px solid #C2806F;font-size:20px;line-height:1.35;color:#4A2148}
+.dato b{display:block;font-family:'Cormorant Garamond';font-style:italic;font-weight:700;font-size:38px;color:#B06F66;line-height:1;margin-bottom:2px}
+
+/* tarjetas */
+.cards{position:absolute;top:660px;left:60px;right:60px;display:flex;gap:24px}
+.card{flex:1;background:#fff;border-radius:28px;padding:22px 24px 10px;box-shadow:0 14px 34px rgba(62,22,64,.10)}
+.card.m{background:linear-gradient(160deg,#4E1D4D,#3E1640)}
+.card.m h3{color:#E7B3A4}
+.it{display:flex;gap:12px;align-items:center;margin-bottom:9px;font-size:19.5px;line-height:1.25;color:#4A2148}
+.card.m .it{color:#F3E6EE}
+.it i{font-style:normal;font-size:28px;width:38px;text-align:center;flex:none}
+.it b{font-weight:600}
+.card.m .it b{color:#fff}
+.tit{display:flex;justify-content:space-between;align-items:baseline}
+.tit span{font-size:17px;color:#B06F66;font-weight:500}
+.card.m .tit span{color:#D9B3C9}
+
+/* sal */
+.sal{position:absolute;top:1040px;left:60px;right:60px;display:flex;gap:24px;align-items:stretch}
+.s1{flex:none;width:430px;border:3px dashed #C2806F;border-radius:26px;padding:14px 20px;display:flex;align-items:center;gap:14px;background:rgba(255,255,255,.6)}
+.s1 .big{font-family:'Cormorant Garamond';font-weight:700;font-size:64px;line-height:.9;color:#6A2A68}
+.s1 p{font-size:19px;line-height:1.3;color:#4A2148}
+.s1 p b{color:#B06F66}
+.s2{flex:1;border-radius:26px;padding:14px 22px;background:#F3E3EC}
+.s2 h4{font-family:'Cormorant Garamond';font-style:italic;font-weight:700;font-size:32px;color:#B06F66;line-height:1.05}
+.s2 p{font-size:19px;color:#4A2148;margin-top:4px;line-height:1.35}
+
+/* pie */
+.pie{position:absolute;top:1214px;left:60px;right:60px;display:flex;align-items:center;gap:20px}
+.foto{flex:none;width:108px;height:108px;border-radius:50%;object-fit:cover;border:5px solid #fff;box-shadow:0 0 0 2px #C2806F,0 10px 20px rgba(62,22,64,.2)}
+.firma{flex:none}
+.firma .n{font-family:Cinzel;font-weight:700;font-size:21px;letter-spacing:.22em;color:#6A2A68}
+.firma .l{font-family:'Cormorant Garamond';font-style:italic;font-weight:600;font-size:26px;color:#B06F66}
+.nota{flex:1;font-size:16px;line-height:1.4;color:#7A5A77;border-left:2px solid #E3CBD5;padding-left:18px}
+/* consejos */
+.tips{position:absolute;top:1008px;left:60px;right:60px;display:flex;gap:16px}
+.tip{flex:1;background:#F3E3EC;border-radius:24px;padding:14px 12px 12px;text-align:center}
+.tip.o{background:#fff;border:3px dashed #C2806F}
+.tip .ic{font-size:30px;line-height:1}
+.tip .t{font-family:'Cormorant Garamond';font-style:italic;font-weight:700;font-size:27px;color:#6A2A68;line-height:1.02;margin:6px 0 4px;white-space:nowrap}
+.tip p{font-size:16px;line-height:1.3;color:#4A2148}
+.tip p b{color:#B06F66}
+.serie2{position:absolute;top:44px;left:60px}
+/* impresión: colores sólidos (el degradado recortado al texto falla en PDF) */
+h1{background:none!important;-webkit-background-clip:border-box!important;color:#4E1D4D!important}
+h1 em{background:none!important;-webkit-background-clip:border-box!important;color:#B06F66!important}
+</style></head><body><div class="c">
+
+<div class="serie">Sin miedo y con ciencia</div>
+<div class="pin">Pégala en tu nevera 🧲</div>
+<h1>Un plato que cuida<br>tu <em>azúcar</em> y tu <em>tensión</em></h1>
+<div class="sub">Guía sencilla si tienes <b>diabetes e hipertensión</b></div>
+
+<svg class="plato" viewBox="0 0 330 330">
+  <defs>
+    <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8FB56B"/><stop offset="1" stop-color="#6E9A4E"/></linearGradient>
+    <linearGradient id="g2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#C98A78"/><stop offset="1" stop-color="#A9645B"/></linearGradient>
+    <linearGradient id="g3" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8A3F86"/><stop offset="1" stop-color="#5A2258"/></linearGradient>
+  </defs>
+  <circle cx="165" cy="165" r="160" fill="#fff" stroke="#E8D6E0" stroke-width="4"/>
+  <circle cx="165" cy="165" r="140" fill="none" stroke="#F1E6EC" stroke-width="2"/>
+  <path d="M165 165 L165 37 A128 128 0 0 0 165 293 Z" fill="url(#g1)"/>
+  <path d="M168 162 L168 37 A125 125 0 0 1 293 162 Z" fill="url(#g2)"/>
+  <path d="M168 168 L293 168 A125 125 0 0 1 168 293 Z" fill="url(#g3)"/>
+  <text x="102" y="160" text-anchor="middle" font-size="44">🥗</text>
+  <text x="102" y="210" text-anchor="middle" font-family="Poppins" font-weight="700" font-size="26" fill="#fff">½</text>
+  <text x="222" y="118" text-anchor="middle" font-size="34">🍗</text>
+  <text x="222" y="150" text-anchor="middle" font-family="Poppins" font-weight="700" font-size="22" fill="#fff">¼</text>
+  <text x="222" y="222" text-anchor="middle" font-size="34">🫓</text>
+  <text x="222" y="254" text-anchor="middle" font-family="Poppins" font-weight="700" font-size="22" fill="#fff">¼</text>
+</svg>
+
+<div class="leg">
+  <h3>Así se arma tu plato</h3>
+  <div class="li"><div class="dot" style="background:#7DA75C">½</div><p><b>Vegetales:</b> ensalada, brócoli, vainitas</p></div>
+  <div class="li"><div class="dot" style="background:#B8766A">¼</div><p><b>Proteína:</b> pescado, pollo, huevo, caraotas</p></div>
+  <div class="li"><div class="dot" style="background:#6A2A68">¼</div><p><b>Solo un carbohidrato:</b> arepa <i>o</i> arroz <i>o</i> plátano</p></div>
+  <div class="dato"><b>bajar solo 5 % de tu peso</b>ya mejora el azúcar y la tensión (si pesas 80 kg, son 4 kg)*</div>
+</div>
+
+<div class="cards">
+  <div class="card">
+    <div class="tit"><h3>Más en tu mesa</h3><span>cada día</span></div>
+    <div class="it"><i>🥦</i><span><b>Verduras</b> en almuerzo y cena</span></div>
+    <div class="it"><i>🫘</i><span><b>Caraotas</b>, lentejas, quinchonchos</span></div>
+    <div class="it"><i>🍐</i><span><b>Fruta entera</b>, una porción a la vez</span></div>
+    <div class="it"><i>🥑</i><span><b>Aguacate</b> y frutos secos sin sal</span></div>
+    <div class="it"><i>🌾</i><span><b>Avena</b> y harinas integrales</span></div>
+    <div class="it"><i>💧</i><span><b>Agua</b> o café y té sin azúcar</span></div>
+  </div>
+  <div class="card m">
+    <div class="tit"><h3>Solo de vez en cuando</h3></div>
+    <div class="it"><i>🧃</i><span><b>Jugos</b>, aunque sean naturales</span></div>
+    <div class="it"><i>🥤</i><span><b>Refrescos</b>, malta y papelón</span></div>
+    <div class="it"><i>🥐</i><span><b>Pan dulce</b>, cachitos y galletas</span></div>
+    <div class="it"><i>🥓</i><span><b>Embutidos</b> y queso duro</span></div>
+    <div class="it"><i>🥫</i><span><b>Cubitos</b>, sopas de sobre, enlatados</span></div>
+    <div class="it"><i>🍺</i><span><b>Alcohol</b> y comida rápida</span></div>
+  </div>
+</div>
+
+<div class="tips">
+  <div class="tip"><div class="ic">🍽️</div><div class="t">Un solo carbo</div><p>no juntes <b>arroz, plátano y yuca</b> en un plato</p></div>
+  <div class="tip"><div class="ic">🥗</div><div class="t">Ensalada primero</div><p>y el carbohidrato <b>de último</b>: el azúcar sube menos</p></div>
+  <div class="tip"><div class="ic">🚶‍♀️</div><div class="t">Camina 10 min</div><p>después de comer: <b>ayuda a bajar</b> el azúcar</p></div>
+  <div class="tip o"><div class="ic">🧂</div><div class="t">Máx. 5 g de sal</div><p>al día ≈ <b>1 cucharadita</b>, sumando todo</p></div>
+</div>
+
+<div class="pie">
+  <img class="foto" src="foto.png">
+  <div class="firma"><div class="n">DRA. JAHZEEL VALERO</div><div class="l">Cardióloga · @drajahzeelvalero</div></div>
+  <div class="nota">*Estudio Look AHEAD (Diabetes Care, 2011). Si usas insulina o pastillas para el azúcar, no te saltes comidas. Si tienes enfermedad renal, pregunta antes de comer más potasio. Esto acompaña tu tratamiento, no lo sustituye.</div>
+</div>
+
+</div></body></html>
