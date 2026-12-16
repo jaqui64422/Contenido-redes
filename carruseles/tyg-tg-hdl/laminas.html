@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600;1,700&family=Cinzel:wght@500;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#ddd;font-family:Poppins,sans-serif;color:#3E1640}
+.s{position:relative;width:1080px;height:1350px;overflow:hidden;margin-bottom:20px;
+ background:radial-gradient(900px 700px at 90% 5%,#F3E3EC 0%,rgba(243,227,236,0) 60%),
+            radial-gradient(800px 700px at 0% 100%,#F6E4DC 0%,rgba(246,228,220,0) 60%),#FBF6F3}
+.serie{position:absolute;top:78px;left:90px;font-family:Cinzel;font-weight:500;font-size:22px;letter-spacing:.3em;color:#B06F66}
+.serie:before{content:"";display:inline-block;width:46px;height:2px;background:#C2806F;vertical-align:middle;margin-right:18px}
+.pill{position:absolute;top:64px;right:80px;background:linear-gradient(135deg,#6A2A68,#3E1640);color:#fff;font-weight:600;font-size:24px;padding:10px 24px;border-radius:30px}
+.pie{position:absolute;bottom:58px;left:0;right:0;text-align:center;font-family:Cinzel;font-weight:500;font-size:20px;letter-spacing:.35em;color:#6A2A68}
+.next{position:absolute;bottom:50px;right:80px;width:62px;height:62px;border-radius:50%;background:#fff;box-shadow:0 8px 20px rgba(62,22,64,.15);display:flex;align-items:center;justify-content:center}
+h1,h2{font-family:'Cormorant Garamond';font-weight:700;line-height:.98;
+ background:linear-gradient(180deg,#6A2A68,#3E1640);-webkit-background-clip:text;color:transparent}
+h1 em,h2 em{font-style:italic;background:linear-gradient(180deg,#C98A78,#A9645B);-webkit-background-clip:text;color:transparent}
+h2{position:absolute;top:150px;left:90px;right:90px;font-size:96px}
+.lead{font-size:36px;line-height:1.42;color:#4A2148}
+.lead b{font-weight:600;color:#B06F66}
+.card{background:#fff;border-radius:34px;box-shadow:0 18px 44px rgba(62,22,64,.10),inset 0 0 0 2px #F0E2EA}
+.dark{background:linear-gradient(150deg,#6A2A68,#3E1640);color:#fff;border-radius:34px;box-shadow:0 20px 44px rgba(62,22,64,.28)}
+.note{font-family:'Cormorant Garamond';font-style:italic;font-weight:600;font-size:36px;color:#B06F66}
+.ico{width:84px;height:84px;flex:none;border-radius:50%;background:#F5E7EE;display:flex;align-items:center;justify-content:center;font-size:42px}
+.row{display:flex;align-items:center;gap:30px}
+.foto{position:absolute;filter:drop-shadow(0 18px 30px rgba(62,22,64,.22))}
+.sticker{position:absolute;background:linear-gradient(135deg,#C98A78,#A9645B);color:#fff;font-weight:600;font-size:28px;padding:14px 28px;border-radius:40px;box-shadow:0 10px 24px rgba(62,22,64,.25)}
+.badge{position:absolute;border:3px dashed #C2806F;color:#B06F66;font-family:'Cormorant Garamond';font-style:italic;font-weight:700;font-size:44px;padding:6px 30px;border-radius:50px;background:rgba(255,255,255,.75)}
+.mark{background:linear-gradient(180deg,transparent 55%,#F2D9CF 55%);padding:0 6px}
+</style></head><body>
+
+<!-- 1 PORTADA -->
+<div class="s" id="s1">
+ <div class="serie">Sin miedo y con ciencia</div>
+ <div class="pill">1/10</div>
+ <h1 style="position:absolute;top:150px;left:90px;right:80px;font-size:132px">Tu glicemia<br>salió <em>normal…</em></h1>
+ <div style="position:absolute;top:440px;left:90px;right:80px;font-family:'Cormorant Garamond';font-weight:700;font-size:70px;line-height:1.05;color:#4A2148">pero hay un número<br>que <span class="mark" style="color:#A9645B;font-style:italic">avisa antes</span></div>
+ <div class="lead" style="position:absolute;top:625px;left:90px">Y lo calculas con <b>tu examen de rutina</b></div>
+
+ <div class="card" style="position:absolute;top:735px;left:90px;width:500px;padding:30px 36px;transform:rotate(-3deg)">
+  <div style="font-family:Cinzel;font-size:22px;letter-spacing:.2em;color:#9C7A93;margin-bottom:20px">RESULTADOS · AYUNAS</div>
+  <div style="display:flex;justify-content:space-between;font-size:30px;padding:8px 0;border-bottom:2px dashed #EEDDE6"><span>Glicemia</span><b style="color:#5E9C7A">92 ✓</b></div>
+  <div style="display:flex;justify-content:space-between;font-size:30px;padding:8px 0;border-bottom:2px dashed #EEDDE6"><span>Triglicéridos</span><b>180</b></div>
+  <div style="display:flex;justify-content:space-between;font-size:30px;padding:8px 0;border-bottom:2px dashed #EEDDE6"><span>HDL</span><b>40</b></div>
+  <div style="display:flex;justify-content:space-between;align-items:center;font-size:30px;margin-top:18px;padding:14px 20px;border-radius:18px;background:#F5E7EE;border:3px solid #C2806F"><span style="font-weight:600;color:#6A2A68">TG ÷ HDL</span><b style="font-size:44px;color:#A9645B">?</b></div>
+ </div>
+ <div class="sticker" style="top:700px;left:420px;transform:rotate(7deg)">Ten tu examen a la mano 🧾</div>
+
+ <img class="foto" src="foto.png" style="top:820px;right:60px;width:340px;height:340px">
+ <svg style="position:absolute;top:1120px;left:600px" width="180" height="70" viewBox="0 0 180 70"><path d="M5 50 C 60 62, 120 50, 165 18" fill="none" stroke="#C2806F" stroke-width="5" stroke-dasharray="4 13" stroke-linecap="round"/><path d="M142 14 L170 14 L160 40" fill="none" stroke="#C2806F" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+ <div class="badge" style="top:1170px;left:330px;transform:rotate(-4deg);font-size:40px">Desliza y te explico</div>
+ <div class="pie">DRA. JAHZEEL VALERO · CARDIÓLOGA</div>
+</div>
+
+<!-- 2 -->
+<div class="s" id="s2">
+ <div class="serie">Primero lo primero</div><div class="pill">2/10</div>
+ <h2>¿Qué es la <em>resistencia a la insulina?</em></h2>
+ <div style="position:absolute;top:480px;left:90px;right:90px;display:flex;flex-direction:column;gap:36px">
+  <div class="card row" style="padding:48px 42px"><div class="ico">🔑</div><div class="lead">La insulina es <b>la llave</b> que mete el azúcar en tus células.</div></div>
+  <div class="card row" style="padding:48px 42px"><div class="ico">🔒</div><div class="lead">Cuando la cerradura se pone dura, el cuerpo fabrica <b>más llaves</b>.</div></div>
+  <div class="dark row" style="padding:48px 42px"><div class="ico" style="background:rgba(255,255,255,.15)">💪</div><div class="lead" style="color:#fff">Por un tiempo la glicemia sigue normal… porque tu páncreas está <b style="color:#F0B9A6">trabajando doble</b>.</div></div>
+ </div>
+ <div class="pie">DRA. JAHZEEL VALERO · CARDIÓLOGA</div>
+</div>
+
+<!-- 3 -->
+<div class="s" id="s3">
+ <div class="serie">Tu corazón</div><div class="pill">3/10</div>
+ <h2>¿Y eso qué tiene que ver con mi <em>corazón?</em></h2>
+ <div class="lead" style="position:absolute;top:470px;left:90px;right:90px">Con los años, se asocia con:</div>
+ <div style="position:absolute;top:550px;left:90px;right:90px;display:grid;grid-template-columns:1fr 1fr;gap:24px">
+  <div class="card row" style="padding:30px 32px;gap:22px"><div class="ico" style="width:70px;height:70px;font-size:34px">🩺</div><div style="font-size:32px;font-weight:500">Tensión alta</div></div>
+  <div class="card row" style="padding:30px 32px;gap:22px"><div class="ico" style="width:70px;height:70px;font-size:34px">🧈</div><div style="font-size:32px;font-weight:500">Triglicéridos altos</div></div>
+  <div class="card row" style="padding:30px 32px;gap:22px"><div class="ico" style="width:70px;height:70px;font-size:34px">🫁</div><div style="font-size:32px;font-weight:500">Hígado graso</div></div>
+  <div class="card row" style="padding:30px 32px;gap:22px"><div class="ico" style="width:70px;height:70px;font-size:34px">🩸</div><div style="font-size:32px;font-weight:500">Diabetes</div></div>
+ </div>
+ <div class="dark" style="position:absolute;top:880px;left:90px;right:90px;padding:46px 50px">
+  <div style="font-family:'Cormorant Garamond';font-style:italic;font-weight:700;font-size:56px;color:#F0B9A6;margin-bottom:12px">La buena noticia ✨</div>
+  <div class="lead" style="color:#fff">Es de lo que <b style="color:#F0B9A6">mejor responde</b> a los cambios de hábitos. Detectarlo temprano = <b style="color:#F0B9A6">ventaja</b>.</div>
+ </div>
+ <div class="pie">DRA. JAHZEEL VALERO · CARDIÓLOGA</div>
+</div>
+
+<!-- 4 -->
+<div class="s" id="s4">
+ <div class="serie">Número 1</div><div class="pill">4/10</div>
+ <h2>Solo necesitas <em>una división</em></h2>
+ <div class="dark" style="position:absolute;top:400px;left:90px;right:90px;padding:50px 40px;text-align:center">
+  <div style="font-size:54px;font-weight:600;letter-spacing:-.5px">Triglicéridos <span style="color:#F0B9A6;font-size:70px;vertical-align:-4px">÷</span> HDL</div>
+  <div style="font-size:28px;color:#E7CFE0;margin-top:10px">(el HDL es tu colesterol bueno)</div>
+ </div>
+ <div class="lead" style="position:absolute;top:700px;left:90px">Búscalos en tu examen:</div>
+ <div class="card" style="position:absolute;top:775px;left:90px;right:90px;padding:40px 50px">
+  <div style="display:flex;justify-content:space-between;align-items:center;font-size:36px;padding:16px 0;border-bottom:2px dashed #EEDDE6"><span>Triglicéridos</span><span style="color:#B06F66">_______ mg/dL</span></div>
+  <div style="display:flex;justify-content:space-between;align-items:center;font-size:36px;padding:16px 0"><span>HDL</span><span style="color:#B06F66">_______ mg/dL</span></div>
+ </div>
+ <div class="note" style="position:absolute;top:1110px;left:90px;right:90px;font-size:48px">Divide uno entre el otro. <span style="color:#6A2A68">¡Ya está!</span> 🧮</div>
+ <div class="pie">DRA. JAHZEEL VALERO · CARDIÓLOGA</div>
+</div>
+
+<!-- 5 -->
+<div class="s" id="s5">
+ <div class="serie">Cómo leerlo</div><div class="pill">5/10</div>
+ <h2>¿Cuánto <em>te dio?</em></h2>
+ <div style="position:absolute;top:350px;left:90px;right:90px;display:flex;flex-direction:column;gap:40px">
+  <div class="card row" style="padding:52px 44px;border-left:16px solid #7FAE8E"><div style="font-size:64px;font-weight:700;color:#5E9C7A;width:220px">&lt; 2</div><div><div style="font-size:40px;font-weight:600">Vas bien</div><div style="font-size:28px;color:#7A5D75">Sigue así 💚</div></div></div>
+  <div class="card row" style="padding:52px 44px;border-left:16px solid #E3B566"><div style="font-size:64px;font-weight:700;color:#C9963F;width:220px">2 – 3</div><div><div style="font-size:40px;font-weight:600">Zona de atención</div><div style="font-size:28px;color:#7A5D75">Buen momento para ajustar hábitos</div></div></div>
+  <div class="card row" style="padding:52px 44px;border-left:16px solid #C4566A"><div style="font-size:64px;font-weight:700;color:#B4475C;width:220px">&gt; 3</div><div><div style="font-size:40px;font-weight:600">Coméntalo con tu médico</div><div style="font-size:28px;color:#7A5D75">Puede sugerir resistencia a la insulina</div></div></div>
+ </div>
+ <div class="note" style="position:absolute;top:1130px;left:90px;right:90px;text-align:center">Guía orientativa, no es un diagnóstico.</div>
+ <div class="pie">DRA. JAHZEEL VALERO · CARDIÓLOGA</div>
+</div>
+
+<!-- 6 -->
+<div class="s" id="s6">
+ <div class="serie">Un ejemplo</div><div class="pill">6/10</div>
+ <h2>María, <em>45 años</em></h2>
+ <div class="card row" style="position:absolute;top:310px;left:90px;right:90px;padding:34px 44px;justify-content:space-between">
+  <div style="font-size:36px">Glicemia en ayunas</div><div style="font-size:44px;font-weight:700;color:#5E9C7A">92 ✓ <span style="font-size:28px;font-weight:500">normal</span></div>
+ </div>
+ <div style="position:absolute;top:500px;left:90px;right:90px;border-radius:40px;background:#2B0F2E;padding:46px 50px;box-shadow:0 24px 50px rgba(62,22,64,.25),inset 0 0 0 4px #4B2049">
+  <div style="font-family:Cinzel;font-size:22px;letter-spacing:.2em;color:#D9B3C9">TRIGLICÉRIDOS ÷ HDL</div>
+  <div style="text-align:right;font-size:52px;color:#C9AFC2;margin-top:14px">180 ÷ 40 =</div>
+  <div style="text-align:right;font-size:150px;font-weight:600;color:#E7A894;line-height:1;letter-spacing:-3px">4,5</div>
+ </div>
+ <div class="lead" style="position:absolute;top:900px;left:90px;right:90px">Su glicemia está bien, pero su cociente sugiere que su cuerpo ya está <b>trabajando de más</b> con la insulina.</div>
+ <div class="note" style="position:absolute;top:1150px;left:90px;font-size:30px">Caso ilustrativo</div>
+ <div class="pie">DRA. JAHZEEL VALERO · CARDIÓLOGA</div>
+</div>
+
+<!-- 7 -->
+<div class="s" id="s7">
+ <div class="serie">Número 2</div><div class="pill">7/10</div>
+ <h2 style="top:140px">El <em>índice TyG</em></h2>
+ <div class="sticker" style="top:245px;right:70px;transform:rotate(5deg);font-size:24px;z-index:2">Para los de la calculadora 🧮</div>
+ <div class="dark" style="position:absolute;top:290px;left:90px;right:90px;padding:40px;text-align:center">
+  <div style="font-size:48px;font-weight:600">ln <span style="color:#F0B9A6">(</span>triglicéridos × glucosa<span style="color:#F0B9A6">)</span> ÷ 2</div>
+ </div>
+ <div style="position:absolute;top:470px;left:90px;right:90px;display:flex;flex-direction:column;gap:18px">
+  <div class="card row" style="padding:24px 34px;gap:24px"><div class="ico" style="width:60px;height:60px;font-size:28px;font-weight:700;color:#6A2A68">1</div><div style="font-size:34px">150 × 95 = <b>14 250</b></div></div>
+  <div class="card row" style="padding:24px 34px;gap:24px"><div class="ico" style="width:60px;height:60px;font-size:28px;font-weight:700;color:#6A2A68">2</div><div style="font-size:34px">Tecla «ln» → <b>9,56</b></div></div>
+  <div class="card row" style="padding:24px 34px;gap:24px"><div class="ico" style="width:60px;height:60px;font-size:28px;font-weight:700;color:#6A2A68">3</div><div style="font-size:34px">÷ 2 = <b style="color:#A9645B;font-size:44px">4,78</b></div></div>
+ </div>
+ <div class="card" style="position:absolute;top:880px;left:90px;right:90px;padding:34px 44px;border:3px solid #C2806F">
+  <div style="font-size:32px;line-height:1.4">En adultos de <b style="color:#6A2A68">Maracaibo</b> 🇻🇪 se estudió un punto de corte de <b style="color:#A9645B;font-size:40px">4,5</b>: por encima, sugiere resistencia a la insulina.</div>
+ </div>
+ <div class="note" style="position:absolute;top:1135px;left:90px;right:90px;font-size:32px">Tip: gira el teléfono en la calculadora para ver la tecla «ln».</div>
+ <div class="pie">DRA. JAHZEEL VALERO · CARDIÓLOGA</div>
+</div>
+
+<!-- 8 -->
+<div class="s" id="s8">
+ <div class="serie">Con calma</div><div class="pill">8/10</div>
+ <h2>Lo que estos números <em>NO son</em></h2>
+ <div style="position:absolute;top:460px;left:90px;right:90px;display:flex;flex-direction:column;gap:24px">
+  <div class="card row" style="padding:32px 40px"><div class="ico" style="background:#F7E1E5;color:#B4475C;font-weight:700">✕</div><div class="lead">No son un <b>diagnóstico</b> de diabetes.</div></div>
+  <div class="card row" style="padding:32px 40px"><div class="ico" style="background:#F7E1E5;color:#B4475C;font-weight:700">✕</div><div class="lead">No significan que tengas una <b>enfermedad del corazón</b>.</div></div>
+  <div class="card row" style="padding:32px 40px"><div class="ico" style="background:#F8EDD6;color:#C9963F;font-weight:700">!</div><div class="lead">Solo valen con examen <b>en ayunas</b> (8–12 h, sin alcohol la noche antes).</div></div>
+  <div class="card row" style="padding:32px 40px"><div class="ico" style="background:#F8EDD6;color:#C9963F;font-weight:700">!</div><div class="lead">Si ya eres diabético, tu médico usa <b>otras herramientas</b>.</div></div>
+ </div>
+ <div class="pie">DRA. JAHZEEL VALERO · CARDIÓLOGA</div>
+</div>
+
+<!-- 9 -->
+<div class="s" id="s9">
+ <div class="serie">La buena noticia</div><div class="pill">9/10</div>
+ <h2>Esto se mueve <em>rápido</em></h2>
+ <div style="position:absolute;top:330px;left:90px;right:90px;display:flex;flex-direction:column;gap:18px">
+  <div class="card row" style="padding:24px 36px;gap:26px"><div class="ico" style="width:72px;height:72px;font-size:36px">🚶‍♀️</div><div style="font-size:33px">Camina 10–15 min <b style="color:#B06F66">después de comer</b></div></div>
+  <div class="card row" style="padding:24px 36px;gap:26px"><div class="ico" style="width:72px;height:72px;font-size:36px">🥤</div><div style="font-size:33px">Menos refrescos, jugos, harinas y alcohol</div></div>
+  <div class="card row" style="padding:24px 36px;gap:26px"><div class="ico" style="width:72px;height:72px;font-size:36px">🏋️‍♀️</div><div style="font-size:33px">Fuerza <b style="color:#B06F66">2 veces por semana</b></div></div>
+  <div class="card row" style="padding:24px 36px;gap:26px"><div class="ico" style="width:72px;height:72px;font-size:36px">😴</div><div style="font-size:33px">Duerme bien</div></div>
+  <div class="card row" style="padding:24px 36px;gap:26px"><div class="ico" style="width:72px;height:72px;font-size:36px">📏</div><div style="font-size:33px">Baja un poquito de cintura</div></div>
+ </div>
+ <div class="dark" style="position:absolute;top:1035px;left:90px;right:90px;padding:32px 44px">
+  <div class="lead" style="color:#fff;font-size:34px">Los triglicéridos pueden mejorar <b style="color:#F0B9A6">en semanas</b>. Repite tu examen en <b style="color:#F0B9A6">3 meses</b> y compara.</div>
+ </div>
+ <div class="pie">DRA. JAHZEEL VALERO · CARDIÓLOGA</div>
+</div>
+
+<!-- 10 -->
+<div class="s" id="s10">
+ <div class="serie">Tu turno</div><div class="pill">10/10</div>
+ <h1 style="position:absolute;top:150px;left:90px;right:90px;font-size:130px">¿Calculaste<br><em>el tuyo?</em></h1>
+ <div class="dark" style="position:absolute;top:470px;left:90px;width:560px;padding:40px 44px">
+  <div style="font-size:40px;font-weight:600;line-height:1.3">Escríbeme tu número en los comentarios 👇</div>
+ </div>
+ <img class="foto" src="foto.png" style="top:430px;right:50px;width:330px;height:330px">
+ <div style="position:absolute;top:800px;left:90px;right:90px;display:flex;flex-direction:column;gap:22px">
+  <div class="card row" style="padding:28px 38px"><div class="ico">📌</div><div class="lead"><b>Guárdalo</b> para tu próximo examen</div></div>
+  <div class="card row" style="padding:28px 38px"><div class="ico">📤</div><div class="lead"><b>Envíaselo</b> a quien siempre dice «mis exámenes salieron bien»</div></div>
+ </div>
+ <div class="pie">DRA. JAHZEEL VALERO · CARDIÓLOGA<div style="font-family:'Cormorant Garamond';font-style:italic;font-weight:600;font-size:32px;letter-spacing:.02em;color:#B06F66;margin-top:6px">Sin miedo y con ciencia</div></div>
+</div>
+
+</body></html>
