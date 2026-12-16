@@ -1,10 +1,10 @@
-# Carrusel «Tu glucosa está normal… pero estos números pueden avisar si tu metabolismo falla»
+# Carrusel «Tu glucosa está normal… pero estos números pueden avisar si tu metabolismo necesita ayuda»
 
 Serie: «Sin miedo y con ciencia» · 10 láminas · Base científica: `investigacion/indice-tyg-y-tg-hdl.md`
 
 ## Opciones de título gancho
 
-1. **Tu glucosa está normal… pero estos números pueden avisar si tu metabolismo falla** ← elegido (16 dic.)
+1. **Tu glucosa está normal… pero estos números pueden avisar si tu metabolismo necesita ayuda** ← elegido (16 dic.)
 1a. Tu glicemia salió normal… pero este número puede avisar
 1b. Tu glicemia salió normal… pero hay un número que avisa antes
 2. Tu examen de rutina esconde 2 números que casi nadie calcula
@@ -14,7 +14,7 @@ Serie: «Sin miedo y con ciencia» · 10 láminas · Base científica: `investig
 ---
 
 ## Lámina 1 · Portada
-- **Título:** Tu glucosa está normal… pero estos números **pueden avisar** si tu metabolismo falla
+- **Título:** Tu glucosa está normal… pero estos números **pueden avisar** si tu metabolismo necesita ayuda
 - **Subtítulo:** Desliza para conocer los índices TyG y TG/HDL 🩺
 - **Sticker inclinado:** Ten tu examen a la mano
 - **Insignia:** Lo que reviso en consulta
