@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,700;1,600;1,700&family=Cinzel:wght@500;700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1920px;overflow:hidden}
+.c{position:relative;width:1080px;height:1920px;overflow:hidden;
+ background:radial-gradient(1100px 900px at 85% 8%,#F3E3EC 0%,rgba(243,227,236,0) 60%),
+            radial-gradient(900px 800px at 0% 95%,#F6E4DC 0%,rgba(246,228,220,0) 60%),#FBF6F3;
+ font-family:Poppins,sans-serif;color:#3E1640}
+.serie{position:absolute;top:270px;left:50%;transform:translateX(-50%);
+ font-family:Cinzel;font-weight:500;font-size:26px;letter-spacing:.32em;color:#B06F66;white-space:nowrap}
+.serie:before,.serie:after{content:"";display:inline-block;width:60px;height:2px;background:#C2806F;vertical-align:middle;margin:0 22px}
+h1{position:absolute;top:340px;left:0;right:0;text-align:center;
+ font-family:'Cormorant Garamond';font-weight:700;font-size:162px;line-height:.92;
+ background:linear-gradient(180deg,#6A2A68,#3E1640);-webkit-background-clip:text;color:transparent}
+h1 em{font-style:italic;background:linear-gradient(180deg,#C98A78,#A9645B);-webkit-background-clip:text;color:transparent}
+.sub{position:absolute;top:690px;left:0;right:0;text-align:center;font-size:42px;font-weight:500;line-height:1.3;color:#4A2148}
+.sub b{font-weight:600;color:#B06F66}
+.sticker{position:absolute;top:840px;right:90px;transform:rotate(6deg);z-index:3;
+ background:linear-gradient(135deg,#6A2A68,#3E1640);color:#fff;font-weight:600;font-size:26px;
+ padding:14px 26px;border-radius:40px;box-shadow:0 10px 24px rgba(62,22,64,.28)}
+/* calculadora */
+.calc{position:absolute;top:880px;left:120px;width:470px;height:640px;border-radius:56px;transform:rotate(-4deg);
+ background:linear-gradient(160deg,#FFFFFF,#F1E6EC);box-shadow:0 30px 60px rgba(62,22,64,.18),inset 0 0 0 3px #E8D6E0}
+.screen{position:absolute;top:44px;left:40px;right:40px;height:220px;border-radius:28px;background:#2B0F2E;box-shadow:inset 0 0 0 4px #4B2049}
+.lab{position:absolute;top:26px;left:30px;font-family:Cinzel;font-size:20px;letter-spacing:.18em;color:#D9B3C9}
+.op{position:absolute;top:64px;right:32px;font-size:42px;color:#C9AFC2}
+.res{position:absolute;bottom:14px;right:32px;font-size:96px;font-weight:600;color:#E7A894;line-height:1}
+.keys{position:absolute;top:296px;left:40px;right:40px;display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.k{height:62px;border-radius:18px;background:#fff;box-shadow:0 4px 10px rgba(62,22,64,.10),inset 0 0 0 2px #F0E2EA;
+ display:flex;align-items:center;justify-content:center;font-size:28px;font-weight:600;color:#6A2A68}
+.k.o{background:#F5E7EE;color:#A9645B}
+.k.hl{background:linear-gradient(135deg,#C98A78,#A9645B);color:#fff;box-shadow:0 0 0 5px rgba(194,128,111,.3)}
+/* papel del examen */
+.paper{position:absolute;top:960px;left:560px;width:400px;padding:30px 34px;border-radius:28px;background:#fff;transform:rotate(5deg);
+ box-shadow:0 20px 40px rgba(62,22,64,.14),inset 0 0 0 2px #F0E2EA}
+.paper .t{font-family:Cinzel;font-size:18px;letter-spacing:.2em;color:#9C7A93;margin-bottom:12px}
+.paper .r{display:flex;justify-content:space-between;font-size:28px;padding:9px 0;border-bottom:2px dashed #EEDDE6}
+.paper .r:last-child{border:none}
+.paper .r b.h{background:linear-gradient(180deg,transparent 50%,#F2D9CF 50%);padding:0 4px}
+.foto{position:absolute;top:1235px;right:40px;width:420px;height:420px;filter:drop-shadow(0 18px 30px rgba(62,22,64,.22))}
+.flecha{position:absolute;top:1535px;left:480px;z-index:2}
+.badge{position:absolute;top:1590px;left:70px;transform:rotate(-5deg);
+ border:3px dashed #C2806F;color:#B06F66;font-family:'Cormorant Garamond';font-style:italic;font-weight:700;font-size:46px;
+ padding:8px 30px;border-radius:50px;background:rgba(255,255,255,.75)}
+.pie{position:absolute;top:1720px;left:0;right:0;text-align:center;font-family:Cinzel;font-weight:500;font-size:24px;letter-spacing:.35em;color:#6A2A68}
+.pie i{display:block;font-family:'Cormorant Garamond';font-style:italic;font-weight:600;font-size:32px;letter-spacing:.02em;color:#B06F66;margin-top:8px}
+</style></head><body><div class="c">
+
+<div class="serie">Tu examen de rutina</div>
+<div class="sticker">Saca tu examen 🧾</div>
+<h1>¿Ya hiciste<br>esta <em>división?</em></h1>
+<div class="sub">Tu glicemia salió normal…<br><b>pero este número puede avisar</b></div>
+
+<div class="calc">
+ <div class="screen">
+  <div class="lab">TG ÷ HDL</div>
+  <div class="op">180 ÷ 40 =</div>
+  <div class="res">?</div>
+ </div>
+ <div class="keys">
+  <div class="k">7</div><div class="k">8</div><div class="k">9</div><div class="k o hl">÷</div>
+  <div class="k">4</div><div class="k">5</div><div class="k">6</div><div class="k o">×</div>
+  <div class="k">1</div><div class="k">2</div><div class="k">3</div><div class="k o">−</div>
+  <div class="k">0</div><div class="k">,</div><div class="k o">ln</div><div class="k o">=</div>
+ </div>
+</div>
+
+<div class="paper">
+ <div class="t">MI EXAMEN</div>
+ <div class="r"><span>Glicemia</span><b style="color:#5E9C7A">92 ✓</b></div>
+ <div class="r"><span>Triglicéridos</span><b class="h">180</b></div>
+ <div class="r"><span>HDL</span><b class="h">40</b></div>
+</div>
+
+<img class="foto" src="foto.png">
+<svg class="flecha" width="200" height="110" viewBox="0 0 200 110">
+ <path d="M10 95 C 70 100, 130 80, 180 35" fill="none" stroke="#C2806F" stroke-width="5" stroke-dasharray="4 14" stroke-linecap="round"/>
+ <path d="M154 32 L185 30 L178 60" fill="none" stroke="#C2806F" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+<div class="badge">Te enseño a calcularlo</div>
+
+<div class="pie">DRA. JAHZEEL VALERO · CARDIÓLOGA<i>Sin miedo y con ciencia</i></div>
+</div></body></html>
