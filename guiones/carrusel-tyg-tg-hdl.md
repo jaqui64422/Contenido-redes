@@ -1,10 +1,11 @@
-# Carrusel «Tu glicemia salió normal… pero hay un número que avisa antes»
+# Carrusel «Tu glicemia salió normal… pero este número puede avisar»
 
 Serie: «Sin miedo y con ciencia» · 10 láminas · Base científica: `investigacion/indice-tyg-y-tg-hdl.md`
 
 ## Opciones de título gancho
 
-1. **Tu glicemia salió normal… pero hay un número que avisa antes** ← recomendado
+1. **Tu glicemia salió normal… pero este número puede avisar** ← elegido
+1b. Tu glicemia salió normal… pero hay un número que avisa antes
 2. Tu examen de rutina esconde 2 números que casi nadie calcula
 3. Saca tu último examen: con una sola división sabes cómo va tu metabolismo
 4. El número que tu corazón quiere que calcules (y nadie te lo dijo)
@@ -12,10 +13,10 @@ Serie: «Sin miedo y con ciencia» · 10 láminas · Base científica: `investig
 ---
 
 ## Lámina 1 · Portada
-- **Título:** Tu glicemia salió normal… pero hay un número que **avisa antes**
-- **Subtítulo:** Y lo calculas con tu examen de rutina
+- **Título:** Tu glicemia salió normal… pero este número **puede avisar**
+- **Subtítulo:** Desliza para conocer los índices TyG y TG/HDL 🩺
 - **Sticker inclinado:** Ten tu examen a la mano
-- **Insignia:** Desliza y te explico
+- **Insignia:** Lo que reviso en consulta
 - Foto en círculo · píldora 1/10
 
 ## Lámina 2 · ¿Qué es la resistencia a la insulina?
@@ -82,6 +83,10 @@ Escríbeme tu número en los comentarios 👇
 ---
 
 ## Copy
+Lo que reviso en consulta antes de decirle a un paciente que su metabolismo está sano 🩺
+
+Una glucosa «normal» puede esconder problemas. Así evaluamos el panorama completo.
+
 
 ¿Tu glicemia salió normal y aun así te sientes «pesado», con la cintura creciendo o los triglicéridos arriba? 🤔
 
