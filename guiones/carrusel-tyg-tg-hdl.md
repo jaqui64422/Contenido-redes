@@ -87,7 +87,6 @@ Lo que reviso en consulta antes de decirle a un paciente que su metabolismo est�
 
 Una glucosa normal no siempre cuenta toda la historia. Así evaluamos el panorama completo.
 
-
 ¿Tu glicemia salió normal y aun así te sientes «pesado», con la cintura creciendo o los triglicéridos arriba? 🤔
 
 Hay un número que casi nadie calcula y que puede avisar **años antes**: divide tus triglicéridos entre tu colesterol bueno (HDL). Así de fácil.
