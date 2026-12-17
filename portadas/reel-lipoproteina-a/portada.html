@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,700;1,600;1,700&family=Cinzel:wght@500;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1920px;overflow:hidden}
+.c{position:relative;width:1080px;height:1920px;overflow:hidden;
+ background:radial-gradient(1100px 900px at 85% 8%,#F3E3EC 0%,rgba(243,227,236,0) 60%),
+            radial-gradient(900px 800px at 0% 95%,#F6E4DC 0%,rgba(246,228,220,0) 60%),#FBF6F3;
+ font-family:Poppins,sans-serif;color:#3E1640}
+.serie{position:absolute;top:270px;left:50%;transform:translateX(-50%);
+ font-family:Cinzel;font-weight:500;font-size:26px;letter-spacing:.32em;color:#B06F66;white-space:nowrap}
+.serie:before,.serie:after{content:"";display:inline-block;width:60px;height:2px;background:#C2806F;vertical-align:middle;margin:0 22px}
+h1{position:absolute;top:345px;left:0;right:0;text-align:center;
+ font-family:'Cormorant Garamond';font-weight:700;font-size:150px;line-height:.95;
+ background:linear-gradient(180deg,#6A2A68,#3E1640);-webkit-background-clip:text;color:transparent}
+h1 em{font-style:italic;font-weight:700;background:linear-gradient(180deg,#C98A78,#A9645B);-webkit-background-clip:text;color:transparent}
+.sub{position:absolute;top:670px;left:0;right:0;text-align:center;font-size:44px;font-weight:500;line-height:1.3;color:#4A2148}
+.sub b{font-weight:600;color:#B06F66}
+.sticker{position:absolute;top:318px;right:56px;transform:rotate(8deg);
+ background:linear-gradient(135deg,#6A2A68,#3E1640);color:#fff;font-weight:600;font-size:26px;
+ padding:14px 26px;border-radius:40px;box-shadow:0 10px 24px rgba(62,22,64,.28)}
+/* hoja de laboratorio */
+.lab{position:absolute;top:850px;left:110px;width:540px;height:490px;border-radius:44px;transform:rotate(-3deg);
+ background:linear-gradient(160deg,#FFFFFF,#F6ECF1);box-shadow:0 30px 60px rgba(62,22,64,.18),inset 0 0 0 3px #EBDCE4;padding:46px 44px}
+.lab h3{font-family:Cinzel;font-weight:700;font-size:24px;letter-spacing:.2em;color:#6A2A68}
+.lab .line{height:2px;background:#E3CFDB;margin:18px 0 22px}
+.row{display:flex;justify-content:space-between;align-items:center;font-size:30px;font-weight:500;color:#4A2148;padding:14px 0;border-bottom:2px dashed #EADBE3}
+.row span{font-weight:600}
+.ok{color:#5E9B7C;font-size:28px;margin-left:10px}
+.row.lpa{border:none;margin-top:26px;position:relative;font-size:40px;padding:10px 30px 10px 14px}
+.row.lpa .q{font-family:'Cormorant Garamond';font-style:italic;font-weight:700;font-size:66px;color:#B06F66;line-height:1}
+.ring{position:absolute;top:-14px;left:-14px;width:478px;height:112px;border:5px solid #C2806F;border-radius:50%;transform:rotate(-3deg)}
+/* etiquetas */
+.tag{position:absolute;font-weight:600;font-size:30px;padding:12px 24px;border-radius:16px;background:#fff;
+ box-shadow:0 10px 26px rgba(62,22,64,.14);color:#6A2A68}
+.t1{top:935px;left:650px;transform:rotate(-5deg)}
+.t2{top:1185px;left:690px;transform:rotate(4deg)}
+.t2 span{color:#B06F66}
+/* foto */
+.foto2{position:absolute;top:1300px;right:60px;width:355px;height:355px;filter:drop-shadow(0 18px 30px rgba(62,22,64,.22))}
+.flecha{position:absolute;top:1430px;left:445px}
+.badge{position:absolute;top:1520px;left:150px;transform:rotate(-6deg);
+ border:3px dashed #C2806F;color:#B06F66;font-family:'Cormorant Garamond';font-style:italic;font-weight:700;font-size:46px;
+ padding:8px 30px;border-radius:50px;background:rgba(255,255,255,.7)}
+.pie{position:absolute;top:1690px;left:0;right:0;text-align:center;font-family:Cinzel;font-weight:500;font-size:24px;letter-spacing:.35em;color:#6A2A68}
+.pie i{display:block;font-family:'Cormorant Garamond';font-style:italic;font-weight:600;font-size:32px;letter-spacing:.02em;color:#B06F66;margin-top:8px}
+/* adornos navideños discretos */
+.orn{position:absolute;top:0}
+</style></head><body><div class="c">
+
+<!-- bolitas colgantes -->
+<svg class="orn" style="left:70px" width="80" height="230" viewBox="0 0 80 230">
+ <line x1="40" y1="0" x2="40" y2="168" stroke="#C2806F" stroke-width="2"/>
+ <rect x="32" y="162" width="16" height="12" rx="3" fill="#C2806F"/>
+ <circle cx="40" cy="198" r="28" fill="url(#g1)"/>
+ <path d="M26 190 q8-10 18-8" stroke="#fff" stroke-width="4" fill="none" opacity=".6" stroke-linecap="round"/>
+ <defs><linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8A3A86"/><stop offset="1" stop-color="#3E1640"/></linearGradient></defs>
+</svg>
+<svg class="orn" style="left:150px" width="60" height="150" viewBox="0 0 60 150">
+ <line x1="30" y1="0" x2="30" y2="98" stroke="#C2806F" stroke-width="2"/>
+ <rect x="24" y="94" width="12" height="9" rx="2" fill="#C2806F"/>
+ <circle cx="30" cy="120" r="20" fill="url(#g2)"/>
+ <defs><linearGradient id="g2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#E2A897"/><stop offset="1" stop-color="#A9645B"/></linearGradient></defs>
+</svg>
+<!-- copos -->
+<svg style="position:absolute;top:120px;right:120px" width="54" height="54" viewBox="-12 -12 24 24" stroke="#C9A6C0" stroke-width="1.4" stroke-linecap="round">
+ <g id="f"><line x1="0" y1="-10" x2="0" y2="10"/><line x1="-3" y1="-7" x2="0" y2="-4"/><line x1="3" y1="-7" x2="0" y2="-4"/><line x1="-3" y1="7" x2="0" y2="4"/><line x1="3" y1="7" x2="0" y2="4"/></g>
+ <use href="#f" transform="rotate(60)"/><use href="#f" transform="rotate(120)"/>
+</svg>
+<svg style="position:absolute;top:200px;right:230px" width="30" height="30" viewBox="-12 -12 24 24" stroke="#D8B9B0" stroke-width="1.8" stroke-linecap="round">
+ <use href="#f"/><use href="#f" transform="rotate(60)"/><use href="#f" transform="rotate(120)"/>
+</svg>
+
+<div class="serie">Prevención en familia</div>
+<div class="sticker">1 vez en la vida 🩸</div>
+<h1>¿Infarto joven<br>en tu <em>familia?</em></h1>
+<div class="sub">Este examen es para ti:<br><b>lipoproteína (a)</b></div>
+
+<div class="lab">
+ <h3>Laboratorio</h3>
+ <div class="line"></div>
+ <div class="row">Colesterol total <span>180<b class="ok">✓</b></span></div>
+ <div class="row">LDL <span>98<b class="ok">✓</b></span></div>
+ <div class="row">Triglicéridos <span>120<b class="ok">✓</b></span></div>
+ <div class="row lpa"><div class="ring"></div><span>Lp(a)</span><span class="q">¿ ?</span></div>
+</div>
+
+<div class="tag t1">✨ Colesterol normal…</div>
+<div class="tag t2">👈 …<span>¿y este?</span></div>
+
+<svg class="flecha" width="240" height="150" viewBox="0 0 240 150">
+ <path d="M10 125 C 80 130, 150 110, 215 60" fill="none" stroke="#C2806F" stroke-width="5" stroke-dasharray="4 14" stroke-linecap="round"/>
+ <path d="M188 58 L220 55 L212 86" fill="none" stroke="#C2806F" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+
+<img class="foto2" src="foto.png">
+<div class="badge">Te lo explico</div>
+
+<div class="pie">DRA. JAHZEEL VALERO · CARDIÓLOGA<i>Sin miedo y con ciencia</i></div>
+</div></body></html>
