@@ -26,6 +26,12 @@ body{width:1080px;height:1920px;overflow:hidden;font-family:Poppins,sans-serif}
 <script>
 const p=new URLSearchParams(location.search);const v=p.get('v')||'1';
 const heart='<svg class="heart" viewBox="0 0 24 24"><path fill="#C2806F" d="M12 21s-7.5-4.6-9.6-9.2C.9 8.3 3 4.5 6.7 4.5c2.1 0 3.6 1.2 4.3 2.4.7-1.2 2.2-2.4 4.3-2.4 3.7 0 5.8 3.8 4.3 7.3C19.5 16.4 12 21 12 21z"/></svg>';
+if(v==='3'){document.getElementById('s').innerHTML=(()=>{let sn='';[[80,180,40],[960,230,34],[170,560,26],[930,600,30],[60,1500,30],[1000,1420,38],[880,1720,26],[140,1760,34],[540,150,24]].forEach(([x,y,s])=>sn+=`<div class="snow" style="left:${x}px;top:${y}px;font-size:${s}px">✻</div>`);return sn;})()+`
+<div class="top"><div class="kick">FELIZ JUEVES</div><div class="h">Navidad es<br><i>compartir</i></div><div class="line"></div></div>
+<div class="photo" style="top:590px;left:70px;width:800px;transform:rotate(-3deg)"><img src="posgrado.jpg" style="height:430px"></div>
+<div class="photo" style="top:1020px;left:210px;width:800px;transform:rotate(3deg)"><img src="amigas.jpg" style="height:430px"></div>
+<div class="foot">${heart}DRA. JAHZEEL VALERO · CARDIÓLOGA${heart}<span>Sin miedo y con ciencia</span></div>`;}
+else{
 const data={
  '1':{img:'posgrado.jpg',tag:'Con mi gente del posgrado',p:'Aprender juntos<br>también es <b>un regalo</b>',small:'Gracias, colegas y residentes,<br>por cuidar corazones con ciencia y cariño.'},
  '2':{img:'amigas.jpg',tag:'Amigas que son familia',p:'Esas risas también<br>son <b>medicina</b>',small:'Cuidar el corazón también es abrazar,<br>agradecer y estar presentes.'}
@@ -38,4 +44,5 @@ document.getElementById('s').innerHTML=snow+`
 <div class="tag" style="top:1170px">${data.tag}</div>
 <div class="msg" style="top:1275px"><p>${data.p}</p><small>${data.small}</small></div>
 <div class="foot">${heart}DRA. JAHZEEL VALERO · CARDIÓLOGA${heart}<span>Sin miedo y con ciencia</span></div>`;
+}
 </script></body></html>
