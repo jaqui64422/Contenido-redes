@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600;1,700&family=Cinzel:wght@500;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;background:#ddd}
+.s{position:relative;width:1080px;height:1920px;overflow:hidden;margin-bottom:20px;
+ background:radial-gradient(1100px 900px at 85% 8%,#F3E3EC 0%,rgba(243,227,236,0) 60%),
+            radial-gradient(900px 800px at 0% 95%,#F6E4DC 0%,rgba(246,228,220,0) 60%),#FBF6F3;
+ font-family:Poppins,sans-serif;color:#3E1640}
+/* adornos */
+.orn{position:absolute;top:0;width:100%;height:330px;pointer-events:none}
+.snow{position:absolute;opacity:.55}
+.holly{position:absolute}
+/* textos comunes */
+.serie{position:absolute;top:300px;left:0;right:0;text-align:center;
+ font-family:Cinzel;font-weight:500;font-size:25px;letter-spacing:.3em;color:#B06F66;white-space:nowrap}
+.serie:before,.serie:after{content:"";display:inline-block;width:56px;height:2px;background:#C2806F;vertical-align:middle;margin:0 20px}
+.grad{background:linear-gradient(180deg,#6A2A68,#3E1640);-webkit-background-clip:text;color:transparent}
+.rose{font-style:italic;background:linear-gradient(180deg,#C98A78,#A9645B);-webkit-background-clip:text;color:transparent}
+.pie{position:absolute;bottom:300px;left:0;right:0;text-align:center}
+.pie .n{font-family:Cinzel;font-weight:500;font-size:24px;letter-spacing:.34em;color:#4A2148}
+.pie .l{font-family:'Cormorant Garamond';font-style:italic;font-weight:600;font-size:34px;color:#B06F66;margin-top:10px}
+/* portada */
+.h1{position:absolute;top:380px;left:0;right:0;text-align:center;font-family:'Cormorant Garamond';font-weight:700;
+ font-size:170px;line-height:.95}
+.sub{position:absolute;top:790px;left:90px;right:90px;text-align:center;font-size:44px;font-weight:500;line-height:1.32;color:#4A2148}
+.sub b{font-weight:600;color:#B06F66}
+.sticker{position:absolute;background:linear-gradient(135deg,#6A2A68,#3E1640);color:#fff;font-weight:600;font-size:27px;
+ padding:14px 28px;border-radius:40px;box-shadow:0 10px 24px rgba(62,22,64,.28);white-space:nowrap}
+.foto{position:absolute;filter:drop-shadow(0 18px 30px rgba(62,22,64,.22))}
+.toque{position:absolute;font-family:'Cormorant Garamond';font-style:italic;font-weight:700;font-size:46px;color:#A9645B;
+ border:3px dashed #C2806F;border-radius:60px;padding:8px 34px;background:rgba(255,255,255,.55);transform:rotate(-5deg)}
+/* consejo */
+.num{position:absolute;top:360px;left:90px;font-family:'Cormorant Garamond';font-style:italic;font-weight:700;font-size:250px;line-height:1;
+ background:linear-gradient(180deg,#D9A493,#A9645B);-webkit-background-clip:text;color:transparent}
+.de{position:absolute;top:440px;left:250px;font-family:Cinzel;font-size:24px;letter-spacing:.25em;color:#B06F66}
+.icon{position:absolute;top:350px;right:90px;width:270px;height:270px;border-radius:50%;
+ background:linear-gradient(160deg,#FFFFFF,#F1E6EC);box-shadow:0 24px 50px rgba(62,22,64,.16),inset 0 0 0 3px #E8D6E0;
+ display:flex;align-items:center;justify-content:center}
+.h2{position:absolute;top:660px;left:90px;right:90px;font-family:'Cormorant Garamond';font-weight:700;font-size:108px;line-height:1}
+.txt{position:absolute;top:1000px;left:90px;right:90px;font-size:41px;line-height:1.42;color:#4A2148}
+.txt b{font-weight:600;color:#A9645B}
+.card{position:absolute;top:1270px;left:90px;right:90px;border-radius:44px;padding:40px 48px 42px;
+ background:linear-gradient(135deg,#6A2A68,#3E1640);color:#fff;box-shadow:0 24px 50px rgba(62,22,64,.28)}
+.card .k{font-family:Cinzel;font-weight:700;font-size:23px;letter-spacing:.28em;color:#E7B8A6;margin-bottom:14px}
+.card .v{font-size:38px;line-height:1.38;font-weight:500}
+.card .v b{color:#F1C2B0;font-weight:600}
+.mini{position:absolute;bottom:300px;left:0;right:0;text-align:center;font-family:Cinzel;font-size:22px;letter-spacing:.34em;color:#9C7A93}
+/* cierre */
+.list{position:absolute;top:790px;left:90px;right:90px}
+.li{display:flex;align-items:center;gap:24px;background:#fff;border-radius:30px;padding:26px 32px;margin-bottom:22px;
+ box-shadow:0 12px 30px rgba(62,22,64,.10);font-size:34px;font-weight:500;color:#3E1640}
+.dot{width:22px;height:22px;border-radius:50%;background:linear-gradient(135deg,#C98A78,#A9645B);flex:none}
+.calm{position:absolute;top:1300px;left:90px;right:90px;font-size:40px;line-height:1.4;color:#4A2148;text-align:center}
+.calm b{color:#A9645B;font-weight:600}
+.hueco{position:absolute;border:3px dashed #C9A6C0;border-radius:36px;display:flex;align-items:center;justify-content:center;
+ font-family:Cinzel;font-size:22px;letter-spacing:.25em;color:#B89AAF;text-align:center;line-height:1.6}
+
+.h1{top:280px;font-size:128px;line-height:.92}
+.sub{top:540px;font-size:38px}
+.items{position:absolute;top:615px;left:70px;right:70px}
+.it{display:flex;align-items:center;gap:26px;background:rgba(255,255,255,.92);border-radius:34px;padding:16px 26px;margin-bottom:14px;
+ box-shadow:0 12px 30px rgba(62,22,64,.10)}
+.ic{width:92px;height:92px;flex:none;border-radius:50%;background:linear-gradient(160deg,#FFFFFF,#F1E6EC);
+ box-shadow:inset 0 0 0 3px #E8D6E0;display:flex;align-items:center;justify-content:center}
+.tx{display:flex;gap:16px;align-items:flex-start}
+.tx .n{font-family:'Cormorant Garamond';font-style:italic;font-weight:700;font-size:58px;line-height:.9;
+ background:linear-gradient(180deg,#D9A493,#A9645B);-webkit-background-clip:text;color:transparent;width:30px}
+.tx .t{font-family:'Cormorant Garamond';font-weight:700;font-size:44px;line-height:1.02;color:#4A1C4A}
+.tx .d{font-size:27px;line-height:1.32;color:#5A3558;margin-top:6px}
+.alerta{position:absolute;top:1335px;left:70px;right:70px;border-radius:34px;padding:24px 34px;
+ background:linear-gradient(135deg,#6A2A68,#3E1640);color:#fff;font-size:29px;line-height:1.38;text-align:center;
+ box-shadow:0 20px 40px rgba(62,22,64,.25)}
+.alerta b{color:#F1C2B0;font-weight:600}
+.pie{bottom:290px}
+</style></head><body>
+<template id="adornos">
+<svg class="orn" viewBox="0 0 1080 330">
+ <defs>
+  <linearGradient id="gR" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#E2AE9C"/><stop offset="1" stop-color="#A9645B"/></linearGradient>
+  <linearGradient id="gC" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8A3D86"/><stop offset="1" stop-color="#3E1640"/></linearGradient>
+  <radialGradient id="sh" cx=".35" cy=".3" r=".5"><stop offset="0" stop-color="#fff" stop-opacity=".75"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+ </defs>
+ <g stroke="#C2806F" stroke-width="2"><line x1="790" y1="0" x2="790" y2="100"/><line x1="880" y1="0" x2="880" y2="150"/><line x1="975" y1="0" x2="975" y2="80"/></g>
+ <g><rect x="780" y="96" width="20" height="14" rx="3" fill="#C2806F"/><circle cx="790" cy="140" r="34" fill="url(#gC)"/><circle cx="790" cy="140" r="34" fill="url(#sh)"/></g>
+ <g><rect x="869" y="146" width="22" height="15" rx="3" fill="#C2806F"/><circle cx="880" cy="198" r="42" fill="url(#gR)"/><circle cx="880" cy="198" r="42" fill="url(#sh)"/>
+  <path d="M846 192 Q880 208 914 192" stroke="#fff" stroke-opacity=".6" stroke-width="3" fill="none"/></g>
+ <g><rect x="966" y="76" width="18" height="13" rx="3" fill="#C2806F"/><circle cx="975" cy="112" r="27" fill="url(#gR)"/><circle cx="975" cy="112" r="27" fill="url(#sh)"/></g>
+</svg>
+<svg class="snow" style="top:170px;left:90px" width="46" height="46" viewBox="-12 -12 24 24"><g stroke="#C2806F" stroke-width="1.6" stroke-linecap="round"><line x1="0" y1="-10" x2="0" y2="10"/><line x1="-8.7" y1="-5" x2="8.7" y2="5"/><line x1="-8.7" y1="5" x2="8.7" y2="-5"/></g></svg>
+
+<svg class="snow" style="top:1700px;left:960px" width="40" height="40" viewBox="-12 -12 24 24"><g stroke="#C2806F" stroke-width="1.6" stroke-linecap="round"><line x1="0" y1="-10" x2="0" y2="10"/><line x1="-8.7" y1="-5" x2="8.7" y2="5"/><line x1="-8.7" y1="5" x2="8.7" y2="-5"/></g></svg>
+<svg class="snow" style="top:1660px;left:70px" width="30" height="30" viewBox="-12 -12 24 24"><g stroke="#B06F66" stroke-width="1.8" stroke-linecap="round"><line x1="0" y1="-10" x2="0" y2="10"/><line x1="-8.7" y1="-5" x2="8.7" y2="5"/><line x1="-8.7" y1="5" x2="8.7" y2="-5"/></g></svg>
+</template>
+<section class="s">
+ <div class="serie" style="top:232px">Consejos de tu cardióloga</div>
+ <div class="h1"><span class="grad">Una Navidad</span><br><span class="rose">feliz</span></div>
+ <div class="sticker" style="top:420px;right:60px;font-size:24px;transform:rotate(-7deg)">Y sin sustos ✨</div>
+ <div class="sub">5 claves para <b>disfrutar sin culpa</b></div>
+ <div class="items"><div class="it"><div class="ic"><svg width="70" height="70" viewBox="0 0 100 100"><circle cx="50" cy="55" r="34" fill="#fff" stroke="#C2806F" stroke-width="4"/><circle cx="50" cy="55" r="22" fill="none" stroke="#E8D6E0" stroke-width="3"/><rect x="38" y="44" width="24" height="20" rx="4" fill="#6A2A68"/><path d="M38 54h24M50 44v20" stroke="#C2806F" stroke-width="2.5"/><path d="M10 25v20M6 25v10M14 25v10M10 45v30" stroke="#A9645B" stroke-width="3" stroke-linecap="round"/><path d="M90 25c-6 6-6 18 0 22v28" stroke="#A9645B" stroke-width="3" fill="none" stroke-linecap="round"/></svg></div><div class="tx"><div class="n">1</div><div><div class="t">Disfruta la hallaca… sin carrera</div><div class="d">Plato pequeño y 20 min antes de repetir.</div></div></div></div><div class="it"><div class="ic"><svg width="70" height="70" viewBox="0 0 100 100"><g transform="rotate(-35 50 50)"><rect x="18" y="36" width="64" height="28" rx="14" fill="#fff" stroke="#6A2A68" stroke-width="4"/><path d="M50 36v28" stroke="#6A2A68" stroke-width="4"/><path d="M50 38h18a12 12 0 0 1 0 24H50z" fill="#C2806F"/></g><circle cx="78" cy="78" r="15" fill="#fff" stroke="#A9645B" stroke-width="3.5"/><path d="M78 70v8l5 4" stroke="#A9645B" stroke-width="3" stroke-linecap="round" fill="none"/></svg></div><div class="tx"><div class="n">2</div><div><div class="t">Tus pastillas no toman vacaciones</div><div class="d">Alarma en el teléfono y en la cartera si viajas.</div></div></div></div><div class="it"><div class="ic"><svg width="70" height="70" viewBox="0 0 100 100"><path d="M18 34h26l-4 52H22z" fill="#fff" stroke="#6A2A68" stroke-width="4" stroke-linejoin="round"/><path d="M18 34c0-12 26-12 26 0" fill="#6A2A68"/><g fill="#C2806F"><circle cx="27" cy="27" r="2"/><circle cx="35" cy="26" r="2"/><circle cx="31" cy="22" r="2"/></g><path d="M62 30h24l-4 24a8 8 0 0 1-16 0z" fill="#fff" stroke="#A9645B" stroke-width="4" stroke-linejoin="round"/><path d="M64 40h20l-2 14a8 8 0 0 1-16 0z" fill="#C2806F" opacity=".85"/><path d="M74 62v20M64 84h20" stroke="#A9645B" stroke-width="4" stroke-linecap="round"/></svg></div><div class="tx"><div class="n">3</div><div><div class="t">Ojo con la sal y el brindis</div><div class="d">Sin salero y un vaso de agua por cada trago.</div></div></div></div><div class="it"><div class="ic"><svg width="70" height="70" viewBox="0 0 100 100"><circle cx="54" cy="16" r="8" fill="#6A2A68"/><path d="M52 26l-8 26 12 10 2 26M46 40l-14 8M54 32l12 14 10 0M44 52l-12 34" stroke="#6A2A68" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none"/><path d="M80 22v20a5 5 0 1 1-4-5V22h12" stroke="#C2806F" stroke-width="3.5" fill="none" stroke-linecap="round"/></svg></div><div class="tx"><div class="n">4</div><div><div class="t">Después de cenar, muévete</div><div class="d">Camina 10–15 min o baila gaitas: ¡cuenta!</div></div></div></div><div class="it"><div class="ic"><svg width="70" height="70" viewBox="0 0 100 100"><path d="M50 84C24 66 12 52 12 36a18 18 0 0 1 38-6 18 18 0 0 1 38 6c0 16-12 30-38 48z" fill="#fff" stroke="#6A2A68" stroke-width="4" stroke-linejoin="round"/><path d="M22 48h16l6-12 8 24 6-12h20" stroke="#C2806F" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div class="tx"><div class="n">5</div><div><div class="t">Cuida tu calma y tu descanso</div><div class="d">Delega, duerme y llama a quien está lejos.</div></div></div></div></div>
+ <div class="alerta">Y si sientes <b>dolor en el pecho, falta de aire o palpitaciones fuertes</b>, no esperes a que pase diciembre: ve a la emergencia. 💜</div>
+ <div class="pie"><div class="n">Dra. Jahzeel Valero · Cardióloga</div><div class="l">¡Feliz Navidad! · Sin miedo y con ciencia</div></div>
+</section>
+<script>document.querySelectorAll('.s').forEach(s=>s.insertBefore(document.getElementById('adornos').content.cloneNode(true),s.firstChild));</script>
+</body></html>
