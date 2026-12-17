@@ -12,58 +12,58 @@ Style: Hook,Cormorant Garamond,104,&H00FFFFFF,&H00FFFFFF,&H00682A6A,&H00682A6A,-
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Dialogue: 1,0:00:00.00,0:00:05.25,Hook,,0,0,0,,{\fad(150,100)}¿Arriba {\c&H006F80C2&}o{\c&H00FFFFFF&} abajo?
-Dialogue: 1,0:00:05.40,0:00:11.85,Top,,0,0,0,,{\fad(150,100)}ARRIBA = el corazón {\c&H006F80C2&}empuja
-Dialogue: 1,0:00:12.04,0:00:19.03,Top,,0,0,0,,{\fad(150,100)}ABAJO = el corazón {\c&H006F80C2&}descansa
-Dialogue: 0,0:00:00.00,0:00:01.18,Sub,,0,0,0,,Cuando te tomas la {\c&H006F80C2&}tensión{\c&H00FFFFFF&}
-Dialogue: 0,0:00:01.18,0:00:02.47,Sub,,0,0,0,,salen {\c&H006F80C2&}dos números{\c&H00FFFFFF&}
-Dialogue: 0,0:00:02.52,0:00:03.50,Sub,,0,0,0,,¿Sabes cuál de los dos
-Dialogue: 0,0:00:03.50,0:00:05.25,Sub,,0,0,0,,te debe {\c&H006F80C2&}importar más{\c&H00FFFFFF&}?
-Dialogue: 0,0:00:05.40,0:00:06.34,Sub,,0,0,0,,El número de {\c&H006F80C2&}arriba{\c&H00FFFFFF&}
-Dialogue: 0,0:00:06.34,0:00:07.95,Sub,,0,0,0,,es la presión {\c&H006F80C2&}sistólica{\c&H00FFFFFF&}
-Dialogue: 0,0:00:08.04,0:00:09.14,Sub,,0,0,0,,la presión de las arterias
-Dialogue: 0,0:00:09.14,0:00:10.64,Sub,,0,0,0,,cuando el corazón {\c&H006F80C2&}se contrae{\c&H00FFFFFF&}
-Dialogue: 0,0:00:10.64,0:00:11.85,Sub,,0,0,0,,y {\c&H006F80C2&}empuja{\c&H00FFFFFF&} la sangre
-Dialogue: 0,0:00:12.04,0:00:13.08,Sub,,0,0,0,,En cambio, la de {\c&H006F80C2&}abajo{\c&H00FFFFFF&}
-Dialogue: 0,0:00:13.08,0:00:14.25,Sub,,0,0,0,,es la {\c&H006F80C2&}diastólica{\c&H00FFFFFF&}
-Dialogue: 0,0:00:14.38,0:00:15.20,Sub,,0,0,0,,que es la presión
-Dialogue: 0,0:00:15.20,0:00:16.84,Sub,,0,0,0,,cuando el corazón {\c&H006F80C2&}descansa{\c&H00FFFFFF&}
-Dialogue: 0,0:00:16.84,0:00:19.03,Sub,,0,0,0,,entre latido y latido
-Dialogue: 0,0:00:19.08,0:00:20.28,Sub,,0,0,0,,Las {\c&H006F80C2&}dos{\c&H00FFFFFF&} importan,
-Dialogue: 0,0:00:20.28,0:00:21.62,Sub,,0,0,0,,pero a partir de los {\c&H006F80C2&}50 años{\c&H00FFFFFF&}
-Dialogue: 0,0:00:21.62,0:00:22.20,Sub,,0,0,0,,la de {\c&H006F80C2&}arriba{\c&H00FFFFFF&}
-Dialogue: 0,0:00:22.20,0:00:23.34,Sub,,0,0,0,,es la que tiende a subirse
-Dialogue: 0,0:00:23.34,0:00:23.86,Sub,,0,0,0,,{\c&H006F80C2&}mucho más{\c&H00FFFFFF&}
-Dialogue: 0,0:00:23.86,0:00:25.00,Sub,,0,0,0,,y puede {\c&H006F80C2&}predecir{\c&H00FFFFFF&}
-Dialogue: 0,0:00:25.00,0:00:26.14,Sub,,0,0,0,,el riesgo de {\c&H006F80C2&}infarto{\c&H00FFFFFF&}
-Dialogue: 0,0:00:26.14,0:00:26.80,Sub,,0,0,0,,y de {\c&H006F80C2&}ACV{\c&H00FFFFFF&}
-Dialogue: 0,0:00:26.94,0:00:27.66,Sub,,0,0,0,,Por eso muchos pacientes
-Dialogue: 0,0:00:27.66,0:00:28.72,Sub,,0,0,0,,dicen que la presión
-Dialogue: 0,0:00:28.72,0:00:29.94,Sub,,0,0,0,,de abajo la tienen en {\c&H006F80C2&}80{\c&H00FFFFFF&}
-Dialogue: 0,0:00:29.94,0:00:32.06,Sub,,0,0,0,,y la de arriba está en {\c&H006F80C2&}150{\c&H00FFFFFF&}
-Dialogue: 0,0:00:32.28,0:00:33.48,Sub,,0,0,0,,En cambio, en personas {\c&H006F80C2&}jóvenes{\c&H00FFFFFF&}
-Dialogue: 0,0:00:33.48,0:00:34.70,Sub,,0,0,0,,tiende a subir más
-Dialogue: 0,0:00:34.70,0:00:35.72,Sub,,0,0,0,,la de {\c&H006F80C2&}abajo{\c&H00FFFFFF&}
-Dialogue: 0,0:00:35.72,0:00:37.28,Sub,,0,0,0,,que también hay que {\c&H006F80C2&}tratarla{\c&H00FFFFFF&}
-Dialogue: 0,0:00:37.28,0:00:38.64,Sub,,0,0,0,,por eso no debemos
-Dialogue: 0,0:00:38.64,0:00:40.10,Sub,,0,0,0,,{\c&H006F80C2&}ignorar ninguna{\c&H00FFFFFF&} de las dos
-Dialogue: 0,0:00:40.10,0:00:41.28,Sub,,0,0,0,,La {\c&H006F80C2&}meta{\c&H00FFFFFF&} para la mayoría
-Dialogue: 0,0:00:41.28,0:00:42.16,Sub,,0,0,0,,de mis pacientes
-Dialogue: 0,0:00:42.16,0:00:43.58,Sub,,0,0,0,,es menos de {\c&H006F80C2&}130{\c&H00FFFFFF&}
-Dialogue: 0,0:00:43.58,0:00:45.38,Sub,,0,0,0,,la de {\c&H006F80C2&}arriba{\c&H00FFFFFF&} o sistólica
-Dialogue: 0,0:00:45.38,0:00:46.28,Sub,,0,0,0,,y menos de {\c&H006F80C2&}80{\c&H00FFFFFF&}
-Dialogue: 0,0:00:46.28,0:00:47.82,Sub,,0,0,0,,la de {\c&H006F80C2&}abajo{\c&H00FFFFFF&} o diastólica
-Dialogue: 0,0:00:47.82,0:00:49.14,Sub,,0,0,0,,Tu cardiólogo te dice
-Dialogue: 0,0:00:49.14,0:00:50.38,Sub,,0,0,0,,{\c&H006F80C2&}cuál es tu meta{\c&H00FFFFFF&}
-Dialogue: 0,0:00:50.38,0:00:50.90,Sub,,0,0,0,,Ahora,
-Dialogue: 0,0:00:50.90,0:00:51.84,Sub,,0,0,0,,toma tu {\c&H006F80C2&}tensión hoy{\c&H00FFFFFF&}
-Dialogue: 0,0:00:51.84,0:00:53.28,Sub,,0,0,0,,y fíjate primero
-Dialogue: 0,0:00:53.28,0:00:54.80,Sub,,0,0,0,,en el número de {\c&H006F80C2&}arriba{\c&H00FFFFFF&}
-Dialogue: 0,0:00:54.80,0:00:55.64,Sub,,0,0,0,,y {\c&H006F80C2&}escríbemelo{\c&H00FFFFFF&}
-Dialogue: 0,0:00:55.64,0:00:56.98,Sub,,0,0,0,,en los comentarios
-Dialogue: 0,0:00:56.98,0:00:58.36,Sub,,0,0,0,,Por favor {\c&H006F80C2&}guarda{\c&H00FFFFFF&} este video
-Dialogue: 0,0:00:58.36,0:00:59.48,Sub,,0,0,0,,para no olvidarlo
-Dialogue: 1,0:00:19.08,0:00:32.18,Top,,0,0,0,,{\fad(150,100)}Después de los 50: mira el de {\c&H006F80C2&}ARRIBA
-Dialogue: 1,0:00:32.21,0:00:40.08,Top,,0,0,0,,{\fad(150,100)}Jóvenes: ojo con el de {\c&H006F80C2&}ABAJO
-Dialogue: 1,0:00:40.10,0:00:50.28,Hook,,0,0,0,,{\fad(150,100)}Meta: {\c&H006F80C2&}< 130/80
-Dialogue: 1,0:00:50.33,0:00:59.48,Top,,0,0,0,,{\fad(150,100)}Guárdalo y cuéntame {\c&H006F80C2&}tu número de arriba
+Dialogue: 0,0:00:00.00,0:00:01.32,Sub,,0,0,0,,{\fad(60,0)\fscx86\fscy86\t(0,110,\fscx104\fscy104)\t(110,200,\fscx100\fscy100)}Cuando te tomas la {\c&H00FFFFFF&\t(900,1020,\c&H006F80C2&\fscx112\fscy112)\t(1020,1160,\fscx100\fscy100)}tensión{\c&H00FFFFFF&}
+Dialogue: 0,0:00:01.32,0:00:02.50,Sub,,0,0,0,,{\fad(60,0)\fscx86\fscy86\t(0,110,\fscx104\fscy104)\t(110,200,\fscx100\fscy100)}salen {\c&H00FFFFFF&\t(459,579,\c&H006F80C2&\fscx112\fscy112)\t(579,719,\fscx100\fscy100)}dos números{\c&H00FFFFFF&}
+Dialogue: 0,0:00:02.50,0:00:03.50,Sub,,0,0,0,,{\fad(60,0)\fscx86\fscy86\t(0,110,\fscx104\fscy104)\t(110,200,\fscx100\fscy100)}¿Sabes cuál de los dos
+Dialogue: 0,0:00:03.50,0:00:05.38,Sub,,0,0,0,,{\fad(60,0)\fscx86\fscy86\t(0,110,\fscx104\fscy104)\t(110,200,\fscx100\fscy100)}te debe {\c&H00FFFFFF&\t(540,660,\c&H006F80C2&\fscx112\fscy112)\t(660,800,\fscx100\fscy100)}importar más{\c&H00FFFFFF&}?
+Dialogue: 0,0:00:05.38,0:00:06.36,Sub,,0,0,0,,{\fad(60,0)\fscx86\fscy86\t(0,110,\fscx104\fscy104)\t(110,200,\fscx100\fscy100)}El número de {\c&H00FFFFFF&\t(660,780,\c&H006F80C2&\fscx112\fscy112)\t(780,920,\fscx100\fscy100)}arriba{\c&H00FFFFFF&}
+Dialogue: 0,0:00:06.36,0:00:08.04,Sub,,0,0,0,,{\fad(60,0)\fscx86\fscy86\t(0,110,\fscx104\fscy104)\t(110,200,\fscx100\fscy100)}es la presión {\c&H00FFFFFF&\t(739,859,\c&H006F80C2&\fscx112\fscy112)\t(859,999,\fscx100\fscy100)}sistólica{\c&H00FFFFFF&}
+Dialogue: 0,0:00:08.04,0:00:09.12,Sub,,0,0,0,,{\fad(60,0)\fscx86\fscy86\t(0,110,\fscx104\fscy104)\t(110,200,\fscx100\fscy100)}es la presión de las arterias
+Dialogue: 0,0:00:09.12,0:00:10.64,Sub,,0,0,0,,{\fad(60,0)\fscx86\fscy86\t(0,110,\fscx104\fscy104)\t(110,200,\fscx100\fscy100)}cuando el corazón {\c&H00FFFFFF&\t(880,1000,\c&H006F80C2&\fscx112\fscy112)\t(1000,1140,\fscx100\fscy100)}se contrae{\c&H00FFFFFF&}
+Dialogue: 0,0:00:10.64,0:00:12.04,Sub,,0,0,0,,{\fad(60,0)\fscx86\fscy86\t(0,110,\fscx104\fscy104)\t(110,200,\fscx100\fscy100)}y {\c&H00FFFFFF&\t(160,280,\c&H006F80C2&\fscx112\fscy112)\t(280,420,\fscx100\fscy100)}empuja{\c&H00FFFFFF&} la sangre
+Dialogue: 0,0:00:12.04,0:00:13.12,Sub,,0,0,0,,{\fad(60,0)\fscx86\fscy86\t(0,110,\fscx104\fscy104)\t(110,200,\fscx100\fscy100)}En cambio, la de {\c&H00FFFFFF&\t(620,740,\c&H006F80C2&\fscx112\fscy112)\t(740,880,\fscx100\fscy100)}abajo{\c&H00FFFFFF&}
+Dialogue: 0,0:00:13.12,0:00:14.58,Sub,,0,0,0,,{\fad(60,0)\fscx86\fscy86\t(0,110,\fscx104\fscy104)\t(110,200,\fscx100\fscy100)}es la {\c&H00FFFFFF&\t(260,380,\c&H006F80C2&\fscx112\fscy112)\t(380,520,\fscx100\fscy100)}diastólica{\c&H00FFFFFF&}
+Dialogue: 0,0:00:14.58,0:00:15.18,Sub,,0,0,0,,{\fad(60,0)\fscx86\fscy86\t(0,110,\fscx104\fscy104)\t(110,200,\fscx100\fscy100)}que es la presión
+Dialogue: 0,0:00:15.18,0:00:16.80,Sub,,0,0,0,,{\fad(60,0)\fscx86\fscy86\t(0,110,\fscx104\fscy104)\t(110,200,\fscx100\fscy100)}cuando el corazón {\c&H00FFFFFF&\t(859,979,\c&H006F80C2&\fscx112\fscy112)\t(979,1119,\fscx100\fscy100)}descansa{\c&H00FFFFFF&}
+Dialogue: 0,0:00:16.80,0:00:19.08,Sub,,0,0,0,,{\fad(60,0)\fscx86\fscy86\t(0,110,\fscx104\fscy104)\t(110,200,\fscx100\fscy100)}entre latido y latido
+Dialogue: 0,0:00:19.08,0:00:20.28,Sub,,0,0,0,,{\fad(60,0)\fscx86\fscy86\t(0,110,\fscx104\fscy104)\t(110,200,\fscx100\fscy100)}Las {\c&H00FFFFFF&\t(220,340,\c&H006F80C2&\fscx112\fscy112)\t(340,480,\fscx100\fscy100)}dos{\c&H00FFFFFF&} importan,
+Dialogue: 0,0:00:20.28,0:00:21.62,Sub,,0,0,0,,{\fad(60,0)\fscx86\fscy86\t(0,110,\fscx104\fscy104)\t(110,200,\fscx100\fscy100)}pero a partir de los {\c&H00FFFFFF&\t(899,1019,\c&H006F80C2&\fscx112\fscy112)\t(1019,1159,\fscx100\fscy100)}50 años{\c&H00FFFFFF&}
+Dialogue: 0,0:00:21.62,0:00:22.20,Sub,,0,0,0,,{\fad(60,0)\fscx86\fscy86\t(0,110,\fscx104\fscy104)\t(110,200,\fscx100\fscy100)}la de {\c&H00FFFFFF&\t(179,299,\c&H006F80C2&\fscx112\fscy112)\t(299,439,\fscx100\fscy100)}arriba{\c&H00FFFFFF&}
+Dialogue: 0,0:00:22.20,0:00:23.34,Sub,,0,0,0,,{\fad(60,0)\fscx86\fscy86\t(0,110,\fscx104\fscy104)\t(110,200,\fscx100\fscy100)}es la que tiende a subirse
+Dialogue: 0,0:00:23.34,0:00:23.86,Sub,,0,0,0,,{\fad(60,0)\fscx86\fscy86\t(0,110,\fscx104\fscy104)\t(110,200,\fscx100\fscy100)}{\c&H00FFFFFF&\t(0,120,\c&H006F80C2&\fscx112\fscy112)\t(120,260,\fscx100\fscy100)}mucho más{\c&H00FFFFFF&}
+Dialogue: 0,0:00:23.86,0:00:25.00,Sub,,0,0,0,,{\fad(60,0)\fscx86\fscy86\t(0,110,\fscx104\fscy104)\t(110,200,\fscx100\fscy100)}y puede {\c&H00FFFFFF&\t(679,799,\c&H006F80C2&\fscx112\fscy112)\t(799,939,\fscx100\fscy100)}predecir{\c&H00FFFFFF&}
+Dialogue: 0,0:00:25.00,0:00:26.14,Sub,,0,0,0,,{\fad(60,0)\fscx86\fscy86\t(0,110,\fscx104\fscy104)\t(110,200,\fscx100\fscy100)}el riesgo de {\c&H00FFFFFF&\t(640,760,\c&H006F80C2&\fscx112\fscy112)\t(760,900,\fscx100\fscy100)}infarto{\c&H00FFFFFF&}
+Dialogue: 0,0:00:26.14,0:00:26.80,Sub,,0,0,0,,{\fad(60,0)\fscx86\fscy86\t(0,110,\fscx104\fscy104)\t(110,200,\fscx100\fscy100)}y de {\c&H00FFFFFF&\t(300,420,\c&H006F80C2&\fscx112\fscy112)\t(420,560,\fscx100\fscy100)}ACV{\c&H00FFFFFF&}
+Dialogue: 0,0:00:26.94,0:00:27.66,Sub,,0,0,0,,{\fad(60,0)\fscx86\fscy86\t(0,110,\fscx104\fscy104)\t(110,200,\fscx100\fscy100)}Por eso muchos pacientes
+Dialogue: 0,0:00:27.66,0:00:28.72,Sub,,0,0,0,,{\fad(60,0)\fscx86\fscy86\t(0,110,\fscx104\fscy104)\t(110,200,\fscx100\fscy100)}dicen que la presión
+Dialogue: 0,0:00:28.72,0:00:29.94,Sub,,0,0,0,,{\fad(60,0)\fscx86\fscy86\t(0,110,\fscx104\fscy104)\t(110,200,\fscx100\fscy100)}de abajo la tienen en {\c&H00FFFFFF&\t(1020,1140,\c&H006F80C2&\fscx112\fscy112)\t(1140,1280,\fscx100\fscy100)}80{\c&H00FFFFFF&}
+Dialogue: 0,0:00:29.94,0:00:32.06,Sub,,0,0,0,,{\fad(60,0)\fscx86\fscy86\t(0,110,\fscx104\fscy104)\t(110,200,\fscx100\fscy100)}y la de arriba está en {\c&H00FFFFFF&\t(1080,1200,\c&H006F80C2&\fscx112\fscy112)\t(1200,1340,\fscx100\fscy100)}150{\c&H00FFFFFF&}
+Dialogue: 0,0:00:32.28,0:00:33.48,Sub,,0,0,0,,{\fad(60,0)\fscx86\fscy86\t(0,110,\fscx104\fscy104)\t(110,200,\fscx100\fscy100)}En cambio, en personas {\c&H00FFFFFF&\t(699,819,\c&H006F80C2&\fscx112\fscy112)\t(819,959,\fscx100\fscy100)}jóvenes{\c&H00FFFFFF&}
+Dialogue: 0,0:00:33.48,0:00:34.70,Sub,,0,0,0,,{\fad(60,0)\fscx86\fscy86\t(0,110,\fscx104\fscy104)\t(110,200,\fscx100\fscy100)}tiende a subir más
+Dialogue: 0,0:00:34.70,0:00:35.72,Sub,,0,0,0,,{\fad(60,0)\fscx86\fscy86\t(0,110,\fscx104\fscy104)\t(110,200,\fscx100\fscy100)}la de {\c&H00FFFFFF&\t(320,440,\c&H006F80C2&\fscx112\fscy112)\t(440,580,\fscx100\fscy100)}abajo{\c&H00FFFFFF&}
+Dialogue: 0,0:00:35.72,0:00:37.28,Sub,,0,0,0,,{\fad(60,0)\fscx86\fscy86\t(0,110,\fscx104\fscy104)\t(110,200,\fscx100\fscy100)}que también hay que {\c&H00FFFFFF&\t(800,920,\c&H006F80C2&\fscx112\fscy112)\t(920,1060,\fscx100\fscy100)}tratarla{\c&H00FFFFFF&}
+Dialogue: 0,0:00:37.28,0:00:38.64,Sub,,0,0,0,,{\fad(60,0)\fscx86\fscy86\t(0,110,\fscx104\fscy104)\t(110,200,\fscx100\fscy100)}por eso no debemos
+Dialogue: 0,0:00:38.64,0:00:40.10,Sub,,0,0,0,,{\fad(60,0)\fscx86\fscy86\t(0,110,\fscx104\fscy104)\t(110,200,\fscx100\fscy100)}{\c&H00FFFFFF&\t(0,120,\c&H006F80C2&\fscx112\fscy112)\t(120,260,\fscx100\fscy100)}ignorar ninguna{\c&H00FFFFFF&} de las dos
+Dialogue: 0,0:00:40.10,0:00:41.28,Sub,,0,0,0,,{\fad(60,0)\fscx86\fscy86\t(0,110,\fscx104\fscy104)\t(110,200,\fscx100\fscy100)}La {\c&H00FFFFFF&\t(0,120,\c&H006F80C2&\fscx112\fscy112)\t(120,260,\fscx100\fscy100)}meta{\c&H00FFFFFF&} para la mayoría
+Dialogue: 0,0:00:41.28,0:00:42.16,Sub,,0,0,0,,{\fad(60,0)\fscx86\fscy86\t(0,110,\fscx104\fscy104)\t(110,200,\fscx100\fscy100)}de mis pacientes
+Dialogue: 0,0:00:42.16,0:00:43.58,Sub,,0,0,0,,{\fad(60,0)\fscx86\fscy86\t(0,110,\fscx104\fscy104)\t(110,200,\fscx100\fscy100)}es menos de {\c&H00FFFFFF&\t(840,960,\c&H006F80C2&\fscx112\fscy112)\t(960,1100,\fscx100\fscy100)}130{\c&H00FFFFFF&}
+Dialogue: 0,0:00:43.58,0:00:45.38,Sub,,0,0,0,,{\fad(60,0)\fscx86\fscy86\t(0,110,\fscx104\fscy104)\t(110,200,\fscx100\fscy100)}la de {\c&H00FFFFFF&\t(620,740,\c&H006F80C2&\fscx112\fscy112)\t(740,880,\fscx100\fscy100)}arriba{\c&H00FFFFFF&} o sistólica
+Dialogue: 0,0:00:45.38,0:00:46.28,Sub,,0,0,0,,{\fad(60,0)\fscx86\fscy86\t(0,110,\fscx104\fscy104)\t(110,200,\fscx100\fscy100)}y menos de {\c&H00FFFFFF&\t(699,819,\c&H006F80C2&\fscx112\fscy112)\t(819,959,\fscx100\fscy100)}80{\c&H00FFFFFF&}
+Dialogue: 0,0:00:46.28,0:00:47.82,Sub,,0,0,0,,{\fad(60,0)\fscx86\fscy86\t(0,110,\fscx104\fscy104)\t(110,200,\fscx100\fscy100)}la de {\c&H00FFFFFF&\t(339,459,\c&H006F80C2&\fscx112\fscy112)\t(459,599,\fscx100\fscy100)}abajo{\c&H00FFFFFF&} o diastólica
+Dialogue: 0,0:00:47.82,0:00:49.14,Sub,,0,0,0,,{\fad(60,0)\fscx86\fscy86\t(0,110,\fscx104\fscy104)\t(110,200,\fscx100\fscy100)}Tu cardiólogo te dice
+Dialogue: 0,0:00:49.14,0:00:50.38,Sub,,0,0,0,,{\fad(60,0)\fscx86\fscy86\t(0,110,\fscx104\fscy104)\t(110,200,\fscx100\fscy100)}{\c&H00FFFFFF&\t(0,120,\c&H006F80C2&\fscx112\fscy112)\t(120,260,\fscx100\fscy100)}cuál es tu meta{\c&H00FFFFFF&}
+Dialogue: 0,0:00:50.38,0:00:50.90,Sub,,0,0,0,,{\fad(60,0)\fscx86\fscy86\t(0,110,\fscx104\fscy104)\t(110,200,\fscx100\fscy100)}Ahora,
+Dialogue: 0,0:00:50.90,0:00:51.84,Sub,,0,0,0,,{\fad(60,0)\fscx86\fscy86\t(0,110,\fscx104\fscy104)\t(110,200,\fscx100\fscy100)}toma tu {\c&H00FFFFFF&\t(259,379,\c&H006F80C2&\fscx112\fscy112)\t(379,519,\fscx100\fscy100)}tensión hoy{\c&H00FFFFFF&}
+Dialogue: 0,0:00:51.84,0:00:53.28,Sub,,0,0,0,,{\fad(60,0)\fscx86\fscy86\t(0,110,\fscx104\fscy104)\t(110,200,\fscx100\fscy100)}y fíjate primero
+Dialogue: 0,0:00:53.28,0:00:54.80,Sub,,0,0,0,,{\fad(60,0)\fscx86\fscy86\t(0,110,\fscx104\fscy104)\t(110,200,\fscx100\fscy100)}en el número de {\c&H00FFFFFF&\t(1139,1259,\c&H006F80C2&\fscx112\fscy112)\t(1259,1399,\fscx100\fscy100)}arriba{\c&H00FFFFFF&}
+Dialogue: 0,0:00:54.80,0:00:55.64,Sub,,0,0,0,,{\fad(60,0)\fscx86\fscy86\t(0,110,\fscx104\fscy104)\t(110,200,\fscx100\fscy100)}y {\c&H00FFFFFF&\t(199,319,\c&H006F80C2&\fscx112\fscy112)\t(319,459,\fscx100\fscy100)}escríbemelo{\c&H00FFFFFF&}
+Dialogue: 0,0:00:55.64,0:00:56.98,Sub,,0,0,0,,{\fad(60,0)\fscx86\fscy86\t(0,110,\fscx104\fscy104)\t(110,200,\fscx100\fscy100)}en los comentarios
+Dialogue: 0,0:00:56.98,0:00:58.36,Sub,,0,0,0,,{\fad(60,0)\fscx86\fscy86\t(0,110,\fscx104\fscy104)\t(110,200,\fscx100\fscy100)}Por favor {\c&H00FFFFFF&\t(420,540,\c&H006F80C2&\fscx112\fscy112)\t(540,680,\fscx100\fscy100)}guarda{\c&H00FFFFFF&} este video
+Dialogue: 0,0:00:58.36,0:00:59.48,Sub,,0,0,0,,{\fad(60,0)\fscx86\fscy86\t(0,110,\fscx104\fscy104)\t(110,200,\fscx100\fscy100)}para no olvidarlo
+Dialogue: 1,0:00:19.08,0:00:32.18,Top,,0,0,0,,{\an8\move(540,150,540,230,0,260)\fad(200,120)\fscx92\fscy92\t(0,180,\fscx103\fscy103)\t(180,300,\fscx100\fscy100)}Después de los 50: mira el de {\c&H006F80C2&}ARRIBA
+Dialogue: 1,0:00:32.21,0:00:40.08,Top,,0,0,0,,{\an8\move(540,150,540,230,0,260)\fad(200,120)\fscx92\fscy92\t(0,180,\fscx103\fscy103)\t(180,300,\fscx100\fscy100)}Jóvenes: ojo con el de {\c&H006F80C2&}ABAJO
+Dialogue: 1,0:00:50.33,0:00:59.48,Top,,0,0,0,,{\an8\move(540,150,540,230,0,260)\fad(200,120)\fscx92\fscy92\t(0,180,\fscx103\fscy103)\t(180,300,\fscx100\fscy100)}Guárdalo y cuéntame {\c&H006F80C2&}tu número de arriba
+Dialogue: 1,0:00:00.00,0:00:05.25,Hook,,0,0,0,,{\an8\pos(540,210)\fad(0,150)\fscx40\fscy40\t(0,200,\fscx110\fscy110)\t(200,320,\fscx100\fscy100)\frz-3\t(0,320,\frz0)}¿Arriba {\c&H006F80C2&}o{\c&H00FFFFFF&} abajo?
+Dialogue: 1,0:00:05.40,0:00:11.85,Top,,0,0,0,,{\an8\move(540,150,540,230,0,260)\fad(200,120)\fscx92\fscy92\t(0,180,\fscx103\fscy103)\t(180,300,\fscx100\fscy100)}ARRIBA = el corazón {\c&H006F80C2&}empuja
+Dialogue: 1,0:00:12.04,0:00:19.03,Top,,0,0,0,,{\an8\move(540,150,540,230,0,260)\fad(200,120)\fscx92\fscy92\t(0,180,\fscx103\fscy103)\t(180,300,\fscx100\fscy100)}ABAJO = el corazón {\c&H006F80C2&}descansa
+Dialogue: 1,0:00:40.10,0:00:50.28,Hook,,0,0,0,,{\an8\pos(540,210)\fad(0,150)\fscx40\fscy40\t(0,200,\fscx110\fscy110)\t(200,320,\fscx100\fscy100)\t(1400,1520,\fscx108\fscy108)\t(1520,1700,\fscx100\fscy100)\t(3000,3120,\fscx108\fscy108)\t(3120,3300,\fscx100\fscy100)\t(4600,4720,\fscx108\fscy108)\t(4720,4900,\fscx100\fscy100)\t(6200,6320,\fscx108\fscy108)\t(6320,6500,\fscx100\fscy100)\t(7800,7920,\fscx108\fscy108)\t(7920,8100,\fscx100\fscy100)\t(9400,9520,\fscx108\fscy108)\t(9520,9700,\fscx100\fscy100)}Meta: {\c&H006F80C2&}< 130/80
