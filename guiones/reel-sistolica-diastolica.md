@@ -91,3 +91,24 @@
 - Grabar con el tensiómetro en la mano (gancho visual: conecta con su reel más visto, el del brazalete).
 - Subtítulos: Cormorant/Poppins en blanco con las palabras clave (**arriba**, **abajo**, **130/80**) en oro rosa #C2806F.
 - Corte rápido cada 3–4 s en la primera mitad para frenar el abandono de los primeros segundos.
+
+---
+
+## Versiones para publicar (`videos/publicar/`)
+
+### Instagram — `instagram-reel-sistolica-diastolica.mp4` (59 s)
+- Portada: subir `instagram-portada.png` en «Editar portada → Añadir desde la galería». El título queda dentro del recorte 3:4 de la cuadrícula.
+- Copy y primer comentario: los de arriba («Copy sugerido»).
+- Música: de la biblioteca de Instagram, a volumen muy bajo (5–10 %) para que tu voz mande.
+
+### TikTok — `tiktok-sistolica-diastolica.mp4` (59 s)
+- Rótulos y subtítulos bajados 40 px para que no los tapen las pestañas «Siguiendo / Para ti».
+- El primer cuadro (0,07 s) es la portada: en «Seleccionar portada», desliza al inicio y elígelo. No se nota al reproducir.
+- En TikTok la gente busca como en Google: el copy lleva «presión arterial» y «tensión» como palabras clave.
+
+**Copy TikTok:**
+> ¿Arriba o abajo? ¿Cuál número de tu presión arterial importa más? 🫀 Después de los 50, mira primero el de arriba. Meta para la mayoría: menos de 130/80. Cuéntame en comentarios cuánto te dio el de arriba 👇
+>
+> #presionarterial #hipertension #tensionarterial #cardiologa #saludcardiovascular
+
+**Comentario fijado TikTok:** «¿Cuánto te dio el de arriba hoy? 👇 (sin miedo, aquí te leo)»
