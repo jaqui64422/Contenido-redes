@@ -1,0 +1,69 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Poppins,74,&H00FFFFFF,&H00FFFFFF,&H0040163E,&H8040163E,-1,0,0,0,100,100,0,0,1,5,3,8,70,70,385,1
+Style: Top,Poppins,62,&H00FFFFFF,&H00FFFFFF,&H00682A6A,&H00682A6A,-1,0,0,0,100,100,1,0,3,22,0,8,90,90,230,1
+Style: Hook,Cormorant Garamond,104,&H00FFFFFF,&H00FFFFFF,&H00682A6A,&H00682A6A,-1,-1,0,0,100,100,0,0,3,24,0,8,80,80,210,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.00,0:00:05.25,Hook,,0,0,0,,{\fad(150,100)}¿Arriba {\c&H006F80C2&}o{\c&H00FFFFFF&} abajo?
+Dialogue: 1,0:00:05.40,0:00:11.85,Top,,0,0,0,,{\fad(150,100)}ARRIBA = el corazón {\c&H006F80C2&}empuja
+Dialogue: 1,0:00:12.04,0:00:19.03,Top,,0,0,0,,{\fad(150,100)}ABAJO = el corazón {\c&H006F80C2&}descansa
+Dialogue: 0,0:00:00.00,0:00:01.18,Sub,,0,0,0,,Cuando te tomas la {\c&H006F80C2&}tensión{\c&H00FFFFFF&}
+Dialogue: 0,0:00:01.18,0:00:02.47,Sub,,0,0,0,,salen {\c&H006F80C2&}dos números{\c&H00FFFFFF&}
+Dialogue: 0,0:00:02.52,0:00:03.50,Sub,,0,0,0,,¿Sabes cuál de los dos
+Dialogue: 0,0:00:03.50,0:00:05.25,Sub,,0,0,0,,te debe {\c&H006F80C2&}importar más{\c&H00FFFFFF&}?
+Dialogue: 0,0:00:05.40,0:00:06.34,Sub,,0,0,0,,El número de {\c&H006F80C2&}arriba{\c&H00FFFFFF&}
+Dialogue: 0,0:00:06.34,0:00:07.95,Sub,,0,0,0,,es la presión {\c&H006F80C2&}sistólica{\c&H00FFFFFF&}
+Dialogue: 0,0:00:08.04,0:00:09.14,Sub,,0,0,0,,la presión de las arterias
+Dialogue: 0,0:00:09.14,0:00:10.64,Sub,,0,0,0,,cuando el corazón {\c&H006F80C2&}se contrae{\c&H00FFFFFF&}
+Dialogue: 0,0:00:10.64,0:00:11.85,Sub,,0,0,0,,y {\c&H006F80C2&}empuja{\c&H00FFFFFF&} la sangre
+Dialogue: 0,0:00:12.04,0:00:13.08,Sub,,0,0,0,,En cambio, la de {\c&H006F80C2&}abajo{\c&H00FFFFFF&}
+Dialogue: 0,0:00:13.08,0:00:14.25,Sub,,0,0,0,,es la {\c&H006F80C2&}diastólica{\c&H00FFFFFF&}
+Dialogue: 0,0:00:14.38,0:00:15.20,Sub,,0,0,0,,que es la presión
+Dialogue: 0,0:00:15.20,0:00:16.84,Sub,,0,0,0,,cuando el corazón {\c&H006F80C2&}descansa{\c&H00FFFFFF&}
+Dialogue: 0,0:00:16.84,0:00:19.03,Sub,,0,0,0,,entre latido y latido
+Dialogue: 0,0:00:19.08,0:00:20.28,Sub,,0,0,0,,Las {\c&H006F80C2&}dos{\c&H00FFFFFF&} importan,
+Dialogue: 0,0:00:20.28,0:00:21.62,Sub,,0,0,0,,pero a partir de los {\c&H006F80C2&}50 años{\c&H00FFFFFF&}
+Dialogue: 0,0:00:21.62,0:00:22.20,Sub,,0,0,0,,la de {\c&H006F80C2&}arriba{\c&H00FFFFFF&}
+Dialogue: 0,0:00:22.20,0:00:23.34,Sub,,0,0,0,,es la que tiende a subirse
+Dialogue: 0,0:00:23.34,0:00:23.86,Sub,,0,0,0,,{\c&H006F80C2&}mucho más{\c&H00FFFFFF&}
+Dialogue: 0,0:00:23.86,0:00:25.00,Sub,,0,0,0,,y puede {\c&H006F80C2&}predecir{\c&H00FFFFFF&}
+Dialogue: 0,0:00:25.00,0:00:26.14,Sub,,0,0,0,,el riesgo de {\c&H006F80C2&}infarto{\c&H00FFFFFF&}
+Dialogue: 0,0:00:26.14,0:00:26.80,Sub,,0,0,0,,y de {\c&H006F80C2&}ACV{\c&H00FFFFFF&}
+Dialogue: 0,0:00:26.94,0:00:27.66,Sub,,0,0,0,,Por eso muchos pacientes
+Dialogue: 0,0:00:27.66,0:00:28.72,Sub,,0,0,0,,dicen que la presión
+Dialogue: 0,0:00:28.72,0:00:29.94,Sub,,0,0,0,,de abajo la tienen en {\c&H006F80C2&}80{\c&H00FFFFFF&}
+Dialogue: 0,0:00:29.94,0:00:32.06,Sub,,0,0,0,,y la de arriba está en {\c&H006F80C2&}150{\c&H00FFFFFF&}
+Dialogue: 0,0:00:32.28,0:00:33.48,Sub,,0,0,0,,En cambio, en personas {\c&H006F80C2&}jóvenes{\c&H00FFFFFF&}
+Dialogue: 0,0:00:33.48,0:00:34.70,Sub,,0,0,0,,tiende a subir más
+Dialogue: 0,0:00:34.70,0:00:35.72,Sub,,0,0,0,,la de {\c&H006F80C2&}abajo{\c&H00FFFFFF&}
+Dialogue: 0,0:00:35.72,0:00:37.28,Sub,,0,0,0,,que también hay que {\c&H006F80C2&}tratarla{\c&H00FFFFFF&}
+Dialogue: 0,0:00:37.28,0:00:38.64,Sub,,0,0,0,,por eso no debemos
+Dialogue: 0,0:00:38.64,0:00:40.10,Sub,,0,0,0,,{\c&H006F80C2&}ignorar ninguna{\c&H00FFFFFF&} de las dos
+Dialogue: 0,0:00:40.10,0:00:41.28,Sub,,0,0,0,,La {\c&H006F80C2&}meta{\c&H00FFFFFF&} para la mayoría
+Dialogue: 0,0:00:41.28,0:00:42.16,Sub,,0,0,0,,de mis pacientes
+Dialogue: 0,0:00:42.16,0:00:43.58,Sub,,0,0,0,,es menos de {\c&H006F80C2&}130{\c&H00FFFFFF&}
+Dialogue: 0,0:00:43.58,0:00:45.38,Sub,,0,0,0,,la de {\c&H006F80C2&}arriba{\c&H00FFFFFF&} o sistólica
+Dialogue: 0,0:00:45.38,0:00:46.28,Sub,,0,0,0,,y menos de {\c&H006F80C2&}80{\c&H00FFFFFF&}
+Dialogue: 0,0:00:46.28,0:00:47.82,Sub,,0,0,0,,la de {\c&H006F80C2&}abajo{\c&H00FFFFFF&} o diastólica
+Dialogue: 0,0:00:47.82,0:00:49.14,Sub,,0,0,0,,Tu cardiólogo te dice
+Dialogue: 0,0:00:49.14,0:00:50.38,Sub,,0,0,0,,{\c&H006F80C2&}cuál es tu meta{\c&H00FFFFFF&}
+Dialogue: 0,0:00:50.38,0:00:50.90,Sub,,0,0,0,,Ahora,
+Dialogue: 0,0:00:50.90,0:00:51.84,Sub,,0,0,0,,toma tu {\c&H006F80C2&}tensión hoy{\c&H00FFFFFF&}
+Dialogue: 0,0:00:51.84,0:00:53.28,Sub,,0,0,0,,y fíjate primero
+Dialogue: 0,0:00:53.28,0:00:54.80,Sub,,0,0,0,,en el número de {\c&H006F80C2&}arriba{\c&H00FFFFFF&}
+Dialogue: 0,0:00:54.80,0:00:55.64,Sub,,0,0,0,,y {\c&H006F80C2&}escríbemelo{\c&H00FFFFFF&}
+Dialogue: 0,0:00:55.64,0:00:56.98,Sub,,0,0,0,,en los comentarios
+Dialogue: 0,0:00:56.98,0:00:58.36,Sub,,0,0,0,,Por favor {\c&H006F80C2&}guarda{\c&H00FFFFFF&} este video
+Dialogue: 0,0:00:58.36,0:00:59.48,Sub,,0,0,0,,para no olvidarlo
+Dialogue: 1,0:00:19.08,0:00:32.18,Top,,0,0,0,,{\fad(150,100)}Después de los 50: mira el de {\c&H006F80C2&}ARRIBA
+Dialogue: 1,0:00:32.21,0:00:40.08,Top,,0,0,0,,{\fad(150,100)}Jóvenes: ojo con el de {\c&H006F80C2&}ABAJO
+Dialogue: 1,0:00:40.10,0:00:50.28,Hook,,0,0,0,,{\fad(150,100)}Meta: {\c&H006F80C2&}< 130/80
+Dialogue: 1,0:00:50.33,0:00:59.48,Top,,0,0,0,,{\fad(150,100)}Guárdalo y cuéntame {\c&H006F80C2&}tu número de arriba
