@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Cormorant+Garamond:ital,wght@0,600;0,700;1,500;1,600&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1920px;overflow:hidden;font-family:Poppins,sans-serif}
+.s{position:relative;width:1080px;height:1920px;background:radial-gradient(ellipse at 50% 20%,#6A2A68 0%,#4E1D4F 45%,#2E0F30 100%);color:#fff;overflow:hidden}
+.snow{position:absolute;color:#E9B8AA;opacity:.55;font-family:serif}
+.top{position:absolute;top:220px;width:100%;text-align:center}
+.kick{font-family:Cinzel;font-weight:500;letter-spacing:10px;font-size:30px;color:#E2A797}
+.h{font-family:'Cormorant Garamond';font-weight:700;font-size:118px;line-height:.95;margin-top:18px}
+.h i{font-weight:600;color:#E2A797}
+.line{width:260px;height:2px;margin:34px auto 0;background:linear-gradient(90deg,transparent,#C2806F,transparent)}
+.photo{position:absolute;left:90px;width:900px;background:#fff;padding:22px 22px 22px;border-radius:14px;box-shadow:0 30px 70px rgba(0,0,0,.45)}
+.photo img{display:block;width:100%;height:560px;object-fit:cover;border-radius:6px}
+.msg{position:absolute;width:100%;text-align:center;padding:0 110px}
+.msg p{font-family:'Cormorant Garamond';font-style:italic;font-weight:600;font-size:66px;line-height:1.1}
+.msg p b{color:#E2A797;font-weight:600}
+.msg small{display:block;margin-top:26px;font-size:30px;color:#EBD9E6;font-weight:400;line-height:1.45}
+.foot{position:absolute;bottom:270px;width:100%;text-align:center;font-family:Cinzel;font-size:24px;letter-spacing:7px;color:#E2A797}
+.foot span{display:block;font-family:'Cormorant Garamond';font-style:italic;letter-spacing:1px;font-size:30px;color:#EBD9E6;margin-top:10px}
+.heart{display:inline-block;width:26px;height:26px;vertical-align:middle;margin:0 10px}
+.tag{position:absolute;right:120px;background:#C2806F;color:#fff;font-weight:600;font-size:28px;padding:14px 30px;border-radius:40px;transform:rotate(4deg);box-shadow:0 10px 25px rgba(0,0,0,.3)}
+</style></head><body>
+<div class="s" id="s"></div>
+<script>
+const p=new URLSearchParams(location.search);const v=p.get('v')||'1';
+const heart='<svg class="heart" viewBox="0 0 24 24"><path fill="#C2806F" d="M12 21s-7.5-4.6-9.6-9.2C.9 8.3 3 4.5 6.7 4.5c2.1 0 3.6 1.2 4.3 2.4.7-1.2 2.2-2.4 4.3-2.4 3.7 0 5.8 3.8 4.3 7.3C19.5 16.4 12 21 12 21z"/></svg>';
+const data={
+ '1':{img:'posgrado.jpg',tag:'Con mi gente del posgrado',p:'Aprender juntos<br>también es <b>un regalo</b>',small:'Gracias, colegas y residentes,<br>por cuidar corazones con ciencia y cariño.'},
+ '2':{img:'amigas.jpg',tag:'Amigas que son familia',p:'Esas risas también<br>son <b>medicina</b>',small:'Cuidar el corazón también es abrazar,<br>agradecer y estar presentes.'}
+}[v];
+let snow='';const pos=[[80,180,40],[960,230,34],[170,560,26],[930,600,30],[60,1450,30],[1000,1380,38],[880,1700,26],[140,1760,34],[540,150,24]];
+pos.forEach(([x,y,s])=>snow+=`<div class="snow" style="left:${x}px;top:${y}px;font-size:${s}px">✻</div>`);
+document.getElementById('s').innerHTML=snow+`
+<div class="top"><div class="kick">FELIZ JUEVES</div><div class="h">Navidad es<br><i>compartir</i></div><div class="line"></div></div>
+<div class="photo" style="top:600px;transform:rotate(-2deg)"><img src="${data.img}"></div>
+<div class="tag" style="top:1170px">${data.tag}</div>
+<div class="msg" style="top:1275px"><p>${data.p}</p><small>${data.small}</small></div>
+<div class="foot">${heart}DRA. JAHZEEL VALERO · CARDIÓLOGA${heart}<span>Sin miedo y con ciencia</span></div>`;
+</script></body></html>
