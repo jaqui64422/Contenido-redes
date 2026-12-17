@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600;1,700&family=Cinzel:wght@500;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;background:#ddd}
+.s{position:relative;width:1080px;height:1920px;overflow:hidden;margin-bottom:20px;
+ background:radial-gradient(1100px 900px at 85% 8%,#F3E3EC 0%,rgba(243,227,236,0) 60%),
+            radial-gradient(900px 800px at 0% 95%,#F6E4DC 0%,rgba(246,228,220,0) 60%),#FBF6F3;
+ font-family:Poppins,sans-serif;color:#3E1640}
+/* adornos */
+.orn{position:absolute;top:0;width:100%;height:330px;pointer-events:none}
+.snow{position:absolute;opacity:.55}
+.holly{position:absolute}
+/* textos comunes */
+.serie{position:absolute;top:300px;left:0;right:0;text-align:center;
+ font-family:Cinzel;font-weight:500;font-size:25px;letter-spacing:.3em;color:#B06F66;white-space:nowrap}
+.serie:before,.serie:after{content:"";display:inline-block;width:56px;height:2px;background:#C2806F;vertical-align:middle;margin:0 20px}
+.grad{background:linear-gradient(180deg,#6A2A68,#3E1640);-webkit-background-clip:text;color:transparent}
+.rose{font-style:italic;background:linear-gradient(180deg,#C98A78,#A9645B);-webkit-background-clip:text;color:transparent}
+.pie{position:absolute;bottom:300px;left:0;right:0;text-align:center}
+.pie .n{font-family:Cinzel;font-weight:500;font-size:24px;letter-spacing:.34em;color:#4A2148}
+.pie .l{font-family:'Cormorant Garamond';font-style:italic;font-weight:600;font-size:34px;color:#B06F66;margin-top:10px}
+/* portada */
+.h1{position:absolute;top:380px;left:0;right:0;text-align:center;font-family:'Cormorant Garamond';font-weight:700;
+ font-size:170px;line-height:.95}
+.sub{position:absolute;top:790px;left:90px;right:90px;text-align:center;font-size:44px;font-weight:500;line-height:1.32;color:#4A2148}
+.sub b{font-weight:600;color:#B06F66}
+.sticker{position:absolute;background:linear-gradient(135deg,#6A2A68,#3E1640);color:#fff;font-weight:600;font-size:27px;
+ padding:14px 28px;border-radius:40px;box-shadow:0 10px 24px rgba(62,22,64,.28);white-space:nowrap}
+.foto{position:absolute;filter:drop-shadow(0 18px 30px rgba(62,22,64,.22))}
+.toque{position:absolute;font-family:'Cormorant Garamond';font-style:italic;font-weight:700;font-size:46px;color:#A9645B;
+ border:3px dashed #C2806F;border-radius:60px;padding:8px 34px;background:rgba(255,255,255,.55);transform:rotate(-5deg)}
+/* consejo */
+.num{position:absolute;top:360px;left:90px;font-family:'Cormorant Garamond';font-style:italic;font-weight:700;font-size:250px;line-height:1;
+ background:linear-gradient(180deg,#D9A493,#A9645B);-webkit-background-clip:text;color:transparent}
+.de{position:absolute;top:440px;left:250px;font-family:Cinzel;font-size:24px;letter-spacing:.25em;color:#B06F66}
+.icon{position:absolute;top:350px;right:90px;width:270px;height:270px;border-radius:50%;
+ background:linear-gradient(160deg,#FFFFFF,#F1E6EC);box-shadow:0 24px 50px rgba(62,22,64,.16),inset 0 0 0 3px #E8D6E0;
+ display:flex;align-items:center;justify-content:center}
+.h2{position:absolute;top:660px;left:90px;right:90px;font-family:'Cormorant Garamond';font-weight:700;font-size:108px;line-height:1}
+.txt{position:absolute;top:1000px;left:90px;right:90px;font-size:41px;line-height:1.42;color:#4A2148}
+.txt b{font-weight:600;color:#A9645B}
+.card{position:absolute;top:1270px;left:90px;right:90px;border-radius:44px;padding:40px 48px 42px;
+ background:linear-gradient(135deg,#6A2A68,#3E1640);color:#fff;box-shadow:0 24px 50px rgba(62,22,64,.28)}
+.card .k{font-family:Cinzel;font-weight:700;font-size:23px;letter-spacing:.28em;color:#E7B8A6;margin-bottom:14px}
+.card .v{font-size:38px;line-height:1.38;font-weight:500}
+.card .v b{color:#F1C2B0;font-weight:600}
+.mini{position:absolute;bottom:300px;left:0;right:0;text-align:center;font-family:Cinzel;font-size:22px;letter-spacing:.34em;color:#9C7A93}
+/* cierre */
+.list{position:absolute;top:790px;left:90px;right:90px}
+.li{display:flex;align-items:center;gap:24px;background:#fff;border-radius:30px;padding:26px 32px;margin-bottom:22px;
+ box-shadow:0 12px 30px rgba(62,22,64,.10);font-size:34px;font-weight:500;color:#3E1640}
+.dot{width:22px;height:22px;border-radius:50%;background:linear-gradient(135deg,#C98A78,#A9645B);flex:none}
+.calm{position:absolute;top:1300px;left:90px;right:90px;font-size:40px;line-height:1.4;color:#4A2148;text-align:center}
+.calm b{color:#A9645B;font-weight:600}
+.hueco{position:absolute;border:3px dashed #C9A6C0;border-radius:36px;display:flex;align-items:center;justify-content:center;
+ font-family:Cinzel;font-size:22px;letter-spacing:.25em;color:#B89AAF;text-align:center;line-height:1.6}
+</style></head><body>
+
+<!-- plantilla de adornos: bolitas colgantes + copos + acebo -->
+<template id="adornos">
+<svg class="orn" viewBox="0 0 1080 330">
+ <defs>
+  <linearGradient id="gR" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#E2AE9C"/><stop offset="1" stop-color="#A9645B"/></linearGradient>
+  <linearGradient id="gC" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8A3D86"/><stop offset="1" stop-color="#3E1640"/></linearGradient>
+  <radialGradient id="sh" cx=".35" cy=".3" r=".5"><stop offset="0" stop-color="#fff" stop-opacity=".75"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+ </defs>
+ <g stroke="#C2806F" stroke-width="2"><line x1="790" y1="0" x2="790" y2="100"/><line x1="880" y1="0" x2="880" y2="150"/><line x1="975" y1="0" x2="975" y2="80"/></g>
+ <g><rect x="780" y="96" width="20" height="14" rx="3" fill="#C2806F"/><circle cx="790" cy="140" r="34" fill="url(#gC)"/><circle cx="790" cy="140" r="34" fill="url(#sh)"/></g>
+ <g><rect x="869" y="146" width="22" height="15" rx="3" fill="#C2806F"/><circle cx="880" cy="198" r="42" fill="url(#gR)"/><circle cx="880" cy="198" r="42" fill="url(#sh)"/>
+  <path d="M846 192 Q880 208 914 192" stroke="#fff" stroke-opacity=".6" stroke-width="3" fill="none"/></g>
+ <g><rect x="966" y="76" width="18" height="13" rx="3" fill="#C2806F"/><circle cx="975" cy="112" r="27" fill="url(#gR)"/><circle cx="975" cy="112" r="27" fill="url(#sh)"/></g>
+</svg>
+<svg class="snow" style="top:170px;left:90px" width="46" height="46" viewBox="-12 -12 24 24"><g stroke="#C2806F" stroke-width="1.6" stroke-linecap="round"><line x1="0" y1="-10" x2="0" y2="10"/><line x1="-8.7" y1="-5" x2="8.7" y2="5"/><line x1="-8.7" y1="5" x2="8.7" y2="-5"/></g></svg>
+<svg class="snow" style="top:235px;left:200px" width="28" height="28" viewBox="-12 -12 24 24"><g stroke="#B06F66" stroke-width="1.8" stroke-linecap="round"><line x1="0" y1="-10" x2="0" y2="10"/><line x1="-8.7" y1="-5" x2="8.7" y2="5"/><line x1="-8.7" y1="5" x2="8.7" y2="-5"/></g></svg>
+<svg class="snow" style="top:1700px;left:960px" width="40" height="40" viewBox="-12 -12 24 24"><g stroke="#C2806F" stroke-width="1.6" stroke-linecap="round"><line x1="0" y1="-10" x2="0" y2="10"/><line x1="-8.7" y1="-5" x2="8.7" y2="5"/><line x1="-8.7" y1="5" x2="8.7" y2="-5"/></g></svg>
+<svg class="snow" style="top:1660px;left:70px" width="30" height="30" viewBox="-12 -12 24 24"><g stroke="#B06F66" stroke-width="1.8" stroke-linecap="round"><line x1="0" y1="-10" x2="0" y2="10"/><line x1="-8.7" y1="-5" x2="8.7" y2="5"/><line x1="-8.7" y1="5" x2="8.7" y2="-5"/></g></svg>
+</template>
+
+<!-- acebo -->
+<template id="acebo">
+<svg class="holly" width="150" height="110" viewBox="0 0 150 110">
+ <path d="M70 60 C50 30 20 30 6 40 C18 44 16 54 8 60 C22 60 26 70 22 80 C40 70 58 72 70 60Z" fill="#6A2A68"/>
+ <path d="M80 60 C100 30 130 30 144 40 C132 44 134 54 142 60 C128 60 124 70 128 80 C110 70 92 72 80 60Z" fill="#4E1E4C"/>
+ <circle cx="66" cy="62" r="13" fill="#C2806F"/><circle cx="86" cy="64" r="13" fill="#A9645B"/><circle cx="76" cy="48" r="13" fill="#D99A86"/>
+ <circle cx="72" cy="44" r="4" fill="#fff" opacity=".6"/>
+</svg>
+</template>
+
+<!-- 1 · PORTADA -->
+<section class="s" id="s1">
+ <div class="serie">Navidad con el corazón contento</div>
+ <div class="h1"><span class="grad">Una Navidad</span><br><span class="rose">feliz</span></div>
+ <div class="sticker" style="top:600px;right:40px;font-size:25px;transform:rotate(-7deg)">Sin culpa y sin sustos ✨</div>
+ <div class="sub">5 consejos de tu cardióloga para <b>disfrutar las fiestas</b> y empezar 2027 con el corazón en paz</div>
+ <img class="foto" src="foto.png" style="top:1030px;right:90px;width:440px;height:440px">
+ <div class="toque" style="top:1180px;left:70px">Toca y te cuento</div>
+ <svg style="position:absolute;top:1250px;left:300px" width="260" height="140" viewBox="0 0 260 140"><path d="M10 30 C80 130 170 130 240 70" stroke="#C2806F" stroke-width="4" stroke-dasharray="4 12" stroke-linecap="round" fill="none"/><path d="M216 62l26 6-10 24" stroke="#C2806F" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+ <div class="pie"><div class="n">Dra. Jahzeel Valero · Cardióloga</div><div class="l">Sin miedo y con ciencia</div></div>
+</section>
+
+<!-- 2 · CONSEJO 1 -->
+<section class="s" id="s2">
+ <div class="num">1</div><div class="de">de 5</div>
+ <div class="icon"><svg width="170" height="170" viewBox="0 0 100 100"><circle cx="50" cy="55" r="34" fill="#fff" stroke="#C2806F" stroke-width="4"/><circle cx="50" cy="55" r="22" fill="none" stroke="#E8D6E0" stroke-width="3"/><rect x="38" y="44" width="24" height="20" rx="4" fill="#6A2A68"/><path d="M38 54h24M50 44v20" stroke="#C2806F" stroke-width="2.5"/><path d="M10 25v20M6 25v10M14 25v10M10 45v30" stroke="#A9645B" stroke-width="3" stroke-linecap="round"/><path d="M90 25c-6 6-6 18 0 22v28" stroke="#A9645B" stroke-width="3" fill="none" stroke-linecap="round"/></svg></div>
+ <div class="h2"><span class="grad">Disfruta la hallaca…</span><br><span class="rose">sin carrera</span></div>
+ <div class="txt">Nadie te pide que dejes tus platos favoritos. El truco está en <b>la porción y el ritmo</b>: sírvete en plato pequeño, come despacio y conversa entre bocado y bocado.</div>
+ <div class="card"><div class="k">Truco de cardióloga</div><div class="v">Antes de repetir, <b>espera 20 minutos</b>. Es lo que tarda tu cuerpo en avisarte que ya estás satisfecho.</div></div>
+ <div class="mini">Una Navidad feliz · 1/5</div>
+</section>
+
+<!-- 3 · CONSEJO 2 -->
+<section class="s" id="s3">
+ <div class="num">2</div><div class="de">de 5</div>
+ <div class="icon"><svg width="170" height="170" viewBox="0 0 100 100"><g transform="rotate(-35 50 50)"><rect x="18" y="36" width="64" height="28" rx="14" fill="#fff" stroke="#6A2A68" stroke-width="4"/><path d="M50 36v28" stroke="#6A2A68" stroke-width="4"/><path d="M50 38h18a12 12 0 0 1 0 24H50z" fill="#C2806F"/></g><circle cx="78" cy="78" r="15" fill="#fff" stroke="#A9645B" stroke-width="3.5"/><path d="M78 70v8l5 4" stroke="#A9645B" stroke-width="3" stroke-linecap="round" fill="none"/></svg></div>
+ <div class="h2"><span class="grad">Tus pastillas</span><br><span class="rose">no toman vacaciones</span></div>
+ <div class="txt">Entre parrandas, viajes y trasnochos es fácil olvidar la dosis. Si tomas algo para la <b>tensión, el colesterol o el corazón</b>, sigue igual que siempre.</div>
+ <div class="card"><div class="k">Truco de cardióloga</div><div class="v">Pon una <b>alarma en el teléfono</b> y, si viajas, lleva tus pastillas en la cartera, no en la maleta.</div></div>
+ <div class="mini">Una Navidad feliz · 2/5</div>
+</section>
+
+<!-- 4 · CONSEJO 3 -->
+<section class="s" id="s4">
+ <div class="num">3</div><div class="de">de 5</div>
+ <div class="icon"><svg width="170" height="170" viewBox="0 0 100 100"><path d="M18 34h26l-4 52H22z" fill="#fff" stroke="#6A2A68" stroke-width="4" stroke-linejoin="round"/><path d="M18 34c0-12 26-12 26 0" fill="#6A2A68"/><g fill="#C2806F"><circle cx="27" cy="27" r="2"/><circle cx="35" cy="26" r="2"/><circle cx="31" cy="22" r="2"/></g><path d="M62 30h24l-4 24a8 8 0 0 1-16 0z" fill="#fff" stroke="#A9645B" stroke-width="4" stroke-linejoin="round"/><path d="M64 40h20l-2 14a8 8 0 0 1-16 0z" fill="#C2806F" opacity=".85"/><path d="M74 62v20M64 84h20" stroke="#A9645B" stroke-width="4" stroke-linecap="round"/></svg></div>
+ <div class="h2"><span class="grad">Ojo con la sal</span><br><span class="rose">y con el brindis</span></div>
+ <div class="txt">La hallaca y el pan de jamón <b>ya traen su sal</b>: no hace falta el salero en la mesa. Y para brindar, un vasito de ponche crema o una copa alcanza.</div>
+ <div class="card"><div class="k">Truco de cardióloga</div><div class="v">Por cada trago, <b>un vaso de agua</b> (con limón queda sabroso). Tu tensión te lo agradece al día siguiente.</div></div>
+ <div class="mini">Una Navidad feliz · 3/5</div>
+</section>
+
+<!-- 5 · CONSEJO 4 -->
+<section class="s" id="s5">
+ <div class="num">4</div><div class="de">de 5</div>
+ <div class="icon"><svg width="170" height="170" viewBox="0 0 100 100"><circle cx="54" cy="16" r="8" fill="#6A2A68"/><path d="M52 26l-8 26 12 10 2 26M46 40l-14 8M54 32l12 14 10 0M44 52l-12 34" stroke="#6A2A68" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none"/><path d="M80 22v20a5 5 0 1 1-4-5V22h12" stroke="#C2806F" stroke-width="3.5" fill="none" stroke-linecap="round"/></svg></div>
+ <div class="h2"><span class="grad">Después de cenar,</span><br><span class="rose">muévete</span></div>
+ <div class="txt">Una caminata suave de <b>10 a 15 minutos</b> ayuda a que la glicemia no se dispare después de comer. Y bailar gaitas con la familia… <b>también cuenta</b>.</div>
+ <div class="card"><div class="k">Truco de cardióloga</div><div class="v">Invita a todos a <b>caminar a ver las luces</b> del barrio. Ejercicio, conversación y foto navideña en uno.</div></div>
+ <div class="mini">Una Navidad feliz · 4/5</div>
+</section>
+
+<!-- 6 · CONSEJO 5 -->
+<section class="s" id="s6">
+ <div class="num">5</div><div class="de">de 5</div>
+ <div class="icon"><svg width="170" height="170" viewBox="0 0 100 100"><path d="M50 84C24 66 12 52 12 36a18 18 0 0 1 38-6 18 18 0 0 1 38 6c0 16-12 30-38 48z" fill="#fff" stroke="#6A2A68" stroke-width="4" stroke-linejoin="round"/><path d="M22 48h16l6-12 8 24 6-12h20" stroke="#C2806F" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+ <div class="h2"><span class="grad">Cuida tu calma</span><br><span class="rose">y tu descanso</span></div>
+ <div class="txt">El estrés y el trasnocho también suben la tensión. La cena no tiene que salir perfecta: <b>delega, duerme</b> lo que puedas y date permiso de disfrutar.</div>
+ <div class="card"><div class="k">Truco de cardióloga</div><div class="v">Haz esa <b>llamada a quien está lejos</b>. Los abrazos, aunque sean por videollamada, también cuidan el corazón.</div></div>
+ <div class="mini">Una Navidad feliz · 5/5</div>
+</section>
+
+<!-- 7 · CIERRE -->
+<section class="s" id="s7">
+ <div class="serie" style="top:290px">Y un último consejo</div>
+ <div class="h1" style="top:360px;font-size:124px"><span class="grad">Escucha a</span><br><span class="rose">tu corazón</span></div>
+ <div class="sub" style="top:640px;font-size:40px">Si en plenas fiestas sientes algo de esto, <b>no esperes a que pase diciembre</b>:</div>
+ <div class="list">
+  <div class="li"><span class="dot"></span>Dolor u opresión en el pecho que no se va</div>
+  <div class="li"><span class="dot"></span>Falta de aire que no es normal para ti</div>
+  <div class="li"><span class="dot"></span>Palpitaciones fuertes con mareo o desmayo</div>
+ </div>
+ <div class="calm" style="top:1180px">Ve a la emergencia. Consultar a tiempo <b>es cuidarte</b>, no exagerar. 💜</div>
+ <div class="hueco" style="top:1340px;left:140px;right:140px;height:150px">Aquí va el sticker<br>de encuesta</div>
+ <div class="pie" style="bottom:250px"><div class="l" style="font-size:38px">¡Feliz Navidad! · Dra. Jahzeel Valero</div></div>
+</section>
+
+<script>
+document.querySelectorAll('.s').forEach(s=>{
+  s.insertBefore(document.getElementById('adornos').content.cloneNode(true), s.firstChild);
+});
+document.querySelectorAll('[data-acebo]').forEach(h=>{
+  h.replaceWith(Object.assign(document.getElementById('acebo').content.firstElementChild.cloneNode(true),{style:h.getAttribute('style')}));
+});
+</script>
+</body></html>
