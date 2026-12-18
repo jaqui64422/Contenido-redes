@@ -84,12 +84,26 @@
   .firma .nom { font-family: 'Cinzel'; font-weight: 700; letter-spacing: 7px; font-size: 26px; color: #3E1640; }
   .firma .div { width: 260px; height: 2px; background: #C2806F; margin: 14px auto; }
   .firma .lema { font-family: 'Cormorant Garamond'; font-style: italic; font-size: 30px; color: #B06F66; }
+
+  /* versión A compacta: deja hueco para el sticker de encuesta */
+  .compacta .top { top: 120px; }
+  .compacta .ecg { top: 215px; }
+  .compacta .titulo { top: 350px; }
+  .compacta .titulo .pre { font-size: 36px; margin-bottom: 18px; }
+  .compacta .titulo h1 { font-size: 88px; }
+  .compacta .opciones { top: 780px; gap: 20px; }
+  .compacta .op { padding: 22px 32px; border-radius: 30px; }
+  .compacta .op .ico { flex-basis: 72px; height: 72px; font-size: 38px; }
+  .compacta .op p { font-size: 36px; }
+  .compacta .op p small { font-size: 26px; }
+  .compacta .nota { bottom: 215px; font-size: 38px; }
+  .compacta .firma { bottom: 90px; }
 </style>
 </head>
 <body>
 
 <!-- VERSIÓN A: con las opciones dibujadas (para responder por DM / stickers de emoji) -->
-<section class="story" id="conopciones">
+<section class="story compacta" id="conopciones">
   <div class="blob b1"></div><div class="blob b2"></div>
   <svg class="ecg" viewBox="0 0 1080 120" height="120" preserveAspectRatio="none">
     <path d="M0 60 H380 L410 60 L430 20 L455 105 L480 10 L505 60 H1080" fill="none" stroke="#C2806F" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
