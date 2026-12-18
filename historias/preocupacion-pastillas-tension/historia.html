@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600;1,700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { background: #222; }
+  .story {
+    width: 1080px; height: 1920px; position: relative; overflow: hidden;
+    background: radial-gradient(120% 80% at 50% 0%, #FBF4F1 0%, #F6E9E6 55%, #EFDCDA 100%);
+    font-family: 'Poppins', sans-serif; color: #3E1640;
+    margin-bottom: 40px;
+  }
+  /* decoración */
+  .blob { position: absolute; border-radius: 50%; filter: blur(2px); }
+  .b1 { width: 620px; height: 620px; right: -260px; top: -200px; background: radial-gradient(circle, rgba(194,128,111,.28), rgba(194,128,111,0) 70%); }
+  .b2 { width: 700px; height: 700px; left: -320px; bottom: -260px; background: radial-gradient(circle, rgba(106,42,104,.18), rgba(106,42,104,0) 70%); }
+  .ecg { position: absolute; left: 0; right: 0; top: 270px; opacity: .35; }
+
+  .top {
+    position: absolute; top: 150px; left: 0; right: 0; text-align: center;
+  }
+  .serie {
+    display: inline-block; font-family: 'Cinzel', serif; font-weight: 700;
+    letter-spacing: 6px; font-size: 26px; color: #fff;
+    background: linear-gradient(90deg, #6A2A68, #3E1640);
+    padding: 16px 34px; border-radius: 60px;
+    box-shadow: 0 10px 30px rgba(62,22,64,.25);
+  }
+
+  .titulo {
+    position: absolute; top: 420px; left: 90px; right: 90px; text-align: center;
+  }
+  .titulo .pre {
+    font-family: 'Poppins'; font-weight: 600; font-size: 40px; color: #B06F66;
+    letter-spacing: 1px; margin-bottom: 26px;
+  }
+  .titulo h1 {
+    font-family: 'Cormorant Garamond', serif; font-weight: 700;
+    font-size: 104px; line-height: 1.02; color: #3E1640;
+  }
+  .titulo h1 em { font-style: italic; color: #C2806F; }
+  .titulo h1 .pill {
+    display: inline-block; background: #6A2A68; color: #fff; font-style: normal;
+    padding: 0 26px 8px; border-radius: 26px; transform: rotate(-2deg);
+  }
+
+  .opciones {
+    position: absolute; top: 1010px; left: 110px; right: 110px;
+    display: flex; flex-direction: column; gap: 28px;
+  }
+  .op {
+    background: #fff; border-radius: 34px; padding: 30px 36px;
+    display: flex; align-items: center; gap: 28px;
+    box-shadow: 0 12px 34px rgba(62,22,64,.12);
+    border: 3px solid rgba(194,128,111,.35);
+  }
+  .op .ico {
+    flex: 0 0 86px; height: 86px; border-radius: 50%;
+    background: linear-gradient(135deg, #F6E3DE, #EBCFC9);
+    display: flex; align-items: center; justify-content: center; font-size: 46px;
+  }
+  .op p { font-size: 40px; font-weight: 600; line-height: 1.2; color: #3E1640; }
+  .op p small { display: block; font-size: 28px; font-weight: 400; color: #8A5A78; margin-top: 4px; }
+
+  .hueco {
+    position: absolute; top: 1030px; left: 140px; right: 140px; height: 470px;
+    border: 4px dashed rgba(106,42,104,.35); border-radius: 40px;
+    display: flex; align-items: center; justify-content: center; text-align: center;
+    font-size: 30px; color: rgba(106,42,104,.55); padding: 40px;
+  }
+
+  .nota {
+    position: absolute; bottom: 250px; left: 120px; right: 120px; text-align: center;
+    font-family: 'Cormorant Garamond'; font-style: italic; font-weight: 600;
+    font-size: 46px; color: #6A2A68; line-height: 1.2;
+  }
+  .nota b { color: #C2806F; }
+
+  .firma {
+    position: absolute; bottom: 120px; left: 0; right: 0; text-align: center;
+  }
+  .firma .nom { font-family: 'Cinzel'; font-weight: 700; letter-spacing: 7px; font-size: 26px; color: #3E1640; }
+  .firma .div { width: 260px; height: 2px; background: #C2806F; margin: 14px auto; }
+  .firma .lema { font-family: 'Cormorant Garamond'; font-style: italic; font-size: 30px; color: #B06F66; }
+</style>
+</head>
+<body>
+
+<!-- VERSIÓN A: con las opciones dibujadas (para responder por DM / stickers de emoji) -->
+<section class="story" id="conopciones">
+  <div class="blob b1"></div><div class="blob b2"></div>
+  <svg class="ecg" viewBox="0 0 1080 120" height="120" preserveAspectRatio="none">
+    <path d="M0 60 H380 L410 60 L430 20 L455 105 L480 10 L505 60 H1080" fill="none" stroke="#C2806F" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+  </svg>
+  <div class="top"><span class="serie">ME LO PREGUNTAN EN CONSULTA</span></div>
+
+  <div class="titulo">
+    <div class="pre">Con toda confianza 🤍</div>
+    <h1>¿Qué te <em>preocupa</em> cuando tomas tu <span class="pill">pastilla</span> de la tensión?</h1>
+  </div>
+
+  <div class="opciones">
+    <div class="op"><div class="ico">🫘</div><p>Que se me dañen los riñones</p></div>
+    <div class="op"><div class="ico">⏳</div><p>Tener que tomarla toda la vida</p></div>
+    <div class="op"><div class="ico">🩺</div><p>Que no me la controle, Dra.<small>«Me la tomo y sigue alta»</small></p></div>
+  </div>
+
+  <div class="nota">Vota y esta semana te respondo <b>la más votada</b>, sin miedo y con ciencia.</div>
+
+  <div class="firma">
+    <div class="nom">DRA. JAHZEEL VALERO</div>
+    <div class="div"></div>
+    <div class="lema">Cardiología</div>
+  </div>
+</section>
+
+<!-- VERSIÓN B: fondo limpio para poner el sticker de ENCUESTA nativo de Instagram -->
+<section class="story" id="parasticker">
+  <div class="blob b1"></div><div class="blob b2"></div>
+  <svg class="ecg" viewBox="0 0 1080 120" height="120" preserveAspectRatio="none">
+    <path d="M0 60 H380 L410 60 L430 20 L455 105 L480 10 L505 60 H1080" fill="none" stroke="#C2806F" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+  </svg>
+  <div class="top"><span class="serie">ME LO PREGUNTAN EN CONSULTA</span></div>
+
+  <div class="titulo">
+    <div class="pre">Con toda confianza 🤍</div>
+    <h1>¿Qué te <em>preocupa</em> cuando tomas tu <span class="pill">pastilla</span> de la tensión?</h1>
+  </div>
+
+  <div class="nota" style="bottom:270px">Vota y esta semana te respondo <b>la más votada</b>, sin miedo y con ciencia.</div>
+
+  <div class="firma">
+    <div class="nom">DRA. JAHZEEL VALERO</div>
+    <div class="div"></div>
+    <div class="lema">Cardiología</div>
+  </div>
+</section>
+
+</body>
+</html>
