@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600;1,700&family=Cinzel:wght@500;700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1350px;overflow:hidden}
+.c{position:relative;width:1080px;height:1350px;overflow:hidden;
+ background:radial-gradient(900px 700px at 92% 4%,#F3E3EC 0%,rgba(243,227,236,0) 62%),
+            radial-gradient(800px 700px at 0% 100%,#F6E4DC 0%,rgba(246,228,220,0) 60%),#FBF6F3;
+ font-family:Poppins,sans-serif;color:#3E1640}
+.top{position:absolute;top:64px;left:80px;right:80px;display:flex;justify-content:space-between;align-items:center}
+.serie{font-family:Cinzel;font-weight:500;font-size:23px;letter-spacing:.3em;color:#B06F66;display:flex;align-items:center}
+.serie:before{content:"";width:50px;height:2px;background:#C2806F;margin-right:18px}
+.pill{font-weight:600;font-size:22px;color:#fff;background:#6A2A68;padding:8px 20px;border-radius:30px;letter-spacing:.05em}
+.etq{position:absolute;top:170px;left:80px;font-family:Cinzel;font-weight:700;font-size:20px;letter-spacing:.3em;color:#6A2A68;display:flex;align-items:center}
+.etq:before{content:"";width:40px;height:2px;background:#C2806F;margin-right:14px}
+h1{position:absolute;top:212px;left:80px;right:80px;font-family:'Cormorant Garamond';font-weight:700;font-size:104px;line-height:.98;color:#3E1640}
+h1 em{font-style:italic;background:linear-gradient(180deg,#C98A78,#A9645B);-webkit-background-clip:text;color:transparent;padding-right:8px}
+.card{position:absolute;top:470px;left:80px;width:440px;height:520px;border-radius:34px;overflow:hidden;
+ background:linear-gradient(160deg,#FFFFFF 0%,#F6E9F0 100%);box-shadow:0 24px 50px rgba(62,22,64,.14),inset 0 0 0 2px #EEDDE6}
+.card svg{position:absolute;inset:0}
+.chip{position:absolute;top:22px;left:22px;background:rgba(255,255,255,.85);backdrop-filter:blur(4px);color:#6A2A68;
+ font-weight:600;font-size:19px;padding:8px 16px;border-radius:20px;box-shadow:0 4px 12px rgba(62,22,64,.1)}
+.txt{position:absolute;top:490px;left:570px;right:80px}
+.txt p{font-size:30px;line-height:1.45;color:#4A2148}
+.txt b{font-weight:600;color:#6A2A68}
+.txt .hl{font-weight:600;color:#B06F66}
+.sep{width:70px;height:3px;background:#C2806F;border-radius:2px;margin:26px 0}
+.real{display:inline-flex;align-items:center;gap:14px;background:#fff;border-radius:22px;padding:16px 22px;box-shadow:0 10px 26px rgba(62,22,64,.10)}
+.real .ic{width:52px;height:52px;border-radius:50%;flex-shrink:0;background:linear-gradient(135deg,#C98A78,#6A2A68);display:flex;align-items:center;justify-content:center}
+.real span{font-family:'Cormorant Garamond';font-style:italic;font-weight:700;font-size:38px;color:#3E1640}
+.franja{position:absolute;top:1080px;left:80px;right:80px;height:120px;border-radius:28px;
+ background:linear-gradient(110deg,#F3E1EA,#F6E4DC);display:flex;align-items:center;gap:26px;padding:0 40px}
+.franja .ic{flex-shrink:0;width:70px;height:70px;border-radius:50%;background:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 16px rgba(62,22,64,.1)}
+.franja p{font-family:'Cormorant Garamond';font-weight:600;font-size:36px;line-height:1.15;color:#3E1640}
+.franja p em{font-style:italic;color:#A9645B}
+.pie{position:absolute;bottom:52px;left:80px;right:80px;display:flex;justify-content:space-between;font-size:21px;color:#6A2A68}
+.pie b{font-family:Cinzel;font-weight:500;letter-spacing:.22em;font-size:19px}
+.pie span{font-weight:600;color:#B06F66}
+
+.hero{position:absolute;top:450px;left:80px;right:80px;height:290px;border-radius:34px;
+ background:linear-gradient(160deg,#FFFFFF 0%,#F6E9F0 100%);box-shadow:0 24px 50px rgba(62,22,64,.12),inset 0 0 0 2px #EEDDE6}
+.hero svg{position:absolute;inset:0}
+.steps{position:absolute;top:780px;left:80px;right:80px;display:flex;gap:22px}
+.st{flex:1;background:#fff;border-radius:26px;padding:26px 22px 24px;box-shadow:0 12px 28px rgba(62,22,64,.10);position:relative}
+.st .n{width:46px;height:46px;border-radius:50%;background:linear-gradient(135deg,#C98A78,#6A2A68);color:#fff;font-weight:600;font-size:22px;display:flex;align-items:center;justify-content:center;margin-bottom:14px}
+.st h3{font-family:'Cormorant Garamond';font-weight:700;font-size:34px;line-height:1;color:#3E1640;margin-bottom:10px}
+.st h3 em{color:#A9645B}
+.st p{font-size:22px;line-height:1.4;color:#4A2148}
+.st p b{color:#B06F66;font-weight:600}
+</style></head><body><div class="c">
+
+<div class="top"><div class="serie">ME LO PREGUNTAN EN CONSULTA</div><div class="pill">4/10</div></div>
+<div class="etq">¿POR QUÉ PASA?</div>
+<h1>El efecto en tu <em>“batería”</em> celular</h1>
+
+<div class="hero">
+<svg viewBox="0 0 920 290" width="920" height="290">
+ <!-- bateria llena -->
+ <g transform="translate(70,95)">
+  <rect x="0" y="0" width="170" height="96" rx="20" fill="#fff" stroke="#6A2A68" stroke-width="6"/>
+  <rect x="172" y="30" width="14" height="36" rx="5" fill="#6A2A68"/>
+  <rect x="14" y="14" width="44" height="68" rx="8" fill="#8BBF9F"/><rect x="63" y="14" width="44" height="68" rx="8" fill="#8BBF9F"/><rect x="112" y="14" width="44" height="68" rx="8" fill="#8BBF9F"/>
+  <text x="93" y="150" text-anchor="middle" font-family="Poppins" font-weight="600" font-size="20" fill="#6A2A68">Con Q10</text>
+ </g>
+ <!-- flecha -->
+ <path d="M290 143 H380" stroke="#C2806F" stroke-width="5" stroke-dasharray="4 12" stroke-linecap="round"/>
+ <path d="M366 128 L384 143 L366 158" fill="none" stroke="#C2806F" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+ <!-- bateria baja -->
+ <g transform="translate(420,95)">
+  <rect x="0" y="0" width="170" height="96" rx="20" fill="#fff" stroke="#6A2A68" stroke-width="6"/>
+  <rect x="172" y="30" width="14" height="36" rx="5" fill="#6A2A68"/>
+  <rect x="14" y="14" width="44" height="68" rx="8" fill="#E7A894"/>
+  <rect x="63" y="14" width="44" height="68" rx="8" fill="none" stroke="#E6D6EE" stroke-width="3" stroke-dasharray="5 6"/>
+  <rect x="112" y="14" width="44" height="68" rx="8" fill="none" stroke="#E6D6EE" stroke-width="3" stroke-dasharray="5 6"/>
+  <text x="93" y="150" text-anchor="middle" font-family="Poppins" font-weight="600" font-size="20" fill="#B06F66">Menos Q10</text>
+ </g>
+ <!-- igual -->
+ <path d="M640 133 H680 M640 153 H680" stroke="#C2806F" stroke-width="5" stroke-linecap="round"/>
+ <!-- musculo cansado -->
+ <g transform="translate(735,45) scale(.88)">
+  <path d="M10 160 H118" stroke="#D9978A" stroke-width="50" stroke-linecap="round"/>
+  <path d="M118 160 V72" stroke="#D9978A" stroke-width="44" stroke-linecap="round"/>
+  <circle cx="120" cy="52" r="30" fill="#C9776A"/>
+  <ellipse cx="66" cy="132" rx="46" ry="30" fill="#E7A894"/>
+  <path d="M40 124 q26 -18 52 0" stroke="#fff" stroke-opacity=".7" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <path d="M168 40 l16 -10 M174 72 h20 M168 104 l16 10" stroke="#C2806F" stroke-width="5" stroke-linecap="round"/>
+  <text x="90" y="226" text-anchor="middle" font-family="Poppins" font-weight="600" font-size="20" fill="#6A2A68">Músculo cansado</text>
+ </g>
+</svg>
+</div>
+
+<div class="steps">
+ <div class="st"><div class="n">1</div><h3>Frena el <em>colesterol</em></h3><p>Bloquea una enzima en el <b>hígado</b>.</p></div>
+ <div class="st"><div class="n">2</div><h3>Baja la <em>Q10</em></h3><p>De paso, se produce menos <b>Coenzima Q10</b>: la energía del músculo.</p></div>
+ <div class="st"><div class="n">3</div><h3>Menos <em>energía</em></h3><p>El músculo se <b>fatiga y duele</b> más fácil.</p></div>
+</div>
+
+<div class="franja">
+ <div class="ic"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#6A2A68" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z"/></svg></div>
+ <p>Es una de las <em>explicaciones más estudiadas</em>, no la única.</p>
+</div>
+
+<div class="pie"><b>DRA. JAHZEEL VALERO · CARDIOLOGÍA</b><span>Desliza →</span></div>
+</div></body></html>
