@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600;1,700&family=Cinzel:wght@500;700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1350px;overflow:hidden}
+.c{position:relative;width:1080px;height:1350px;overflow:hidden;
+ background:radial-gradient(900px 700px at 92% 4%,#F3E3EC 0%,rgba(243,227,236,0) 62%),
+            radial-gradient(800px 700px at 0% 100%,#F6E4DC 0%,rgba(246,228,220,0) 60%),#FBF6F3;
+ font-family:Poppins,sans-serif;color:#3E1640}
+.top{position:absolute;top:64px;left:80px;right:80px;display:flex;justify-content:space-between;align-items:center}
+.serie{font-family:Cinzel;font-weight:500;font-size:23px;letter-spacing:.3em;color:#B06F66;display:flex;align-items:center}
+.serie:before{content:"";width:50px;height:2px;background:#C2806F;margin-right:18px}
+.pill{font-weight:600;font-size:22px;color:#fff;background:#6A2A68;padding:8px 20px;border-radius:30px;letter-spacing:.05em}
+.sticker{position:absolute;top:142px;right:84px;transform:rotate(6deg);
+ background:linear-gradient(135deg,#6A2A68,#3E1640);color:#fff;font-weight:600;font-size:25px;
+ padding:13px 26px;border-radius:40px;box-shadow:0 10px 24px rgba(62,22,64,.28);z-index:3}
+h1{position:absolute;top:200px;left:80px;right:70px;
+ font-family:'Cormorant Garamond';font-weight:700;font-size:114px;line-height:.98;letter-spacing:-.5px;color:#3E1640}
+h1 .dra{display:block;font-size:64px;font-weight:600;font-style:italic;color:#6A2A68;margin-bottom:10px}
+h1 em{font-style:italic;background:linear-gradient(180deg,#C98A78,#A9645B);-webkit-background-clip:text;color:transparent;padding-right:6px}
+h1 .mark{white-space:nowrap;padding:0 12px;margin-left:-12px;border-radius:12px;background:linear-gradient(180deg,transparent 60%,#F0D6DF 60%,#F0D6DF 86%,transparent 86%)}
+.line{position:absolute;top:700px;left:80px;width:90px;height:3px;background:#C2806F;border-radius:2px}
+.sub{position:absolute;top:728px;left:80px;width:560px;font-size:36px;font-weight:500;line-height:1.35;color:#4A2148}
+.sub b{font-weight:600;color:#B06F66}
+.foto{position:absolute;top:860px;right:60px;width:420px;height:420px;filter:drop-shadow(0 18px 30px rgba(62,22,64,.22))}
+.capsula{position:absolute;top:930px;left:440px;transform:rotate(-28deg) scale(.8)}
+.flecha{position:absolute;top:1000px;left:300px;z-index:2}
+.badge{position:absolute;top:1160px;left:80px;transform:rotate(-5deg);
+ border:3px dashed #C2806F;color:#B06F66;font-family:'Cormorant Garamond';font-style:italic;font-weight:700;font-size:44px;
+ padding:6px 30px;border-radius:50px;background:rgba(255,255,255,.75)}
+.pie{position:absolute;bottom:34px;left:0;right:0;text-align:center;font-family:Cinzel;font-weight:500;font-size:19px;letter-spacing:.35em;color:#6A2A68}
+</style></head><body><div class="c">
+
+<div class="top"><div class="serie">ME LO PREGUNTAN EN CONSULTA</div><div class="pill">1/10</div></div>
+<div class="sticker">Pregunta real 🦵💊</div>
+
+<h1><span class="dra">Dra.,</span>¿por qué me <em>duelen las rodillas</em> desde que tomo <span class="mark">Atorvastatina?</span></h1>
+
+<div class="line"></div>
+<div class="sub">La respuesta médica que necesitas leer <b>antes de dejar tu pastilla</b> 👉</div>
+
+<!-- cápsula dibujada -->
+<svg class="capsula" width="150" height="66" viewBox="0 0 150 66">
+ <rect x="3" y="3" width="144" height="60" rx="30" fill="#fff" stroke="#6A2A68" stroke-width="4"/>
+ <path d="M75 3 H117 A30 30 0 0 1 117 63 H75 Z" fill="#E9D3E1" stroke="#6A2A68" stroke-width="4" stroke-linejoin="round"/>
+ <path d="M24 20 Q30 14 40 14" fill="none" stroke="#C2806F" stroke-width="4" stroke-linecap="round"/>
+</svg>
+
+<!-- flecha punteada hacia la foto -->
+<svg class="flecha" width="330" height="170" viewBox="0 0 330 170">
+ <path d="M40 125 C 120 120, 220 110, 300 50" fill="none" stroke="#C2806F" stroke-width="5" stroke-dasharray="4 14" stroke-linecap="round"/>
+ <path d="M272 46 L305 45 L299 78" fill="none" stroke="#C2806F" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+
+<img class="foto" src="foto.png">
+<div class="badge">Desliza y te explico →</div>
+
+<div class="pie">DRA. JAHZEEL VALERO · CARDIÓLOGA</div>
+</div></body></html>
