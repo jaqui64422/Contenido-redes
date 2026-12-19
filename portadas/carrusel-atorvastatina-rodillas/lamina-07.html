@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600;1,700&family=Cinzel:wght@500;700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1350px;overflow:hidden}
+.c{position:relative;width:1080px;height:1350px;overflow:hidden;
+ background:radial-gradient(900px 700px at 92% 4%,#F3E3EC 0%,rgba(243,227,236,0) 62%),
+            radial-gradient(800px 700px at 0% 100%,#F6E4DC 0%,rgba(246,228,220,0) 60%),#FBF6F3;
+ font-family:Poppins,sans-serif;color:#3E1640}
+.top{position:absolute;top:64px;left:80px;right:80px;display:flex;justify-content:space-between;align-items:center}
+.serie{font-family:Cinzel;font-weight:500;font-size:23px;letter-spacing:.3em;color:#B06F66;display:flex;align-items:center}
+.serie:before{content:"";width:50px;height:2px;background:#C2806F;margin-right:18px}
+.pill{font-weight:600;font-size:22px;color:#fff;background:#6A2A68;padding:8px 20px;border-radius:30px;letter-spacing:.05em}
+.etq{position:absolute;top:170px;left:80px;font-family:Cinzel;font-weight:700;font-size:20px;letter-spacing:.3em;color:#6A2A68;display:flex;align-items:center}
+.etq:before{content:"";width:40px;height:2px;background:#C2806F;margin-right:14px}
+h1{position:absolute;top:212px;left:80px;right:80px;font-family:'Cormorant Garamond';font-weight:700;font-size:100px;line-height:.98;color:#3E1640}
+h1 em{font-style:italic;background:linear-gradient(180deg,#C98A78,#A9645B);-webkit-background-clip:text;color:transparent;padding-right:8px}
+.card{position:absolute;top:470px;left:80px;width:440px;height:520px;border-radius:34px;overflow:hidden;
+ background:linear-gradient(160deg,#FFFFFF 0%,#F6E9F0 100%);box-shadow:0 24px 50px rgba(62,22,64,.14),inset 0 0 0 2px #EEDDE6}
+.card svg{position:absolute;inset:0}
+.chip{position:absolute;top:22px;left:22px;background:rgba(255,255,255,.85);backdrop-filter:blur(4px);color:#6A2A68;
+ font-weight:600;font-size:19px;padding:8px 16px;border-radius:20px;box-shadow:0 4px 12px rgba(62,22,64,.1)}
+.txt{position:absolute;top:490px;left:570px;right:80px}
+.txt p{font-size:30px;line-height:1.45;color:#4A2148}
+.txt b{font-weight:600;color:#6A2A68}
+.txt .hl{font-weight:600;color:#B06F66}
+.sep{width:70px;height:3px;background:#C2806F;border-radius:2px;margin:26px 0}
+.real{display:inline-flex;align-items:center;gap:14px;background:#fff;border-radius:22px;padding:16px 22px;box-shadow:0 10px 26px rgba(62,22,64,.10)}
+.real .ic{width:52px;height:52px;border-radius:50%;flex-shrink:0;background:linear-gradient(135deg,#C98A78,#6A2A68);display:flex;align-items:center;justify-content:center}
+.real span{font-family:'Cormorant Garamond';font-style:italic;font-weight:700;font-size:38px;color:#3E1640}
+.franja{position:absolute;top:1120px;left:80px;right:80px;height:100px;border-radius:28px;
+ background:linear-gradient(110deg,#F3E1EA,#F6E4DC);display:flex;align-items:center;gap:26px;padding:0 40px}
+.franja .ic{flex-shrink:0;width:70px;height:70px;border-radius:50%;background:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 16px rgba(62,22,64,.1)}
+.franja p{font-family:'Cormorant Garamond';font-weight:600;font-size:35px;line-height:1.15;color:#3E1640}
+.franja p em{font-style:italic;color:#A9645B}
+.pie{position:absolute;bottom:52px;left:80px;right:80px;display:flex;justify-content:space-between;font-size:21px;color:#6A2A68}
+.pie b{font-family:Cinzel;font-weight:500;letter-spacing:.22em;font-size:19px}
+.pie span{font-weight:600;color:#B06F66}
+
+.intro{position:absolute;top:470px;left:80px;right:80px;font-size:31px;line-height:1.42;color:#4A2148}
+.intro b{color:#6A2A68;font-weight:600}.intro .hl{color:#C0563F;font-weight:600}
+.list{position:absolute;top:610px;left:80px;right:80px;display:flex;flex-direction:column;gap:20px}
+.it{display:flex;align-items:center;gap:26px;background:#fff;border-radius:26px;padding:24px 30px;box-shadow:0 12px 28px rgba(62,22,64,.09);border-left:8px solid #E9A24C}
+.it.r{border-left-color:#D9695F}
+.it .ico{flex-shrink:0;width:96px;height:96px;border-radius:50%;background:#FCEFD9;display:flex;align-items:center;justify-content:center}
+.it.r .ico{background:#FBE3DF}
+.it .ico svg{flex-shrink:0}
+.it h3{font-family:'Cormorant Garamond';font-weight:700;font-size:40px;line-height:1.05;color:#3E1640}
+.it p{font-size:23px;line-height:1.35;color:#6B4A67;margin-top:4px}
+.al{display:inline-flex;vertical-align:14px;margin-left:12px}
+</style></head><body><div class="c">
+
+<div class="top"><div class="serie">ME LO PREGUNTAN EN CONSULTA</div><div class="pill">7/10</div></div>
+<div class="etq">SEÑALES DE ALERTA</div>
+<h1>¿Cuándo debes <em>avisarme de inmediato?</em></h1>
+
+<div class="intro">El dolor leve es manejable, pero <span class="hl">busca atención médica urgente</span> si notas:</div>
+
+<div class="list">
+ <div class="it">
+  <div class="ico"><svg width="68" height="68" viewBox="0 0 48 48" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke="#C27A1E">
+   <path d="M6 40h9v-8h9v-8h9v-8h9"/><path d="M38 30v10M34 36l4 4 4-4" stroke="#D9695F"/></svg></div>
+  <div><h3>Debilidad muscular extrema</h3><p>Te cuesta levantar los brazos o subir escaleras.</p></div>
+ </div>
+ <div class="it">
+  <div class="ico"><svg width="64" height="64" viewBox="0 0 48 48">
+   <defs><linearGradient id="te" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#A8693A"/><stop offset="1" stop-color="#6E3B1E"/></linearGradient></defs>
+   <path d="M24 5C18 15 11 22 11 30a13 13 0 0 0 26 0c0-8-7-15-13-25z" fill="url(#te)" stroke="#C27A1E" stroke-width="3" stroke-linejoin="round"/>
+   <path d="M18 30a6 6 0 0 0 5 6" fill="none" stroke="#fff" stroke-opacity=".6" stroke-width="3" stroke-linecap="round"/></svg></div>
+  <div><h3>Orina de color oscuro</h3><p>Como té cargado o refresco de cola.</p></div>
+ </div>
+ <div class="it r">
+  <div class="ico"><svg width="70" height="70" viewBox="0 0 48 48" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke="#C2493F">
+   <circle cx="24" cy="9" r="4.5"/><path d="M24 15v15M14 20l10 2 10-2M24 30l-6 12M24 30l6 12"/>
+   <path d="M6 14l4 2M5 26h5M42 14l-4 2M43 26h-5" stroke="#E9A24C"/></svg></div>
+  <div><h3>Dolor intenso en todo el cuerpo</h3><p>Sin haber hecho ejercicio.</p></div>
+ </div>
+</div>
+
+<div class="franja">
+ <div class="ic"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#6A2A68" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></div>
+ <p>Son señales <em>poco frecuentes</em>, pero <em>no esperes</em> para consultar.</p>
+</div>
+
+<div class="pie"><b>DRA. JAHZEEL VALERO · CARDIOLOGÍA</b><span>Desliza →</span></div>
+</div></body></html>
