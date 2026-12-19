@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600;1,700&family=Cinzel:wght@500;700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1350px;overflow:hidden}
+.c{position:relative;width:1080px;height:1350px;overflow:hidden;
+ background:radial-gradient(900px 700px at 92% 4%,#F3E3EC 0%,rgba(243,227,236,0) 62%),
+            radial-gradient(800px 700px at 0% 100%,#F6E4DC 0%,rgba(246,228,220,0) 60%),#FBF6F3;
+ font-family:Poppins,sans-serif;color:#3E1640}
+.top{position:absolute;top:64px;left:80px;right:80px;display:flex;justify-content:space-between;align-items:center}
+.serie{font-family:Cinzel;font-weight:500;font-size:23px;letter-spacing:.3em;color:#B06F66;display:flex;align-items:center}
+.serie:before{content:"";width:50px;height:2px;background:#C2806F;margin-right:18px}
+.pill{font-weight:600;font-size:22px;color:#fff;background:#6A2A68;padding:8px 20px;border-radius:30px;letter-spacing:.05em}
+.etq{position:absolute;top:170px;left:80px;font-family:Cinzel;font-weight:700;font-size:20px;letter-spacing:.3em;color:#6A2A68;display:flex;align-items:center}
+.etq:before{content:"";width:40px;height:2px;background:#C2806F;margin-right:14px}
+h1{position:absolute;top:212px;left:80px;right:80px;font-family:'Cormorant Garamond';font-weight:700;font-size:104px;line-height:.98;color:#3E1640}
+h1 em{font-style:italic;background:linear-gradient(180deg,#C98A78,#A9645B);-webkit-background-clip:text;color:transparent;padding-right:8px}
+.card{position:absolute;top:470px;left:80px;width:440px;height:520px;border-radius:34px;overflow:hidden;
+ background:linear-gradient(160deg,#FFFFFF 0%,#F6E9F0 100%);box-shadow:0 24px 50px rgba(62,22,64,.14),inset 0 0 0 2px #EEDDE6}
+.card svg{position:absolute;inset:0}
+.chip{position:absolute;top:22px;left:22px;background:rgba(255,255,255,.85);backdrop-filter:blur(4px);color:#6A2A68;
+ font-weight:600;font-size:19px;padding:8px 16px;border-radius:20px;box-shadow:0 4px 12px rgba(62,22,64,.1)}
+.txt{position:absolute;top:490px;left:570px;right:80px}
+.txt p{font-size:30px;line-height:1.45;color:#4A2148}
+.txt b{font-weight:600;color:#6A2A68}
+.txt .hl{font-weight:600;color:#B06F66}
+.sep{width:70px;height:3px;background:#C2806F;border-radius:2px;margin:26px 0}
+.real{display:inline-flex;align-items:center;gap:14px;background:#fff;border-radius:22px;padding:16px 22px;box-shadow:0 10px 26px rgba(62,22,64,.10)}
+.real .ic{width:52px;height:52px;border-radius:50%;flex-shrink:0;background:linear-gradient(135deg,#C98A78,#6A2A68);display:flex;align-items:center;justify-content:center}
+.real span{font-family:'Cormorant Garamond';font-style:italic;font-weight:700;font-size:38px;color:#3E1640}
+.franja{position:absolute;top:1040px;left:80px;right:80px;height:150px;border-radius:28px;
+ background:linear-gradient(110deg,#F3E1EA,#F6E4DC);display:flex;align-items:center;gap:26px;padding:0 40px}
+.franja .ic{flex-shrink:0;width:70px;height:70px;border-radius:50%;background:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 16px rgba(62,22,64,.1)}
+.franja p{font-family:'Cormorant Garamond';font-weight:600;font-size:40px;line-height:1.15;color:#3E1640}
+.franja p em{font-style:italic;color:#A9645B}
+.pie{position:absolute;bottom:52px;left:80px;right:80px;display:flex;justify-content:space-between;font-size:21px;color:#6A2A68}
+.pie b{font-family:Cinzel;font-weight:500;letter-spacing:.22em;font-size:19px}
+.pie span{font-weight:600;color:#B06F66}
+</style></head><body><div class="c">
+
+<div class="top"><div class="serie">ME LO PREGUNTAN EN CONSULTA</div><div class="pill">2/10</div></div>
+<div class="etq">LO QUE SIENTES</div>
+<h1>No te estás volviendo <em>loco/a</em></h1>
+
+<div class="card">
+<svg viewBox="0 0 440 520" width="440" height="520">
+ <defs><radialGradient id="g" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#F2B9A8" stop-opacity=".75"/><stop offset="1" stop-color="#F2B9A8" stop-opacity="0"/></radialGradient></defs>
+ <ellipse cx="225" cy="462" rx="170" ry="16" fill="#EAD7E1"/>
+ <!-- silla -->
+ <g stroke="#B79AAE" stroke-width="10" stroke-linecap="round" fill="none">
+  <path d="M70 160 L80 330"/><path d="M70 330 H210"/><path d="M84 330 L76 455"/><path d="M200 330 L208 455"/>
+ </g>
+ <rect x="62" y="150" width="26" height="150" rx="13" fill="#E3CCD9"/>
+ <!-- pierna trasera -->
+ <path d="M205 300 L300 318 L296 448" stroke="#8C4F86" stroke-width="40" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+ <path d="M296 452 h42" stroke="#3E1640" stroke-width="18" stroke-linecap="round"/>
+ <!-- brillo de dolor en rodilla -->
+ <circle cx="312" cy="300" r="62" fill="url(#g)"/>
+ <!-- pierna delantera -->
+ <path d="M200 290 L305 296 L312 448" stroke="#6A2A68" stroke-width="44" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+ <path d="M312 452 h48" stroke="#2B0F2E" stroke-width="20" stroke-linecap="round"/>
+ <!-- torso inclinado -->
+ <path d="M205 282 L262 165" stroke="#C2806F" stroke-width="66" stroke-linecap="round"/>
+ <!-- brazo hacia la rodilla -->
+ <path d="M262 178 L292 238 L306 282" stroke="#D49A88" stroke-width="26" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+ <circle cx="308" cy="290" r="17" fill="#F1C9B8"/>
+ <!-- cuello y cabeza -->
+ <path d="M274 140 l8 -14" stroke="#F1C9B8" stroke-width="20" stroke-linecap="round"/>
+ <circle cx="292" cy="104" r="36" fill="#F1C9B8"/>
+ <path d="M258 100 C 258 64, 300 56, 324 82 C 312 78, 296 82, 288 96 C 280 92, 268 96, 262 116 Z" fill="#3E1640"/>
+ <circle cx="252" cy="112" r="16" fill="#3E1640"/>
+ <!-- gesto -->
+ <path d="M300 104 q6 -4 12 0" stroke="#6A2A68" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+ <path d="M302 124 q7 -4 13 1" stroke="#6A2A68" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+ <!-- marcas de dolor -->
+ <g stroke="#C2806F" stroke-width="6" stroke-linecap="round">
+  <path d="M352 268 l20 -14"/><path d="M360 300 h24"/><path d="M352 332 l20 14"/>
+ </g>
+</svg>
+<div class="chip">Al levantarte de la silla…</div>
+</div>
+
+<div class="txt">
+ <p>Si empezaste a tomar <b>atorvastatina</b> para bajar el colesterol y ahora sientes <span class="hl">rigidez, pesadez o dolor</span> en las rodillas y muslos…</p>
+ <div class="sep"></div>
+ <div class="real"><div class="ic"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></div><span>es un síntoma real.</span></div>
+</div>
+
+<div class="franja">
+ <div class="ic"><svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#6A2A68" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/><path d="M9 11h6M9 14h4"/></svg></div>
+ <p>Es una de las <em>consultas más frecuentes</em> en mi consultorio.</p>
+</div>
+
+<div class="pie"><b>DRA. JAHZEEL VALERO · CARDIOLOGÍA</b><span>Desliza →</span></div>
+</div></body></html>
