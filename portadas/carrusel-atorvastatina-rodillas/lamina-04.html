@@ -29,7 +29,7 @@ h1 em{font-style:italic;background:linear-gradient(180deg,#C98A78,#A9645B);-webk
 .real{display:inline-flex;align-items:center;gap:14px;background:#fff;border-radius:22px;padding:16px 22px;box-shadow:0 10px 26px rgba(62,22,64,.10)}
 .real .ic{width:52px;height:52px;border-radius:50%;flex-shrink:0;background:linear-gradient(135deg,#C98A78,#6A2A68);display:flex;align-items:center;justify-content:center}
 .real span{font-family:'Cormorant Garamond';font-style:italic;font-weight:700;font-size:38px;color:#3E1640}
-.franja{position:absolute;top:1080px;left:80px;right:80px;height:120px;border-radius:28px;
+.franja{position:absolute;top:1040px;left:80px;right:80px;height:120px;border-radius:28px;
  background:linear-gradient(110deg,#F3E1EA,#F6E4DC);display:flex;align-items:center;gap:26px;padding:0 40px}
 .franja .ic{flex-shrink:0;width:70px;height:70px;border-radius:50%;background:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 16px rgba(62,22,64,.1)}
 .franja p{font-family:'Cormorant Garamond';font-weight:600;font-size:36px;line-height:1.15;color:#3E1640}
@@ -38,9 +38,12 @@ h1 em{font-style:italic;background:linear-gradient(180deg,#C98A78,#A9645B);-webk
 .pie b{font-family:Cinzel;font-weight:500;letter-spacing:.22em;font-size:19px}
 .pie span{font-weight:600;color:#B06F66}
 
-.hero{position:absolute;top:450px;left:80px;right:80px;height:290px;border-radius:34px;
+.hero{position:absolute;top:460px;left:80px;right:80px;height:530px;border-radius:34px;
  background:linear-gradient(160deg,#FFFFFF 0%,#F6E9F0 100%);box-shadow:0 24px 50px rgba(62,22,64,.12),inset 0 0 0 2px #EEDDE6}
-.hero svg{position:absolute;inset:0}
+.hero svg{position:absolute;top:24px;left:0}
+.hero .cap{position:absolute;left:0;right:0;bottom:46px;text-align:center;font-family:'Cormorant Garamond';font-weight:700;font-size:46px;color:#3E1640;font-variant-numeric:lining-nums}
+.hero .cap em{font-style:italic;color:#A9645B}
+.hero .cap:before{content:"";display:block;width:70px;height:3px;background:#C2806F;border-radius:2px;margin:0 auto 26px}
 .steps{position:absolute;top:780px;left:80px;right:80px;display:flex;gap:22px}
 .st{flex:1;background:#fff;border-radius:26px;padding:26px 22px 24px;box-shadow:0 12px 28px rgba(62,22,64,.10);position:relative}
 .st .n{width:46px;height:46px;border-radius:50%;background:linear-gradient(135deg,#C98A78,#6A2A68);color:#fff;font-weight:600;font-size:22px;display:flex;align-items:center;justify-content:center;margin-bottom:14px}
@@ -55,7 +58,7 @@ h1 em{font-style:italic;background:linear-gradient(180deg,#C98A78,#A9645B);-webk
 <h1>El efecto en tu <em>“batería”</em> celular</h1>
 
 <div class="hero">
-<svg viewBox="0 0 920 290" width="920" height="290" font-family="Poppins">
+<svg viewBox="20 -14 880 300" width="920" height="314" font-family="Poppins">
  <!-- 1. Q10 bloqueada -->
  <g transform="translate(160,128)">
   <circle r="74" fill="#F6E4E8" stroke="#EAD0DA" stroke-width="3"/>
@@ -89,12 +92,7 @@ h1 em{font-style:italic;background:linear-gradient(180deg,#C98A78,#A9645B);-webk
   <text x="0" y="132" text-anchor="middle" font-weight="600" font-size="20" fill="#6A2A68">El músculo se fatiga</text>
  </g>
 </svg>
-</div>
-
-<div class="steps">
- <div class="st"><div class="n">1</div><h3>Frena el <em>colesterol</em></h3><p>Bloquea una enzima en el <b>hígado</b>.</p></div>
- <div class="st"><div class="n">2</div><h3>Baja la <em>Q10</em></h3><p>De paso, se produce menos <b>Coenzima Q10</b>: la energía del músculo.</p></div>
- <div class="st"><div class="n">3</div><h3>Menos <em>energía</em></h3><p>El músculo se <b>fatiga y duele</b> más fácil.</p></div>
+<div class="cap">Menos Q10 = <em>menos energía</em> para tu músculo</div>
 </div>
 
 <div class="franja">
