@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600;1,700&family=Cinzel:wght@500;700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1350px;overflow:hidden}
+.c{position:relative;width:1080px;height:1350px;overflow:hidden;
+ background:radial-gradient(900px 700px at 92% 4%,#F3E3EC 0%,rgba(243,227,236,0) 62%),
+            radial-gradient(800px 700px at 0% 100%,#F6E4DC 0%,rgba(246,228,220,0) 60%),#FBF6F3;
+ font-family:Poppins,sans-serif;color:#3E1640}
+.top{position:absolute;top:64px;left:80px;right:80px;display:flex;justify-content:space-between;align-items:center}
+.serie{font-family:Cinzel;font-weight:500;font-size:23px;letter-spacing:.3em;color:#B06F66;display:flex;align-items:center}
+.serie:before{content:"";width:50px;height:2px;background:#C2806F;margin-right:18px}
+.pill{font-weight:600;font-size:22px;color:#fff;background:#6A2A68;padding:8px 20px;border-radius:30px;letter-spacing:.05em}
+.etq{position:absolute;top:170px;left:80px;font-family:Cinzel;font-weight:700;font-size:20px;letter-spacing:.3em;color:#6A2A68;display:flex;align-items:center}
+.etq:before{content:"";width:40px;height:2px;background:#C2806F;margin-right:14px}
+h1{position:absolute;top:212px;left:80px;right:80px;font-family:'Cormorant Garamond';font-weight:700;font-size:104px;line-height:.98;color:#3E1640}
+h1 em{font-style:italic;background:linear-gradient(180deg,#C98A78,#A9645B);-webkit-background-clip:text;color:transparent;padding-right:8px}
+.card{position:absolute;top:470px;left:80px;width:440px;height:520px;border-radius:34px;overflow:hidden;
+ background:linear-gradient(160deg,#FFFFFF 0%,#F6E9F0 100%);box-shadow:0 24px 50px rgba(62,22,64,.14),inset 0 0 0 2px #EEDDE6}
+.card svg{position:absolute;inset:0}
+.chip{position:absolute;top:22px;left:22px;background:rgba(255,255,255,.85);backdrop-filter:blur(4px);color:#6A2A68;
+ font-weight:600;font-size:19px;padding:8px 16px;border-radius:20px;box-shadow:0 4px 12px rgba(62,22,64,.1)}
+.txt{position:absolute;top:490px;left:570px;right:80px}
+.txt p{font-size:30px;line-height:1.45;color:#4A2148}
+.txt b{font-weight:600;color:#6A2A68}
+.txt .hl{font-weight:600;color:#B06F66}
+.sep{width:70px;height:3px;background:#C2806F;border-radius:2px;margin:26px 0}
+.real{display:inline-flex;align-items:center;gap:14px;background:#fff;border-radius:22px;padding:16px 22px;box-shadow:0 10px 26px rgba(62,22,64,.10)}
+.real .ic{width:52px;height:52px;border-radius:50%;flex-shrink:0;background:linear-gradient(135deg,#C98A78,#6A2A68);display:flex;align-items:center;justify-content:center}
+.real span{font-family:'Cormorant Garamond';font-style:italic;font-weight:700;font-size:38px;color:#3E1640}
+.franja{position:absolute;top:1112px;left:80px;right:80px;height:110px;border-radius:28px;
+ background:linear-gradient(110deg,#F3E1EA,#F6E4DC);display:flex;align-items:center;gap:26px;padding:0 40px}
+.franja .ic{flex-shrink:0;width:70px;height:70px;border-radius:50%;background:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 16px rgba(62,22,64,.1)}
+.franja p{font-family:'Cormorant Garamond';font-weight:600;font-size:37px;line-height:1.15;color:#3E1640}
+.franja p em{font-style:italic;color:#A9645B}
+.pie{position:absolute;bottom:52px;left:80px;right:80px;display:flex;justify-content:space-between;font-size:21px;color:#6A2A68}
+.pie b{font-family:Cinzel;font-weight:500;letter-spacing:.22em;font-size:19px}
+.pie span{font-weight:600;color:#B06F66}
+
+.intro{position:absolute;top:465px;left:80px;right:80px;font-size:32px;line-height:1.45;color:#4A2148}
+.intro b{color:#6A2A68;font-weight:600}.intro .hl{color:#B06F66;font-weight:600}
+.row{position:absolute;top:655px;left:80px;right:80px;display:flex;gap:24px}
+.cd{flex:1;background:#fff;border-radius:28px;padding:34px 22px 30px;text-align:center;box-shadow:0 14px 32px rgba(62,22,64,.10)}
+.cd .ico{width:120px;height:120px;border-radius:50%;margin:0 auto 22px;background:linear-gradient(145deg,#F8E9EE,#F1DCE4);display:flex;align-items:center;justify-content:center}
+.cd .ico svg{flex-shrink:0}
+.cd h3{font-family:'Cormorant Garamond';font-weight:700;font-size:34px;line-height:1.02;color:#3E1640}
+.cd h3 em{font-style:italic;color:#A9645B}
+.cd .sm{font-size:20px;color:#7B5A78;margin-top:6px;font-weight:500}
+.cd .sep2{width:44px;height:3px;background:#E3BFB4;border-radius:2px;margin:16px auto}
+.cd p{font-size:21px;line-height:1.38;color:#4A2148}
+.emo{font-family:Poppins;font-style:normal;font-size:76px;vertical-align:8px}
+</style></head><body><div class="c">
+
+<div class="top"><div class="serie">ME LO PREGUNTAN EN CONSULTA</div><div class="pill">5/10</div></div>
+<div class="etq">OTRAS CAUSAS</div>
+<h1>¿Seguro que es<br><em>la pastilla?</em> <span class="emo">🤔</span></h1>
+
+<div class="intro">Antes de culpar al medicamento, debemos <b>descartar otras causas muy comunes</b> que suelen aparecer <span class="hl">a la misma edad</span> en que se receta la atorvastatina:</div>
+
+<div class="row">
+ <div class="cd">
+  <div class="ico"><svg width="76" height="76" viewBox="0 0 64 64"><g transform="rotate(-35 32 32)">
+   <g stroke="#6A2A68" stroke-width="6" fill="#6A2A68"><rect x="16" y="28" width="32" height="8" rx="2"/><circle cx="14" cy="26" r="7"/><circle cx="14" cy="38" r="7"/><circle cx="50" cy="26" r="7"/><circle cx="50" cy="38" r="7"/></g>
+   <g fill="#FBEDEF"><rect x="16" y="28" width="32" height="8" rx="2"/><circle cx="14" cy="26" r="7"/><circle cx="14" cy="38" r="7"/><circle cx="50" cy="26" r="7"/><circle cx="50" cy="38" r="7"/></g>
+  </g></svg></div>
+  <h3>Desgaste<br><em>articular</em></h3><div class="sm">(artrosis)</div>
+  <div class="sep2"></div><p>Dolor al caminar o subir escaleras.</p>
+ </div>
+ <div class="cd">
+  <div class="ico"><svg width="72" height="72" viewBox="0 0 64 64" fill="none" stroke="#6A2A68" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+   <circle cx="32" cy="32" r="11"/>
+   <path d="M32 6v7M32 51v7M6 32h7M51 32h7M13.6 13.6l5 5M45.4 45.4l5 5M13.6 50.4l5-5M45.4 18.6l5-5"/>
+  </svg></div>
+  <h3>Falta de<br><em style="white-space:nowrap">vitamina D</em></h3><div class="sm">(deficiencia severa)</div>
+  <div class="sep2"></div><p>Se mide con un examen de sangre.</p>
+ </div>
+ <div class="cd">
+  <div class="ico"><svg width="78" height="78" viewBox="0 0 64 64">
+   <rect x="28" y="4" width="8" height="56" rx="4" fill="#F4DCE2" stroke="#B79AAE" stroke-width="2"/>
+   <path d="M28 12h8M28 20h8M28 52h8" stroke="#B79AAE" stroke-width="2"/>
+   <g stroke="#6A2A68" stroke-width="6" fill="#6A2A68"><ellipse cx="21" cy="36" rx="9" ry="16" transform="rotate(-14 21 36)"/><ellipse cx="43" cy="36" rx="9" ry="16" transform="rotate(14 43 36)"/><rect x="22" y="39" width="20" height="8" rx="4"/></g>
+   <g fill="#E7A894"><ellipse cx="21" cy="36" rx="9" ry="16" transform="rotate(-14 21 36)"/><ellipse cx="43" cy="36" rx="9" ry="16" transform="rotate(14 43 36)"/><rect x="22" y="39" width="20" height="8" rx="4"/></g>
+  </svg></div>
+  <h3>Problemas de<br><em>tiroides</em></h3><div class="sm">(hipotiroidismo)</div>
+  <div class="sep2"></div><p>Se revisa con un examen (TSH).</p>
+ </div>
+</div>
+
+<div class="franja">
+ <div class="ic"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#6A2A68" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg></div>
+ <p>Unos exámenes sencillos pueden <em>aclarar la duda</em>.</p>
+</div>
+
+<div class="pie"><b>DRA. JAHZEEL VALERO · CARDIOLOGÍA</b><span>Desliza →</span></div>
+</div></body></html>
