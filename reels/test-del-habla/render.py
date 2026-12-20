@@ -7,9 +7,10 @@ IN = D + "habla/in.mp4"
 OUT = D + "habla/silent.mp4"
 W, H, FPS = 720, 1280, 30
 DUR = 30.70
-HOLD = 1.5                      # congelado final para leer el cierre
+HOLD = 0.0                      # el cierre continúa en el clip 2
 TOTAL = DUR + HOLD
 NF = int(round(TOTAL * FPS))
+PROG_OFF, PROG_TOTAL = 0.0, 30.70 + 17.27 + 1.2
 
 F = D + "fonts/"
 def pop(s): return ImageFont.truetype(F + "Poppins-ExtraBold.ttf", s)
@@ -178,12 +179,10 @@ ROWS = [  # (aparece, se marca, num, color, línea1, línea2)
 
 def end_card():
     f1, f2, f3 = corI(48), pop(46), popm(25)
-    w, h = 600, 250
+    w, h = 600, 190
     c = grad_box(w, h, 34); d = ImageDraw.Draw(c)
     d.text((w / 2, 58), "Tu corazón te está pidiendo", font=f1, fill=WHITE + (255,), anchor="mm")
-    d.text((w / 2, 122), "CALMA", font=cin(64), fill=ORO + (255,), anchor="mm")
-    d.line([(w / 2 - 90, 168), (w / 2 + 90, 168)], fill=ORO + (255,), width=2)
-    d.text((w / 2, 204), "Guárdalo para tu próxima caminata", font=f3, fill=CREAM + (255,), anchor="mm")
+    d.text((w / 2, 128), "CALMA", font=cin(64), fill=ORO + (255,), anchor="mm")
     return shadowed(c)
 
 def brand_tag():
@@ -195,7 +194,28 @@ def brand_tag():
     return c
 
 HOOK, TITLE, ENDC, TAG = hook_card(), title_card(), end_card(), brand_tag()
-P_NOAPP, P_NOWATCH = pill("Sin aparatos", icon="x"), pill("Sin reloj", icon="x")
+P_NOAPP = pill("Sin aparatos", icon="x")
+
+def watch_img(slash):
+    """reloj inteligente dibujado, con tachado que se traza (slash 0..1)"""
+    S = 300; c = Image.new("RGBA", (S, S), (0, 0, 0, 0)); d = ImageDraw.Draw(c)
+    cx, cy = S / 2, S / 2
+    d.rounded_rectangle([cx - 38, 8, cx + 38, 80], 14, fill=CIR2 + (255,))          # correa arriba
+    d.rounded_rectangle([cx - 38, S - 80, cx + 38, S - 8], 14, fill=CIR2 + (255,))  # correa abajo
+    d.rounded_rectangle([cx - 78, cy - 92, cx + 78, cy + 92], 40, fill=CIR1 + (255,), outline=ORO + (255,), width=6)
+    d.rounded_rectangle([cx - 62, cy - 76, cx + 62, cy + 76], 30, fill=(28, 10, 30, 255))
+    d.rounded_rectangle([cx + 76, cy - 22, cx + 88, cy + 10], 5, fill=ORO + (255,))  # corona
+    d.text((cx, cy - 34), "142", font=pop(46), fill=WHITE + (255,), anchor="mm")
+    d.text((cx, cy + 6), "lpm", font=popm(20), fill=ORO + (255,), anchor="mm")
+    ecg = [(-50, 40), (-24, 40), (-16, 26), (-8, 54), (2, 14), (12, 40), (50, 40)]
+    d.line([(cx + x, cy + y) for x, y in ecg], fill=ORO + (255,), width=4, joint="curve")
+    if slash > 0:
+        r = 128; d.ellipse([cx - r, cy - r, cx + r, cy + r], outline=ROSA + (255,), width=16)
+        k = min(1, slash); a = (cx - 90, cy - 90); b = (cx + 90, cy + 90)
+        d.line([a, (a[0] + (b[0] - a[0]) * k, a[1] + (b[1] - a[1]) * k)], fill=ROSA + (255,), width=18)
+    return shadowed(c, off=5, blur=10, alpha=90)
+WATCH0 = watch_img(0)
+P_NOWATCH = pill("¡No lo necesitas!", fg=WHITE, bg=CIR1, size=28)
 P_FRASE = pill("Di una frase completa", fg=WHITE, bg=CIR1, size=30)
 
 # ---------- subtítulos ----------
@@ -225,7 +245,7 @@ def draw_subs(frame, t):
         x += ww + sp
 
 # ---------- eventos con "pop" (para el audio) ----------
-POPS = [0.15, 4.9, 5.66, 6.82, 11.18, 12.68, 15.14, 19.14, 22.06, 24.08, 26.88, 29.36]
+POPS = [0.15, 4.9, 5.3, 5.85, 6.82, 11.18, 12.68, 15.14, 19.14, 22.06, 24.08, 26.88, 29.36]
 json.dump(POPS, open(D + "habla/pops.json", "w"))
 
 # ---------- render ----------
@@ -252,8 +272,14 @@ for n in range(NF):
     # degradado suave abajo para legibilidad
     # gancho
     s, a = anim(t, 0.1, 4.35); place(fr, HOOK, W / 2, 260, s, a)
-    s, a = anim(t, 4.9, 6.7);  place(fr, P_NOAPP, W / 2 - 130, 220, s, a, rot=-3)
-    s, a = anim(t, 5.66, 6.7); place(fr, P_NOWATCH, W / 2 + 150, 300, s, a, rot=3)
+    s, a = anim(t, 4.9, 6.75);  place(fr, P_NOAPP, W / 2 - 190, 150, s, a, rot=-4)
+    s, a = anim(t, 5.3, 6.75)
+    if a:
+        sl = (t - 5.85) / 0.3
+        wimg = WATCH0 if sl <= 0 else watch_img(sl)
+        wob = 4 * math.sin(t * 9) if t < 5.85 else 0          # vibra como notificación
+        place(fr, wimg, W / 2 + 80, 250, s * 0.95, a, rot=wob)
+    s, a = anim(t, 6.05, 6.75); place(fr, P_NOWATCH, W / 2 + 80, 420, s, a, rot=2)
     s, a = anim(t, 6.82, 10.5); place(fr, TITLE, W / 2, 250, s, a)
     s, a = anim(t, 11.18, 12.6); place(fr, P_FRASE, W / 2, 250, s, a)
     # semáforo que se va armando
@@ -273,7 +299,7 @@ for n in range(NF):
     # barra de progreso
     d = ImageDraw.Draw(fr)
     d.rectangle([0, H - 10, W, H], fill=(62, 22, 64, 160))
-    d.rectangle([0, H - 10, int(W * min(1, t / TOTAL)), H], fill=ORO + (255,))
+    d.rectangle([0, H - 10, int(W * min(1, (t + PROG_OFF) / PROG_TOTAL)), H], fill=ORO + (255,))
     place(fr, TAG, W / 2, H - 60, 1, 0.9)
     out = fr.convert("RGB")
     if only:
