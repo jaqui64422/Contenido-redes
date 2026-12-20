@@ -161,12 +161,11 @@ for i, p in enumerate(pops):
     fc.append(f"aevalsrc='0.5*sin(2*PI*(1200-900*t/0.09)*t)*exp(-38*t)':d=0.12:s=48000,adelay={ms}|{ms},apad[p{i}]")
     sfx_labels.append(f"[p{i}]")
 fc.append(f"{''.join(sfx_labels)}amix=inputs={len(pops)}:normalize=0,volume=0.22,aformat=channel_layouts=stereo[fx]")
-fc.append(f"[0:a]aformat=sample_rates=48000:channel_layouts=stereo,highpass=f=80,acompressor=threshold=-20dB:ratio=3:attack=5:release=120,"
-          f"loudnorm=I=-14:TP=-1.5:LRA=9[voz]")
+fc.append("[1:a]aformat=sample_rates=48000:channel_layouts=stereo,apad[voz]")
 fc.append("[voz][fx]amix=inputs=2:duration=first:normalize=0[a]")
 open(f"{S}/fc.txt", "w").write(";\n".join(fc))
 out = sys.argv[1] if len(sys.argv) > 1 else f"{S}/out.mp4"
-cmd = ["ffmpeg", "-v", "error", "-y", "-i", f"{S}/in/src.mp4", "-filter_complex_script", f"{S}/fc.txt",
+cmd = ["ffmpeg", "-v", "error", "-y", "-i", f"{S}/in/src.mp4", "-i", f"{S}/in/voz.wav", "-filter_complex_script", f"{S}/fc.txt",
        "-map", "[v]", "-map", "[a]", "-c:v", "libx264", "-preset", "medium", "-crf", "18", "-pix_fmt", "yuv420p",
        "-r", "30", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", "-t", str(DUR), out]
 print(len(pops), "pops"); subprocess.run(cmd, check=True); print("ok", out)

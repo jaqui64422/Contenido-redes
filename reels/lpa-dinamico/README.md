@@ -33,4 +33,4 @@ Toma única de 45,5 s, cámara frontal, 1080×1920.
 - **Detalles:** una barra de progreso en oro rosa arriba y un «pop» suave cada vez que entra un rótulo.
 - **Audio:** voz comprimida y normalizada a −14 LUFS, con espacio para música baja de Instagram.
 
-Para volver a generar el video: `python3 montaje.py salida.mp4` (las rutas de la fuente y de las tipografías están dentro del script).
+Para volver a generar el video: primero procesa la voz por separado con `loudnorm` y guárdala en `in/voz.wav` (así no se corta el final del audio); después ejecuta `python3 montaje.py salida.mp4`.
