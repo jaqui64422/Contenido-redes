@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,700;1,600;1,700&family=Cinzel:wght@500;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1350px;overflow:hidden}
+.c{position:relative;width:1080px;height:1350px;overflow:hidden;padding:0 70px;
+ background:radial-gradient(900px 700px at 90% 0%,#F3E3EC 0%,rgba(243,227,236,0) 60%),
+            radial-gradient(800px 700px at 0% 100%,#F6E4DC 0%,rgba(246,228,220,0) 60%),#FBF6F3;
+ font-family:Poppins,sans-serif;color:#3E1640}
+.serie{position:absolute;top:58px;left:0;right:0;text-align:center;
+ font-family:Cinzel;font-weight:500;font-size:21px;letter-spacing:.3em;color:#B06F66;white-space:nowrap}
+.serie:before,.serie:after{content:"";display:inline-block;width:46px;height:2px;background:#C2806F;vertical-align:middle;margin:0 18px}
+.head{position:absolute;top:118px;left:70px;right:70px;display:flex;align-items:center;gap:34px}
+.foto{width:230px;height:230px;flex:none;filter:drop-shadow(0 14px 24px rgba(62,22,64,.22))}
+.htxt .pre{font-size:30px;font-weight:500;color:#6A2A68}
+h1{font-family:'Cormorant Garamond';font-weight:700;font-size:118px;line-height:.95;
+ background:linear-gradient(180deg,#6A2A68,#3E1640);-webkit-background-clip:text;color:transparent}
+h1 em{font-style:italic;background:linear-gradient(180deg,#C98A78,#A9645B);-webkit-background-clip:text;color:transparent}
+.row{display:flex;align-items:center;gap:22px}.ico{font-size:84px;line-height:1}
+.htxt .sub{font-size:27px;color:#4A2148;margin-top:6px}
+.htxt .sub b{color:#B06F66;font-weight:600}
+.sticker{position:absolute;top:122px;right:62px;transform:rotate(7deg);
+ background:linear-gradient(135deg,#6A2A68,#3E1640);color:#fff;font-weight:600;font-size:22px;
+ padding:10px 22px;border-radius:40px;box-shadow:0 10px 22px rgba(62,22,64,.28)}
+.verdad{position:absolute;top:398px;left:70px;right:70px;border-radius:28px;padding:24px 34px;
+ background:#fff;box-shadow:0 14px 34px rgba(62,22,64,.10),inset 0 0 0 2px #EBD9E3;display:flex;align-items:center;gap:26px}
+.verdad .eq{flex:none;font-family:'Cormorant Garamond';font-weight:700;font-size:54px;color:#6A2A68;white-space:nowrap}
+.verdad .eq span{color:#B06F66}
+.verdad p{font-size:26px;line-height:1.35;color:#4A2148}
+.verdad p b{color:#B06F66;font-weight:700}
+.tit{position:absolute;top:582px;left:70px;font-family:Cinzel;font-weight:700;font-size:22px;letter-spacing:.22em;color:#6A2A68}
+.tips{position:absolute;top:626px;left:70px;right:70px;display:flex;flex-direction:column;gap:16px}
+.tip{display:flex;align-items:center;gap:24px;background:rgba(255,255,255,.82);border-radius:24px;padding:18px 26px;
+ box-shadow:0 8px 22px rgba(62,22,64,.08)}
+.n{flex:none;width:62px;height:62px;border-radius:50%;background:linear-gradient(135deg,#C98A78,#A9645B);color:#fff;
+ font-family:'Cormorant Garamond';font-weight:700;font-size:40px;display:flex;align-items:center;justify-content:center}
+.tip .e{flex:none;font-size:46px}
+.tip h3{font-size:28px;font-weight:600;color:#3E1640;line-height:1.2}
+.tip p{font-size:23px;color:#6B4A68;line-height:1.3;margin-top:3px}
+.olvido{position:absolute;top:1008px;left:70px;right:70px;border-radius:28px;padding:24px 34px;color:#fff;
+ background:linear-gradient(135deg,#6A2A68,#3E1640);box-shadow:0 16px 34px rgba(62,22,64,.25)}
+.olvido h3{font-family:'Cormorant Garamond';font-style:italic;font-weight:700;font-size:40px;color:#F0C2B4}
+.olvido p{font-size:24px;line-height:1.38;margin-top:4px}
+.olvido b{color:#F0C2B4;font-weight:600}
+.aviso{position:absolute;top:1182px;left:0;right:0;text-align:center;font-size:23px;font-weight:500;color:#6A2A68}
+.aviso b{color:#B06F66}
+.pie{position:absolute;top:1238px;left:0;right:0;text-align:center;font-family:Cinzel;font-weight:500;font-size:20px;letter-spacing:.33em;color:#6A2A68}
+.pie i{display:block;font-family:'Cormorant Garamond';font-style:italic;font-weight:600;font-size:27px;letter-spacing:.02em;color:#B06F66;margin-top:4px}
+</style></head><body><div class="c">
+<div class="serie">Me lo preguntan en consulta</div>
+<div class="sticker">Tu guía 📌</div>
+<div class="head">
+  <img class="foto" src="foto.png">
+  <div class="htxt">
+    <div class="pre">Elegiste…</div>
+    <div class="row"><h1><em id="palabra"></em></h1><span class="ico" id="ico"></span></div>
+    <div class="sub" id="sub"></div>
+  </div>
+</div>
+<div class="verdad">
+  <div class="eq">🌅 <span>=</span> 🌙</div>
+  <p>Mañana o noche <b>protegen igual</b>. Lo que cuida tu corazón es tomarla <b>todos los días, a la misma hora</b>.</p>
+</div>
+<div class="tit" id="tit"></div>
+<div class="tips" id="tips"></div>
+<div class="olvido">
+  <h3>¿Se te olvidó un día?</h3>
+  <p>Tómala apenas te acuerdes, <b>ese mismo día</b>. Si ya casi toca la siguiente, sáltala. <b>Nunca tomes doble dosis.</b></p>
+</div>
+<div class="aviso">⚠️ No cambies tu horario <b>sin hablarlo con tu médico</b></div>
+<div class="pie">Dra. Jahzeel Valero · Cardióloga<i>Sin miedo y con ciencia</i></div>
+</div>
+<script>
+const V={
+ manana:{palabra:'mañana',ico:'🌅',sub:'¡Buena elección! Así la haces <b>hábito</b>',tit:'3 trucos para tu mañana',tips:[
+  ['☕','Pégala a tu café','Deja la cajita al lado de la cafetera: café y pastilla, juntos.'],
+  ['💧','¿Tomas diurético? Perfecto','En la mañana es lo ideal: así no te levantas de noche a orinar.'],
+  ['🩺','¿Te mides la tensión en casa?','Hazlo antes de tomar la pastilla y antes del desayuno.']]},
+ noche:{palabra:'noche',ico:'🌙',sub:'¡Buena elección! Así la haces <b>hábito</b>',tit:'3 trucos para tu noche',tips:[
+  ['🪥','Pégala a tu cepillo de dientes','Deja la cajita en el baño: cepillo y pastilla, juntos.'],
+  ['💧','¿Tomas diurético?','Pregúntale a tu médico si te conviene en la mañana.'],
+  ['🚶‍♀️','Si te levantas de noche','Siéntate un momento en la cama antes de pararte, sin apuro.']]}
+};
+const v=V[new URLSearchParams(location.search).get('v')||'manana'];
+palabra.textContent=v.palabra;ico.textContent=v.ico;sub.innerHTML=v.sub;tit.textContent=v.tit;
+tips.innerHTML=v.tips.map((t,i)=>`<div class="tip"><div class="n">${i+1}</div><div class="e">${t[0]}</div><div><h3>${t[1]}</h3><p>${t[2]}</p></div></div>`).join('');
+</script>
+</body></html>
