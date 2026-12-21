@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600;1,700&family=Cinzel:wght@500;700&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#ddd;font-family:Poppins,sans-serif;color:#3E1640}
+.s{position:relative;width:1080px;height:1350px;overflow:hidden;margin:0 0 40px;
+ background:radial-gradient(900px 700px at 90% 5%,#F3E3EC 0%,rgba(243,227,236,0) 60%),
+            radial-gradient(800px 700px at 0% 100%,#F6E4DC 0%,rgba(246,228,220,0) 60%),#FBF6F3}
+.s.dark{background:radial-gradient(900px 700px at 85% 0%,#7A3478 0%,rgba(122,52,120,0) 60%),linear-gradient(160deg,#6A2A68,#3E1640);color:#F7EDEF}
+.pg{position:absolute;top:56px;right:64px;background:#6A2A68;color:#fff;font-weight:600;font-size:24px;padding:8px 22px;border-radius:30px}
+.dark .pg{background:#C2806F}
+.serie{position:absolute;top:64px;left:70px;font-family:Cinzel;font-weight:500;font-size:22px;letter-spacing:.3em;color:#B06F66}
+.serie:after{content:"";display:inline-block;width:70px;height:2px;background:#C2806F;vertical-align:middle;margin-left:18px}
+.pie{position:absolute;bottom:52px;left:0;right:0;text-align:center;font-family:Cinzel;font-weight:500;font-size:20px;letter-spacing:.34em;color:#6A2A68}
+.dark .pie{color:#E8C9BF}
+.desliza{position:absolute;bottom:46px;right:64px;font-weight:600;font-size:22px;color:#B06F66}
+.dark .desliza{color:#E8C9BF}
+h2{font-family:'Cormorant Garamond';font-weight:700;font-size:92px;line-height:.98;color:#4A1A4A}
+h2 em{font-style:italic;color:#B06F66}
+.dark h2{color:#fff}.dark h2 em{color:#E7A894}
+.wrap{position:absolute;top:170px;left:80px;right:80px}
+.lead{font-size:38px;line-height:1.38;font-weight:400;margin-top:34px;color:#4A2148}
+.lead b{font-weight:600;color:#6A2A68}
+.dark .lead{color:#F3E3EC}.dark .lead b{color:#E7A894}
+.card{background:#fff;border-radius:34px;box-shadow:0 18px 40px rgba(62,22,64,.12);padding:38px 44px}
+.gold{color:#B06F66}
+.chip{display:inline-block;font-family:Cinzel;font-weight:700;font-size:20px;letter-spacing:.2em;color:#fff;background:#C2806F;padding:8px 18px;border-radius:12px}
+/* adornos navideños discretos */
+.bola{position:absolute;border-radius:50%}
+.hilo{position:absolute;width:2px;background:#C2806F;opacity:.6}
+.copo{position:absolute;color:#C9A6C4;font-size:34px;opacity:.7}
+/* PORTADA */
+.p1 h1{position:absolute;top:150px;left:70px;right:70px;font-family:'Cormorant Garamond';font-weight:700;font-size:150px;line-height:.9;
+ background:linear-gradient(180deg,#6A2A68,#3E1640);-webkit-background-clip:text;color:transparent}
+.p1 h1 em{font-style:italic;background:linear-gradient(180deg,#C98A78,#A9645B);-webkit-background-clip:text;color:transparent}
+.p1 .sub{position:absolute;top:612px;left:70px;width:600px;font-size:38px;line-height:1.3;font-weight:500;color:#4A2148}
+.p1 .sub b{color:#B06F66;font-weight:600}
+.p1 .sticker{position:absolute;top:120px;right:70px;transform:rotate(7deg);background:linear-gradient(135deg,#6A2A68,#3E1640);color:#fff;
+ font-weight:600;font-size:26px;padding:14px 26px;border-radius:40px;box-shadow:0 10px 24px rgba(62,22,64,.28);z-index:3}
+.p1 .foto{position:absolute;bottom:120px;right:40px;width:520px;filter:drop-shadow(0 22px 36px rgba(62,22,64,.25))}
+.p1 .badge{position:absolute;top:820px;left:70px;transform:rotate(-6deg);border:3px dashed #C2806F;color:#B06F66;
+ font-family:'Cormorant Garamond';font-style:italic;font-weight:700;font-size:48px;padding:8px 32px;border-radius:50px;background:rgba(255,255,255,.75)}
+.p1 .flecha{position:absolute;top:900px;left:250px}
+.p1 .pie i{display:block;font-family:'Cormorant Garamond';font-style:italic;font-weight:600;font-size:30px;letter-spacing:.02em;color:#B06F66;margin-top:6px}
+/* stats */
+.big{font-family:'Cormorant Garamond';font-weight:700;font-size:170px;line-height:.9;color:#6A2A68}
+.big small{font-size:80px}
+.bars{display:flex;align-items:flex-end;gap:40px;height:330px;margin-top:20px}
+.bar{flex:1;border-radius:22px 22px 8px 8px;position:relative;display:flex;align-items:flex-start;justify-content:center;padding-top:18px;
+ font-weight:700;font-size:40px;color:#fff}
+.bar span{position:absolute;bottom:-56px;left:0;right:0;text-align:center;font-size:26px;font-weight:500;color:#4A2148}
+.list{list-style:none;margin-top:36px}
+.list li{display:flex;gap:26px;align-items:flex-start;background:#fff;border-radius:28px;padding:24px 30px;margin-bottom:20px;
+ box-shadow:0 12px 30px rgba(62,22,64,.10);font-size:31px;line-height:1.32}
+.list li .ic{flex:0 0 74px;height:74px;border-radius:50%;background:#F3E3EC;display:flex;align-items:center;justify-content:center;font-size:38px}
+.list li b{color:#6A2A68;font-weight:600}
+.dark .list li{background:rgba(255,255,255,.10);box-shadow:none;color:#F7EDEF}
+.dark .list li b{color:#E7A894}
+.dark .list li .ic{background:rgba(255,255,255,.14)}
+.num{flex:0 0 64px;height:64px;border-radius:50%;background:linear-gradient(135deg,#6A2A68,#3E1640);color:#fff;font-weight:700;font-size:30px;
+ display:flex;align-items:center;justify-content:center}
+.quote{font-family:'Cormorant Garamond';font-style:italic;font-weight:600;font-size:52px;line-height:1.15;color:#B06F66}
+</style></head><body>
+
+<!-- 1 PORTADA -->
+<section class="s p1" id="s1">
+ <div class="hilo" style="left:470px;top:0;height:70px"></div><div class="bola" style="left:452px;top:66px;width:38px;height:38px;background:radial-gradient(circle at 35% 35%,#E6B3A6,#B06F66)"></div>
+ <div class="hilo" style="left:560px;top:0;height:40px"></div><div class="bola" style="left:546px;top:36px;width:30px;height:30px;background:radial-gradient(circle at 35% 35%,#9C5A9A,#4A1A4A)"></div>
+ <div class="copo" style="left:640px;top:40px">❄</div><div class="copo" style="left:960px;top:640px;font-size:28px">❄</div><div class="copo" style="left:110px;top:1040px;font-size:26px">❄</div>
+ <div class="sticker">Mito o realidad 🎄</div>
+ <h1>¿Más<br>infartos en<br><em>Navidad?</em></h1>
+ <div class="sub">Lo que dice la ciencia… <b>y cómo disfrutar las fiestas con el corazón tranquilo</b></div>
+ <div class="badge">Desliza y te explico</div>
+ <svg class="flecha" width="240" height="150" viewBox="0 0 240 150">
+  <path d="M10 20 C 70 120, 150 140, 220 110" fill="none" stroke="#C2806F" stroke-width="5" stroke-dasharray="4 14" stroke-linecap="round"/>
+  <path d="M192 92 L222 110 L196 132" fill="none" stroke="#C2806F" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+ </svg>
+ <img class="foto" src="foto.png">
+ <div class="pie">DRA. JAHZEEL VALERO · CARDIÓLOGA<i>Sin miedo y con ciencia</i></div>
+</section>
+
+<!-- 2 RESPUESTA CORTA -->
+<section class="s" id="s2">
+ <div class="serie">La respuesta corta</div><div class="pg">2/10</div>
+ <div class="wrap" style="top:230px">
+  <h2>Sí, es <em>real.</em><br>Pero tiene<br>explicación.</h2>
+  <p class="lead">Varios estudios grandes muestran que en las fiestas de fin de año <b>aumentan los infartos</b>.</p>
+  <p class="lead">La buena noticia: casi todo lo que los dispara <b>está en tus manos</b>. 💜</p>
+  <div class="card" style="margin-top:50px"><p class="quote">No te lo cuento para asustarte, sino para que llegues a enero con el corazón contento.</p></div>
+ </div>
+ <div class="desliza">Desliza →</div>
+</section>
+
+<!-- 3 LOS DATOS -->
+<section class="s" id="s3">
+ <div class="serie">Lo que dice la ciencia</div><div class="pg">3/10</div>
+ <div class="wrap">
+  <span class="chip">SUECIA · 16 AÑOS · 283.014 INFARTOS</span>
+  <h2 style="margin-top:30px;font-size:78px">La noche más<br>delicada: <em>la del 24</em></h2>
+  <p class="lead" style="font-size:33px">Si en un día cualquiera llegan <b>100 infartos</b> a la emergencia…</p>
+  <div class="bars" style="margin-top:40px">
+   <div class="bar" style="height:46%;background:#D9B9CB">100<span>Día normal</span></div>
+   <div class="bar" style="height:53%;background:#B0779F">115<span>Fiestas navideñas</span></div>
+   <div class="bar" style="height:63%;background:linear-gradient(180deg,#C98A78,#A9645B)">137<span>Nochebuena</span></div>
+  </div>
+  <p class="lead" style="font-size:28px;margin-top:90px">Fuente: Mohammad y cols., <i>BMJ</i> 2018 (registro SWEDEHEART).</p>
+ </div>
+ <div class="desliza">Desliza →</div>
+</section>
+
+<!-- 4 NO ES EL FRÍO -->
+<section class="s" id="s4">
+ <div class="serie">¿Y será por el frío?</div><div class="pg">4/10</div>
+ <div class="wrap">
+  <h2>No es el frío.<br>Son las <em>costumbres.</em></h2>
+  <p class="lead">En <b>Nueva Zelanda</b> la Navidad cae en pleno verano… y también suben las muertes por causa cardiaca en esas fechas.</p>
+  <p class="lead">En <b>Estados Unidos</b> se ven dos picos: uno en Navidad y otro en Año Nuevo.</p>
+  <div class="card" style="margin-top:44px;display:flex;gap:30px;align-items:center">
+   <div style="font-size:84px">🇻🇪</div>
+   <p style="font-size:34px;line-height:1.35">Por eso aquí también aplica: <b style="color:#6A2A68">lo que cambia en diciembre es cómo comemos, bebemos, dormimos y nos cuidamos.</b></p>
+  </div>
+ </div>
+ <div class="desliza">Desliza →</div>
+</section>
+
+<!-- 5 POR QUÉ PASA -->
+<section class="s" id="s5">
+ <div class="serie">Los disparadores</div><div class="pg">5/10</div>
+ <div class="wrap">
+  <h2 style="font-size:80px">¿Por qué el corazón<br>se <em>resiente</em> en diciembre?</h2>
+  <ul class="list">
+   <li><div class="ic">🫔</div><div><b>Mucha sal y grasa:</b> hallacas, pan de jamón y pernil, varios días seguidos. La tensión sube.</div></li>
+   <li><div class="ic">🥂</div><div><b>Alcohol de más:</b> puede desordenar el ritmo del corazón.</div></li>
+   <li><div class="ic">💊</div><div><b>Pastillas olvidadas</b> entre viajes y celebraciones.</div></li>
+   <li><div class="ic">🌙</div><div><b>Trasnocho y estrés:</b> compras, visitas, emociones fuertes.</div></li>
+  </ul>
+ </div>
+ <div class="desliza">Desliza →</div>
+</section>
+
+<!-- 6 EL MÁS PELIGROSO: ESPERAR -->
+<section class="s dark" id="s6">
+ <div class="serie" style="color:#E8C9BF">El que más pesa</div><div class="pg">6/10</div>
+ <div class="wrap" style="top:250px">
+  <h2>«No quiero<br>dañar la <em>cena</em>»</h2>
+  <p class="lead">Es la frase que más escucho después de las fiestas. Muchas personas <b>esperan a que pase la celebración</b> para ir a la emergencia.</p>
+  <p class="lead">Los estudios sugieren que ese <b>retraso</b> explica buena parte del aumento.</p>
+  <p class="quote" style="color:#E7A894;margin-top:50px;font-size:60px">En un infarto, cada minuto cuenta. Ninguna hallaca vale más que tu corazón.</p>
+ </div>
+ <div class="desliza">Desliza →</div>
+</section>
+
+<!-- 7 QUIÉN DEBE CUIDARSE MÁS -->
+<section class="s" id="s7">
+ <div class="serie">Ojo con ellos</div><div class="pg">7/10</div>
+ <div class="wrap">
+  <h2>¿Quién debe<br>cuidarse <em>más?</em></h2>
+  <p class="lead" style="font-size:33px">En el estudio sueco, el aumento fue mayor en:</p>
+  <ul class="list">
+   <li><div class="ic">👵</div><div><b>Mayores de 75 años</b></div></li>
+   <li><div class="ic">🩸</div><div><b>Personas con diabetes</b></div></li>
+   <li><div class="ic">❤️‍🩹</div><div><b>Quien ya tuvo un infarto</b>, un cateterismo o tiene enfermedad coronaria</div></li>
+  </ul>
+  <p class="lead" style="font-size:33px">Y yo sumo a mis pacientes con <b>tensión alta</b>. Si es tu caso (o el de alguien en tu mesa), este carrusel es para ti.</p>
+ </div>
+ <div class="desliza">Desliza →</div>
+</section>
+
+<!-- 8 PLAN -->
+<section class="s" id="s8">
+ <div class="serie">Tu plan navideño</div><div class="pg">8/10</div>
+ <div class="wrap">
+  <h2 style="font-size:84px">5 cosas que <em>sí</em><br>puedes hacer</h2>
+  <ul class="list">
+   <li><div class="num">1</div><div><b>Pastillas en la maleta</b> y una alarma en el celular.</div></li>
+   <li><div class="num">2</div><div><b>Un plato bien servido</b>, sin repetir por compromiso.</div></li>
+   <li><div class="num">3</div><div><b>Un vaso de agua</b> entre brindis y brindis.</div></li>
+   <li><div class="num">4</div><div><b>Camina 15 minutos</b> después de la cena.</div></li>
+   <li><div class="num">5</div><div><b>Duerme y respira:</b> no todo tiene que quedar perfecto.</div></li>
+  </ul>
+ </div>
+ <div class="desliza">Desliza →</div>
+</section>
+
+<!-- 9 SEÑALES -->
+<section class="s dark" id="s9">
+ <div class="serie" style="color:#E8C9BF">Guárdalo 📌</div><div class="pg">9/10</div>
+ <div class="wrap">
+  <h2 style="font-size:80px">Ve a la emergencia<br><em>aunque sea 24</em></h2>
+  <ul class="list">
+   <li><div class="ic">💢</div><div><b>Dolor u opresión en el pecho</b> que dura más de unos minutos</div></li>
+   <li><div class="ic">↗️</div><div>Que se va al <b>brazo, la mandíbula o la espalda</b></div></li>
+   <li><div class="ic">😮‍💨</div><div><b>Falta de aire, sudor frío</b>, náuseas o mareo</div></li>
+  </ul>
+  <p class="lead" style="font-size:31px">En mujeres, diabéticos y adultos mayores puede sentirse <b>distinto</b>: solo cansancio o malestar raro. No manejes tú: pide que te lleven.</p>
+ </div>
+ <div class="desliza">Desliza →</div>
+</section>
+
+<!-- 10 CIERRE -->
+<section class="s" id="s10">
+ <div class="pg">10/10</div>
+ <div class="copo" style="left:120px;top:110px">❄</div><div class="copo" style="left:900px;top:220px;font-size:26px">❄</div>
+ <div class="wrap" style="top:200px;text-align:center">
+  <h2 style="font-size:100px">Disfruta <em>sin miedo</em><br>y con ciencia</h2>
+  <p class="lead">La Navidad no es el problema. Lo es <b>olvidar cuidarnos</b> mientras celebramos.</p>
+  <div class="card" style="margin-top:46px;text-align:left">
+   <p style="font-size:34px;line-height:1.4">📩 <b style="color:#6A2A68">Envíaselo</b> a ese familiar que vas a ver en Nochebuena.</p>
+   <p style="font-size:34px;line-height:1.4;margin-top:16px">💬 Cuéntame: <b style="color:#6A2A68">¿quién cuida el corazón de tu familia en estas fiestas?</b></p>
+   <p style="font-size:34px;line-height:1.4;margin-top:16px">💜 <b style="color:#6A2A68">Sígueme</b> y en enero te ayudo a arrancar 2027 con el corazón en orden.</p>
+  </div>
+  <p style="font-size:21px;color:#8A6A86;margin-top:40px;line-height:1.4">Fuentes: Mohammad MA y cols. BMJ 2018 · Phillips DP y cols. Circulation 2004 · Knight J y cols. JAHA 2016.<br>Contenido educativo: no sustituye la consulta médica.</p>
+ </div>
+ <div class="pie">DRA. JAHZEEL VALERO · CARDIÓLOGA</div>
+</section>
+
+</body></html>
