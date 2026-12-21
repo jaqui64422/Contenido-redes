@@ -196,19 +196,21 @@ INTRO = f"""
 
 CIERRE = f"""
 <style>
-.ph{{position:absolute;top:0;left:0;width:1080px;height:340px;overflow:hidden}}
+.ph{{position:absolute;top:0;left:0;width:1080px;height:300px;overflow:hidden}}
 .ph img{{width:100%;height:100%;object-fit:cover;object-position:center 40%}}
 .ph:after{{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(62,22,64,.12),rgba(255,252,250,0) 40%,#FFFCFA 100%)}}
-.cl{{position:absolute;top:340px;left:72px;right:72px}}
+.cl{{position:absolute;top:290px;left:72px;right:72px}}
 .cl h2{{font-size:96px;margin:22px 0 24px}}
 .cl .lead{{font-size:35px;line-height:1.42;color:#5A3F58;margin-bottom:30px}}
 .cl .lead b{{color:#6A2A68;font-weight:600}}
 .ctas{{display:flex;gap:16px;margin-top:10px}}
-.cta{{flex:1;background:#fff;border-radius:26px;padding:32px 18px;text-align:center;box-shadow:0 10px 28px rgba(62,22,64,.09)}}
+.cta{{flex:1;background:#fff;border-radius:26px;padding:26px 18px;text-align:center;box-shadow:0 10px 28px rgba(62,22,64,.09)}}
 .cta .ic{{margin:0 auto 12px}}
 .cta p{{font-size:26px;line-height:1.3;color:#4A2E4A}}
 .cta b{{color:#6A2A68;display:block;font-size:29px;margin-bottom:2px}}
-.final{{margin-top:28px;background:linear-gradient(90deg,#6A2A68,#3E1640);border-radius:26px;padding:24px 32px;color:#fff;display:flex;gap:20px;align-items:center}}
+.aviso{{margin:20px 0 0;align-items:center;padding:20px 28px}}
+.aviso p{{font-size:31px}}
+.final{{margin-top:18px;background:linear-gradient(90deg,#6A2A68,#3E1640);border-radius:26px;padding:24px 32px;color:#fff;display:flex;gap:20px;align-items:center}}
 .final .t{{font-family:'Cormorant Garamond';font-weight:700;font-size:40px;line-height:1.1}}
 .final .t em{{color:#F0C4B6}}
 .final .ic{{background:rgba(255,255,255,.14)}}
@@ -217,12 +219,13 @@ CIERRE = f"""
 <div class="cl">
  <div class="label">TU RETO DE ESTA SEMANA</div>
  <h2>No son los 7 mañana.<br><em>Empieza con uno.</em></h2>
- <div class="lead">Elige uno y súmalo a tu mesa esta semana. <b>Tu corazón nota la constancia, no la perfección.</b></div>
+ <div class="lead"><b>Incorpóralos en tu cocina</b> y verás su efecto en tu corazón. Lo que cuenta es la constancia.</div>
  <div class="ctas">
   <div class="cta"><div class="ic">{ICON['chat']}</div><p><b>Comenta</b>el número que ya comes</p></div>
   <div class="cta"><div class="ic">{ICON['guardar']}</div><p><b>Guárdalo</b>para tu próxima compra</p></div>
   <div class="cta"><div class="ic">{ICON['enviar']}</div><p><b>Envíalo</b>a quien cocina en casa</p></div>
  </div>
+ <div class="row soft aviso"><div class="ic">{ICON['pastilla']}</div><p><b>No reemplazan los medicamentos</b> que te indicó tu médico.</p></div>
  <div class="final"><div class="ic">{ICON['corazon']}</div><div class="t">Sígueme para cuidar tu corazón<br><em>sin miedo y con ciencia.</em></div></div>
 </div>
 """
