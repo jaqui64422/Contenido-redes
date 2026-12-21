@@ -1,9 +1,9 @@
-# Carrusel: 7 alimentos que tu corazón te agradece
+# Carrusel: 7 alimentos que tus arterias agradecen (y probablemente ya tienes en casa)
 
 10 láminas, 1080×1350 (en `png/`). Fotos: Pexels (licencia libre, sin atribución obligatoria).
 
 ## Estructura
-1. Portada: «7 alimentos que tu corazón te agradece» + sticker «Con evidencia ✓»
+1. Portada: «7 alimentos que tus arterias agradecen (y probablemente ya tienes en casa)» + sticker «Con evidencia ✓»
 2. Antes de empezar: ningún alimento es mágico (cambia, no sumes · constancia · no reemplaza tu tratamiento)
 3. Aceite de oliva extra virgen: PREDIMED, NEJM 2018
 4. Nueces, almendras y maní: Harvard, JACC 2017

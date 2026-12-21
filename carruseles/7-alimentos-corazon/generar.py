@@ -1,4 +1,4 @@
-# Genera las 10 láminas del carrusel «7 alimentos que tu corazón te agradece».
+# Genera las 10 láminas del carrusel «7 alimentos que tus arterias agradecen».
 # Uso: python3 generar.py  → crea html/ y png/ junto a este archivo (requiere Node + Playwright).
 import pathlib, subprocess
 
@@ -142,7 +142,7 @@ PORTADA = f"""
 .cv h1 .n{{font-size:170px;color:#6A2A68;vertical-align:-8px;margin-right:6px}}
 .cv .sub{{font-size:33px;line-height:1.4;color:#5A3F58;margin-top:30px;max-width:640px}}
 .cv .sub b{{color:#6A2A68;font-weight:600}}
-.cv .rem{{font-family:'Cormorant Garamond';font-style:italic;font-weight:700;font-size:40px;color:#B06F66;margin-top:18px}}
+.cv .rem{{font-family:'Cormorant Garamond';font-style:italic;font-weight:700;font-size:54px;line-height:1.1;color:#B06F66;margin-top:26px;max-width:620px}}
 .sticker{{position:absolute;top:580px;right:66px;transform:rotate(6deg);background:linear-gradient(135deg,#C2806F,#B06F66);color:#fff;
  font-family:Cinzel;font-weight:700;font-size:22px;letter-spacing:.12em;padding:16px 26px;border-radius:14px;box-shadow:0 12px 28px rgba(176,111,102,.4);z-index:6}}
 .dra{{position:absolute;right:58px;bottom:110px;width:250px;height:250px;border-radius:50%;border:8px solid #fff;overflow:hidden;
@@ -163,9 +163,8 @@ PORTADA = f"""
 <div class="sticker">CON EVIDENCIA ✓</div>
 <div class="cv">
  <div class="label">CORAZÓN SANO EN TU MESA</div>
- <h1 style="margin-top:22px"><span class="n">7</span>alimentos que<br>tu corazón<br><em>te agradece</em></h1>
- <div class="sub">No son milagros: son <b>aliados</b> que la ciencia ha estudiado.</div>
- <div class="rem">Y casi todos ya están en tu cocina.</div>
+ <h1 style="margin-top:22px"><span class="n">7</span>alimentos que<br>tus arterias<br><em>agradecen</em></h1>
+ <div class="rem">(y probablemente<br>ya tienes en casa)</div>
 </div>
 <div class="badge">GUÁRDALO ♡</div>
 <div class="dra"><img src="{img('dra.png')}"></div>
