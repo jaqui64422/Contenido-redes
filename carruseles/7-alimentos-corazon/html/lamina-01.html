@@ -1,0 +1,85 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><style>
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600;1,700&family=Cinzel:wght@500;600;700&family=Poppins:wght@400;500;600;700&display=block');
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1350px;overflow:hidden;font-family:Poppins,sans-serif;color:#3E1640;
+ background:radial-gradient(circle at 92% 96%,rgba(194,128,111,.16),transparent 38%),linear-gradient(180deg,#FFFCFA 0%,#FBF3F1 60%,#F6E9E7 100%)}
+.s{position:relative;width:1080px;height:1350px}
+.top{position:absolute;top:44px;left:60px;right:60px;display:flex;justify-content:space-between;z-index:5}
+.pill{font-family:Cinzel;font-weight:600;font-size:21px;letter-spacing:.14em;color:#6A2A68;background:rgba(255,255,255,.9);
+ padding:12px 24px;border-radius:40px;box-shadow:0 6px 20px rgba(62,22,64,.12)}
+.num{font-family:Poppins;font-weight:600;letter-spacing:.06em;color:#fff;background:linear-gradient(135deg,#6A2A68,#3E1640)}
+.foot{position:absolute;bottom:40px;left:72px;right:72px;display:flex;justify-content:space-between;align-items:center;
+ font-family:Cinzel;font-size:20px;letter-spacing:.16em;color:#6A2A68;font-weight:600}
+.foot .sw{font-family:Poppins;letter-spacing:.04em;font-size:22px;color:#B06F66;font-weight:600}
+.foot .sep{width:44px;height:2px;background:#C2806F;display:inline-block;vertical-align:middle;margin:0 14px}
+.label{font-family:Cinzel;font-weight:700;font-size:23px;letter-spacing:.16em;color:#B06F66;display:flex;align-items:center;gap:16px}
+.label:before{content:"";width:46px;height:2px;background:#C2806F}
+h1,h2,.big{font-variant-numeric:lining-nums;font-feature-settings:'lnum' 1}
+h1,h2{font-family:'Cormorant Garamond',serif;font-weight:700;color:#3E1640;line-height:1.02}
+em{font-style:italic;color:#B06F66}
+.ic{width:62px;height:62px;border-radius:50%;flex-shrink:0;display:flex;align-items:center;justify-content:center;
+ background:linear-gradient(135deg,#C2806F,#6A2A68)}
+.ic svg{width:32px;height:32px;fill:none;stroke:#fff;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex-shrink:0}
+/* Lámina de alimento */
+.photo{position:absolute;top:0;left:0;width:1080px;height:600px;overflow:hidden}
+.photo img{width:100%;height:100%;object-fit:cover}
+.photo:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(62,22,64,.10) 0%,rgba(62,22,64,0) 28%,rgba(255,252,250,0) 70%,#FFFCFA 100%)}
+.big{position:absolute;top:470px;left:60px;width:150px;height:150px;border-radius:50%;z-index:4;
+ background:linear-gradient(135deg,#6A2A68,#3E1640);border:6px solid #fff;box-shadow:0 14px 34px rgba(62,22,64,.3);
+ display:flex;align-items:center;justify-content:center;font-family:'Cormorant Garamond';font-weight:700;font-size:96px;color:#F3D3C8;padding-bottom:10px}
+.tag{position:absolute;top:548px;left:232px;z-index:4;font-family:Cinzel;font-weight:700;font-size:26px;letter-spacing:.12em;color:#3E1640;
+ background:#fff;padding:14px 26px;border-radius:40px;box-shadow:0 8px 24px rgba(62,22,64,.14)}
+.body{position:absolute;top:636px;left:72px;right:72px}
+.body h2{font-size:70px;margin-bottom:20px}
+.row{display:flex;gap:24px;align-items:flex-start;background:#fff;border-radius:28px;padding:20px 28px;margin-bottom:14px;
+ box-shadow:0 10px 30px rgba(62,22,64,.08)}
+.row .k{font-family:Cinzel;font-weight:700;font-size:19px;letter-spacing:.14em;color:#B06F66;margin-bottom:6px}
+.row p{font-size:27px;line-height:1.36;color:#4A2E4A}
+.row b{color:#6A2A68;font-weight:600}
+.row.soft{background:linear-gradient(90deg,#F7E4DF,#F1E0EE)}
+.src{font-size:19px;color:#8A6F86;margin-top:4px;letter-spacing:.01em}
+.ojo{display:flex;gap:12px;align-items:center;font-size:22px;color:#6A2A68;margin-top:12px}
+.ojo svg{width:26px;height:26px;fill:none;stroke:#B06F66;stroke-width:2;stroke-linecap:round;flex-shrink:0}
+</style></head><body><div class="s">
+<div class="top"><div class="pill">7 ALIMENTOS · TU CORAZÓN</div><div class="pill num">01 / 10</div></div>
+
+<style>
+.mosaic{position:absolute;top:0;left:0;width:1080px;height:640px;display:grid;grid-template-columns:repeat(4,1fr);grid-template-rows:1fr 1fr;gap:8px}
+.mosaic div{background-size:cover;background-position:center}
+.mosaic .w{grid-column:span 2}
+.fade{position:absolute;top:0;left:0;width:1080px;height:660px;background:linear-gradient(180deg,rgba(62,22,64,.12) 0%,rgba(255,252,250,0) 35%,rgba(255,252,250,0) 66%,#FFFCFA 97%)}
+.cv{position:absolute;top:620px;left:72px;right:72px}
+.cv h1{font-size:112px;line-height:.95;letter-spacing:-.01em}
+.cv h1 .n{font-size:170px;color:#6A2A68;vertical-align:-8px;margin-right:6px}
+.cv .sub{font-size:33px;line-height:1.4;color:#5A3F58;margin-top:30px;max-width:640px}
+.cv .sub b{color:#6A2A68;font-weight:600}
+.cv .rem{font-family:'Cormorant Garamond';font-style:italic;font-weight:700;font-size:40px;color:#B06F66;margin-top:18px}
+.sticker{position:absolute;top:580px;right:66px;transform:rotate(6deg);background:linear-gradient(135deg,#C2806F,#B06F66);color:#fff;
+ font-family:Cinzel;font-weight:700;font-size:22px;letter-spacing:.12em;padding:16px 26px;border-radius:14px;box-shadow:0 12px 28px rgba(176,111,102,.4);z-index:6}
+.dra{position:absolute;right:58px;bottom:110px;width:250px;height:250px;border-radius:50%;border:8px solid #fff;overflow:hidden;
+ box-shadow:0 16px 40px rgba(62,22,64,.25);background:#fff}
+.dra img{width:100%;height:100%;object-fit:cover;transform:scale(1.12)}
+.badge{position:absolute;right:250px;bottom:118px;transform:rotate(-8deg);background:#fff;color:#6A2A68;font-family:Cinzel;font-weight:700;
+ font-size:18px;letter-spacing:.12em;padding:12px 20px;border-radius:30px;box-shadow:0 8px 22px rgba(62,22,64,.16);z-index:6}
+</style>
+<div class="mosaic">
+ <div class="w" style="background-image:url('file:///home/user/Contenido-redes/carruseles/7-alimentos-corazon/fotos/aguacate.jpg');background-position:center 62%"></div>
+ <div style="background-image:url('file:///home/user/Contenido-redes/carruseles/7-alimentos-corazon/fotos/sardina.jpg')"></div>
+ <div style="background-image:url('file:///home/user/Contenido-redes/carruseles/7-alimentos-corazon/fotos/aceite.jpg');background-position:center 60%"></div>
+ <div style="background-image:url('file:///home/user/Contenido-redes/carruseles/7-alimentos-corazon/fotos/caraota.jpg')"></div>
+ <div style="background-image:url('file:///home/user/Contenido-redes/carruseles/7-alimentos-corazon/fotos/nueces.jpg')"></div>
+ <div style="background-image:url('file:///home/user/Contenido-redes/carruseles/7-alimentos-corazon/fotos/avena.jpg')"></div>
+ <div style="background-image:url('file:///home/user/Contenido-redes/carruseles/7-alimentos-corazon/fotos/hojas.jpg')"></div>
+</div><div class="fade"></div>
+<div class="sticker">CON EVIDENCIA ✓</div>
+<div class="cv">
+ <div class="label">CORAZÓN SANO EN TU MESA</div>
+ <h1 style="margin-top:22px"><span class="n">7</span>alimentos que<br>tu corazón<br><em>te agradece</em></h1>
+ <div class="sub">No son milagros: son <b>aliados</b> que la ciencia ha estudiado.</div>
+ <div class="rem">Y casi todos ya están en tu cocina.</div>
+</div>
+<div class="badge">GUÁRDALO ♡</div>
+<div class="dra"><img src="file:///home/user/Contenido-redes/carruseles/7-alimentos-corazon/fotos/dra.png"></div>
+
+<div class="foot"><div>Dra. Jahzeel Valero<span class="sep"></span>Cardiología</div><div class="sw">Desliza →</div></div>
+</div></body></html>

@@ -1,0 +1,78 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><style>
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600;1,700&family=Cinzel:wght@500;600;700&family=Poppins:wght@400;500;600;700&display=block');
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1350px;overflow:hidden;font-family:Poppins,sans-serif;color:#3E1640;
+ background:radial-gradient(circle at 92% 96%,rgba(194,128,111,.16),transparent 38%),linear-gradient(180deg,#FFFCFA 0%,#FBF3F1 60%,#F6E9E7 100%)}
+.s{position:relative;width:1080px;height:1350px}
+.top{position:absolute;top:44px;left:60px;right:60px;display:flex;justify-content:space-between;z-index:5}
+.pill{font-family:Cinzel;font-weight:600;font-size:21px;letter-spacing:.14em;color:#6A2A68;background:rgba(255,255,255,.9);
+ padding:12px 24px;border-radius:40px;box-shadow:0 6px 20px rgba(62,22,64,.12)}
+.num{font-family:Poppins;font-weight:600;letter-spacing:.06em;color:#fff;background:linear-gradient(135deg,#6A2A68,#3E1640)}
+.foot{position:absolute;bottom:40px;left:72px;right:72px;display:flex;justify-content:space-between;align-items:center;
+ font-family:Cinzel;font-size:20px;letter-spacing:.16em;color:#6A2A68;font-weight:600}
+.foot .sw{font-family:Poppins;letter-spacing:.04em;font-size:22px;color:#B06F66;font-weight:600}
+.foot .sep{width:44px;height:2px;background:#C2806F;display:inline-block;vertical-align:middle;margin:0 14px}
+.label{font-family:Cinzel;font-weight:700;font-size:23px;letter-spacing:.16em;color:#B06F66;display:flex;align-items:center;gap:16px}
+.label:before{content:"";width:46px;height:2px;background:#C2806F}
+h1,h2,.big{font-variant-numeric:lining-nums;font-feature-settings:'lnum' 1}
+h1,h2{font-family:'Cormorant Garamond',serif;font-weight:700;color:#3E1640;line-height:1.02}
+em{font-style:italic;color:#B06F66}
+.ic{width:62px;height:62px;border-radius:50%;flex-shrink:0;display:flex;align-items:center;justify-content:center;
+ background:linear-gradient(135deg,#C2806F,#6A2A68)}
+.ic svg{width:32px;height:32px;fill:none;stroke:#fff;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex-shrink:0}
+/* Lámina de alimento */
+.photo{position:absolute;top:0;left:0;width:1080px;height:600px;overflow:hidden}
+.photo img{width:100%;height:100%;object-fit:cover}
+.photo:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(62,22,64,.10) 0%,rgba(62,22,64,0) 28%,rgba(255,252,250,0) 70%,#FFFCFA 100%)}
+.big{position:absolute;top:470px;left:60px;width:150px;height:150px;border-radius:50%;z-index:4;
+ background:linear-gradient(135deg,#6A2A68,#3E1640);border:6px solid #fff;box-shadow:0 14px 34px rgba(62,22,64,.3);
+ display:flex;align-items:center;justify-content:center;font-family:'Cormorant Garamond';font-weight:700;font-size:96px;color:#F3D3C8;padding-bottom:10px}
+.tag{position:absolute;top:548px;left:232px;z-index:4;font-family:Cinzel;font-weight:700;font-size:26px;letter-spacing:.12em;color:#3E1640;
+ background:#fff;padding:14px 26px;border-radius:40px;box-shadow:0 8px 24px rgba(62,22,64,.14)}
+.body{position:absolute;top:636px;left:72px;right:72px}
+.body h2{font-size:70px;margin-bottom:20px}
+.row{display:flex;gap:24px;align-items:flex-start;background:#fff;border-radius:28px;padding:20px 28px;margin-bottom:14px;
+ box-shadow:0 10px 30px rgba(62,22,64,.08)}
+.row .k{font-family:Cinzel;font-weight:700;font-size:19px;letter-spacing:.14em;color:#B06F66;margin-bottom:6px}
+.row p{font-size:27px;line-height:1.36;color:#4A2E4A}
+.row b{color:#6A2A68;font-weight:600}
+.row.soft{background:linear-gradient(90deg,#F7E4DF,#F1E0EE)}
+.src{font-size:19px;color:#8A6F86;margin-top:4px;letter-spacing:.01em}
+.ojo{display:flex;gap:12px;align-items:center;font-size:22px;color:#6A2A68;margin-top:12px}
+.ojo svg{width:26px;height:26px;fill:none;stroke:#B06F66;stroke-width:2;stroke-linecap:round;flex-shrink:0}
+</style></head><body><div class="s">
+<div class="top"><div class="pill">7 ALIMENTOS · TU CORAZÓN</div><div class="pill num">10 / 10</div></div>
+
+<style>
+.ph{position:absolute;top:0;left:0;width:1080px;height:470px;overflow:hidden}
+.ph img{width:100%;height:100%;object-fit:cover;object-position:center 40%}
+.ph:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(62,22,64,.12),rgba(255,252,250,0) 40%,#FFFCFA 100%)}
+.cl{position:absolute;top:470px;left:72px;right:72px}
+.cl h2{font-size:82px;margin:20px 0 22px}
+.cl .lead{font-size:30px;line-height:1.42;color:#5A3F58;margin-bottom:30px}
+.cl .lead b{color:#6A2A68;font-weight:600}
+.ctas{display:flex;gap:16px}
+.cta{flex:1;background:#fff;border-radius:26px;padding:24px 18px;text-align:center;box-shadow:0 10px 28px rgba(62,22,64,.09)}
+.cta .ic{margin:0 auto 12px}
+.cta p{font-size:23px;line-height:1.3;color:#4A2E4A}
+.cta b{color:#6A2A68;display:block;font-size:25px;margin-bottom:2px}
+.final{margin-top:22px;background:linear-gradient(90deg,#6A2A68,#3E1640);border-radius:26px;padding:24px 32px;color:#fff;display:flex;gap:20px;align-items:center}
+.final .t{font-family:'Cormorant Garamond';font-weight:700;font-size:36px;line-height:1.1}
+.final .t em{color:#F0C4B6}
+.final .ic{background:rgba(255,255,255,.14)}
+</style>
+<div class="ph"><img src="file:///home/user/Contenido-redes/carruseles/7-alimentos-corazon/fotos/mesa.jpg"></div>
+<div class="cl">
+ <div class="label">TU RETO DE ESTA SEMANA</div>
+ <h2>No son los 7 mañana.<br><em>Empieza con uno.</em></h2>
+ <div class="lead">Elige uno y súmalo a tu mesa esta semana. <b>Tu corazón nota la constancia, no la perfección.</b></div>
+ <div class="ctas">
+  <div class="cta"><div class="ic"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 9.5h8M8 12.5h5"/></svg></div><p><b>Comenta</b>el número que ya comes</p></div>
+  <div class="cta"><div class="ic"><svg viewBox="0 0 24 24"><path d="M6 3.5h12v17l-6-4-6 4z"/></svg></div><p><b>Guárdalo</b>para tu próxima compra</p></div>
+  <div class="cta"><div class="ic"><svg viewBox="0 0 24 24"><path d="M21 3 10 14M21 3l-7 18-4-7-7-4z"/></svg></div><p><b>Envíalo</b>a quien cocina en casa</p></div>
+ </div>
+ <div class="final"><div class="ic"><svg viewBox="0 0 24 24"><path d="M12 20s-7.5-4.6-9-9.6C2 6.9 4.4 4.5 7.2 4.5c1.9 0 3.6 1.1 4.8 2.8 1.2-1.7 2.9-2.8 4.8-2.8 2.8 0 5.2 2.4 4.2 5.9-1.5 5-9 9.6-9 9.6z"/><path d="M5 12h3.5l1.5-3 2.5 5.5 1.5-2.5H19"/></svg></div><div class="t">Sígueme para cuidar tu corazón<br><em>sin miedo y con ciencia.</em></div></div>
+</div>
+
+<div class="foot"><div>Dra. Jahzeel Valero<span class="sep"></span>Cardiología</div><div class="sw">@drajahzeelvalero</div></div>
+</div></body></html>
