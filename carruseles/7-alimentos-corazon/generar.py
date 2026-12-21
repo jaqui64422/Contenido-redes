@@ -47,25 +47,27 @@ em{font-style:italic;color:#B06F66}
  background:linear-gradient(135deg,#C2806F,#6A2A68)}
 .ic svg{width:32px;height:32px;fill:none;stroke:#fff;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex-shrink:0}
 /* Lámina de alimento */
-.photo{position:absolute;top:0;left:0;width:1080px;height:600px;overflow:hidden}
+.photo{position:absolute;top:0;left:0;width:1080px;height:400px;overflow:hidden}
 .photo img{width:100%;height:100%;object-fit:cover}
 .photo:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(62,22,64,.10) 0%,rgba(62,22,64,0) 28%,rgba(255,252,250,0) 70%,#FFFCFA 100%)}
-.big{position:absolute;top:470px;left:60px;width:150px;height:150px;border-radius:50%;z-index:4;
+.big{position:absolute;top:290px;left:60px;width:140px;height:140px;border-radius:50%;z-index:4;
  background:linear-gradient(135deg,#6A2A68,#3E1640);border:6px solid #fff;box-shadow:0 14px 34px rgba(62,22,64,.3);
- display:flex;align-items:center;justify-content:center;font-family:'Cormorant Garamond';font-weight:700;font-size:96px;color:#F3D3C8;padding-bottom:10px}
-.tag{position:absolute;top:548px;left:232px;z-index:4;font-family:Cinzel;font-weight:700;font-size:26px;letter-spacing:.12em;color:#3E1640;
+ display:flex;align-items:center;justify-content:center;font-family:'Cormorant Garamond';font-weight:700;font-size:90px;color:#F3D3C8;padding-bottom:8px}
+.tag{position:absolute;top:358px;left:222px;z-index:4;font-family:Cinzel;font-weight:700;font-size:26px;letter-spacing:.12em;color:#3E1640;
  background:#fff;padding:14px 26px;border-radius:40px;box-shadow:0 8px 24px rgba(62,22,64,.14)}
-.body{position:absolute;top:636px;left:72px;right:72px}
-.body h2{font-size:70px;margin-bottom:20px}
-.row{display:flex;gap:24px;align-items:flex-start;background:#fff;border-radius:28px;padding:20px 28px;margin-bottom:14px;
+.body{position:absolute;top:456px;left:72px;right:72px}
+.body h2{font-size:90px;margin-bottom:24px}
+.row{display:flex;gap:24px;align-items:flex-start;background:#fff;border-radius:28px;padding:24px 30px;margin-bottom:16px;
  box-shadow:0 10px 30px rgba(62,22,64,.08)}
-.row .k{font-family:Cinzel;font-weight:700;font-size:19px;letter-spacing:.14em;color:#B06F66;margin-bottom:6px}
-.row p{font-size:27px;line-height:1.36;color:#4A2E4A}
+.row .k{font-family:Cinzel;font-weight:700;font-size:21px;letter-spacing:.14em;color:#B06F66;margin-bottom:6px}
+.row p{font-size:34px;line-height:1.34;color:#4A2E4A}
 .row b{color:#6A2A68;font-weight:600}
 .row.soft{background:linear-gradient(90deg,#F7E4DF,#F1E0EE)}
-.src{font-size:19px;color:#8A6F86;margin-top:4px;letter-spacing:.01em}
-.ojo{display:flex;gap:12px;align-items:center;font-size:22px;color:#6A2A68;margin-top:12px}
-.ojo svg{width:26px;height:26px;fill:none;stroke:#B06F66;stroke-width:2;stroke-linecap:round;flex-shrink:0}
+.src{font-size:21px;color:#8A6F86;margin-top:4px;letter-spacing:.01em}
+.ojo{display:flex;gap:12px;align-items:flex-start;font-size:25px;line-height:1.3;color:#6A2A68;margin-top:12px}
+.ojo.fuerte{background:#fff;border:2px solid #C2806F;border-radius:18px;padding:14px 18px;font-weight:500}
+.ojo.fuerte b{color:#B06F66}
+.ojo svg{width:28px;height:28px;margin-top:2px;fill:none;stroke:#B06F66;stroke-width:2;stroke-linecap:round;flex-shrink:0}
 """
 
 def page(inner, n):
@@ -100,7 +102,7 @@ ALIMENTOS = [
       ojo='Mejor sin tocino ni chorizo en el guiso.'),
  dict(f="avena.jpg", pos="center 50%", tag="AVENA EN HOJUELAS",
       h='Un desayuno que<br><em>baja tu colesterol</em>',
-      ciencia='Su fibra (betaglucano), en <b>3 g al día</b>, baja el <b>colesterol LDL de forma modesta pero real (~4–5 %).</b>',
+      ciencia='Su fibra (betaglucano), en <b>3 g al día</b>, baja el <b>colesterol LDL de forma modesta pero real <span style="white-space:nowrap">(~4–5 %)</span>.</b>',
       src='Metaanálisis de 58 ensayos · Br J Nutr, 2016',
       como='<b>¾ de taza de hojuelas al día</b>, repartida: en el desayuno, batidos o la masa de la arepa.',
       ojo='Evita la instantánea con azúcar.'),
@@ -115,11 +117,11 @@ ALIMENTOS = [
       ciencia='En 53.000 personas por 23 años, <b>1 taza diaria</b> se asoció a <b>~2,5 mmHg menos de tensión</b> y menor riesgo cardiovascular.',
       src='Estudio danés · Eur J Epidemiol, 2021',
       como='Espinaca, acelga, lechuga, berro o rúcula: <b>en ensalada, sopa o revoltillo.</b>',
-      ojo='¿Tomas warfarina? Come una cantidad pareja y avisa a tu médico.'),
+      ojo='<b>¿Tomas warfarina? Cuidado con ellas:</b> su vitamina K puede hacer que el medicamento pierda su efecto. Habla con tu médico.', fuerte=True),
 ]
 
 def food(i, a):
-    ojo = f'<div class="ojo">{ICON["ojo"]}<span>{a["ojo"]}</span></div>' if a["ojo"] else ""
+    ojo = f'<div class="ojo{" fuerte" if a.get("fuerte") else ""}">{ICON["ojo"]}<span>{a["ojo"]}</span></div>' if a["ojo"] else ""
     inner = f"""
 <div class="photo"><img src="{img(a['f'])}" style="object-position:{a['pos']}"></div>
 <div class="big">{i}</div><div class="tag">{a['tag']}</div>
@@ -172,10 +174,10 @@ PORTADA = f"""
 INTRO = f"""
 <style>
 .strip{{position:absolute;top:130px;left:72px;right:72px;display:flex;gap:16px}}
-.strip div{{flex:1;height:320px;border-radius:30px;background-size:cover;background-position:center;box-shadow:0 12px 30px rgba(62,22,64,.14)}}
-.in{{position:absolute;top:500px;left:72px;right:72px}}
-.in h2{{font-size:82px;margin:22px 0 36px}}
-.in .row p{{font-size:31px}}
+.strip div{{flex:1;height:220px;border-radius:30px;background-size:cover;background-position:center;box-shadow:0 12px 30px rgba(62,22,64,.14)}}
+.in{{position:absolute;top:400px;left:72px;right:72px}}
+.in h2{{font-size:96px;margin:24px 0 40px}}
+.in .row p{{font-size:34px}}
 .in .row{{padding:26px 30px;align-items:center}}
 </style>
 <div class="strip">
@@ -194,20 +196,20 @@ INTRO = f"""
 
 CIERRE = f"""
 <style>
-.ph{{position:absolute;top:0;left:0;width:1080px;height:470px;overflow:hidden}}
+.ph{{position:absolute;top:0;left:0;width:1080px;height:340px;overflow:hidden}}
 .ph img{{width:100%;height:100%;object-fit:cover;object-position:center 40%}}
 .ph:after{{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(62,22,64,.12),rgba(255,252,250,0) 40%,#FFFCFA 100%)}}
-.cl{{position:absolute;top:470px;left:72px;right:72px}}
-.cl h2{{font-size:82px;margin:20px 0 22px}}
-.cl .lead{{font-size:30px;line-height:1.42;color:#5A3F58;margin-bottom:30px}}
+.cl{{position:absolute;top:340px;left:72px;right:72px}}
+.cl h2{{font-size:96px;margin:22px 0 24px}}
+.cl .lead{{font-size:35px;line-height:1.42;color:#5A3F58;margin-bottom:30px}}
 .cl .lead b{{color:#6A2A68;font-weight:600}}
-.ctas{{display:flex;gap:16px}}
-.cta{{flex:1;background:#fff;border-radius:26px;padding:24px 18px;text-align:center;box-shadow:0 10px 28px rgba(62,22,64,.09)}}
+.ctas{{display:flex;gap:16px;margin-top:10px}}
+.cta{{flex:1;background:#fff;border-radius:26px;padding:32px 18px;text-align:center;box-shadow:0 10px 28px rgba(62,22,64,.09)}}
 .cta .ic{{margin:0 auto 12px}}
-.cta p{{font-size:23px;line-height:1.3;color:#4A2E4A}}
-.cta b{{color:#6A2A68;display:block;font-size:25px;margin-bottom:2px}}
-.final{{margin-top:22px;background:linear-gradient(90deg,#6A2A68,#3E1640);border-radius:26px;padding:24px 32px;color:#fff;display:flex;gap:20px;align-items:center}}
-.final .t{{font-family:'Cormorant Garamond';font-weight:700;font-size:36px;line-height:1.1}}
+.cta p{{font-size:26px;line-height:1.3;color:#4A2E4A}}
+.cta b{{color:#6A2A68;display:block;font-size:29px;margin-bottom:2px}}
+.final{{margin-top:28px;background:linear-gradient(90deg,#6A2A68,#3E1640);border-radius:26px;padding:24px 32px;color:#fff;display:flex;gap:20px;align-items:center}}
+.final .t{{font-family:'Cormorant Garamond';font-weight:700;font-size:40px;line-height:1.1}}
 .final .t em{{color:#F0C4B6}}
 .final .ic{{background:rgba(255,255,255,.14)}}
 </style>

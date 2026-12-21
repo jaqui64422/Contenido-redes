@@ -26,7 +26,7 @@ El truco no es comerlos todos mañana: es que reemplacen frituras, embutidos y m
 
 Y cuéntame en los comentarios: ¿cuál de los 7 ya comes? 👇
 
-Estos alimentos acompañan tu tratamiento, no lo reemplazan. Si tienes enfermedad renal o tomas warfarina, consulta antes de hacer cambios grandes.
+Estos alimentos acompañan tu tratamiento, no lo reemplazan. Si tienes enfermedad renal, consulta antes de hacer cambios grandes. Y si tomas warfarina, cuidado con las hojas verdes: su vitamina K puede hacer que el medicamento pierda su efecto; habla con tu médico.
 
 Sígueme para cuidar tu corazón sin miedo y con ciencia.
 
