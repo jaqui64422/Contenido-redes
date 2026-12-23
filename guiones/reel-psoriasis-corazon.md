@@ -86,8 +86,22 @@ Fuente: resúmenes consultados en PubMed.
 
 **No afirmar:** que tratar la psoriasis previene infartos. Los ensayos aleatorizados todavía no son concluyentes (Garshick 2021).
 
+## Plan de edición: fotos con zoom
+
+| Frase | Foto | Movimiento | Duración |
+|---|---|---|---|
+| «Si tienes psoriasis…» | Brazo y mano (IMG_8745) | Acercamiento hacia la placa | 1,5–2 s |
+| «…tampoco es solo una mancha» | Codo (IMG_8743) | Alejamiento: del detalle a la placa completa | 2 s |
+| «es una inflamación…» | Placa en primer plano (IMG_8744) | Acercamiento suave | 1–1,5 s |
+
+- El resto del gancho va a cámara: la foto no debe tapar la cara de la doctora más de 2 s seguidos.
+- En «puede afectar tus arterias», pasar a una ilustración de arteria o corazón.
+- Después del segundo 18, no más fotos de piel: el tono pasa a tranquilizar.
+- Cada foto, en tarjeta con el rótulo «Imagen ilustrativa». Ninguna en la portada.
+- Confirmar el origen y el permiso de uso de las tres fotos antes de publicar.
+
 ## Notas de grabación
 
 - No hacer pausa entre el gancho y «Es el de tu corazón»: la respuesta llega rápido para que no se vayan.
-- Si se usan imágenes de piel, que sean discretas y con el rótulo «Imagen ilustrativa»; evitar primeros planos de lesiones.
+- Fotos de psoriasis con zoom: ver «Plan de edición».
 - Subtítulos en blanco con las palabras clave (**psoriasis**, **corazón**, **cuatro cosas**) en oro rosa #C2806F.
