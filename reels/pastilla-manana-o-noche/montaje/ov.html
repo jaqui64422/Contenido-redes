@@ -1,0 +1,100 @@
+<!doctype html><meta charset=utf-8><style>
+@font-face{font-family:P;font-weight:800;src:url(Poppins-ExtraBold.ttf)}
+@font-face{font-family:P;font-weight:700;src:url(Poppins-Bold.ttf)}
+@font-face{font-family:P;font-weight:600;src:url(Poppins-SemiBold.ttf)}
+@font-face{font-family:P;font-weight:500;src:url(Poppins-Medium.ttf)}
+@font-face{font-family:C;font-weight:300 700;src:url(corm.ttf)}
+*{margin:0;box-sizing:border-box}
+body{width:1080px;height:1920px;overflow:hidden;background:transparent;font-family:P;color:#3E1640}
+.e{position:absolute;left:0;top:0;opacity:0;transform-origin:50% 50%;white-space:nowrap}
+.c{display:flex;align-items:center;justify-content:center;text-align:center}
+.glass{background:linear-gradient(135deg,rgba(255,255,255,.80),rgba(255,255,255,.52));border:3px solid rgba(255,255,255,.95);border-radius:60px;box-shadow:0 18px 50px rgba(62,22,64,.35),inset 0 3px 14px #fff}
+.big{font-weight:800;font-size:198px;word-spacing:16px;letter-spacing:-5px;line-height:1}
+.w{color:#fff;text-shadow:0 8px 0 #6A2A68,0 16px 40px rgba(62,22,64,.55)}
+.d{color:#3E1640;-webkit-text-stroke:12px #fff;paint-order:stroke fill;filter:drop-shadow(0 12px 22px rgba(62,22,64,.45))}
+.ph{border:14px solid #fff;border-radius:34px;box-shadow:0 26px 60px rgba(62,22,64,.5);background-size:cover}
+</style><body>
+<svg width=0 height=0 style="position:absolute"><defs>
+<radialGradient id=sg><stop offset=0 stop-color="#FFE3C2"/><stop offset=.6 stop-color="#F0AE86"/><stop offset=1 stop-color="#D98A74"/></radialGradient>
+<linearGradient id=mg x1=0 y1=0 x2=1 y2=1><stop offset=0 stop-color="#8A4488"/><stop offset=1 stop-color="#3E1640"/></linearGradient>
+<symbol id=lupa viewBox="0 0 48 48"><circle cx=20 cy=20 r=13 fill=none stroke=currentColor stroke-width=5 /><path d="M30 30L42 42" stroke=currentColor stroke-width=5 stroke-linecap=round /></symbol>
+<symbol id=heart viewBox="0 0 48 48"><path d="M24 42C6 29 4 20 6 14 9 6 19 6 24 14 29 6 39 6 42 14 44 20 42 29 24 42z" fill="#C2806F"/></symbol>
+<symbol id=pill viewBox="0 0 48 48"><g transform="rotate(-40 24 24)"><rect x=4 y=15 width=40 height=18 rx=9 fill="#fff" stroke="#3E1640" stroke-width=3 /><path d="M24 15h11a9 9 0 0 1 0 18H24z" fill="#C2806F" stroke="#3E1640" stroke-width=3 /></g></symbol>
+<symbol id=drop viewBox="0 0 48 48"><path d="M24 4C34 18 39 24 39 31a15 15 0 0 1-30 0C9 24 14 18 24 4z" fill="#6A2A68"/><path d="M17 31a8 8 0 0 0 7 8" stroke="#fff" stroke-width=3 fill=none stroke-linecap=round /></symbol>
+<symbol id=chat viewBox="0 0 48 48"><path d="M8 7h32a5 5 0 0 1 5 5v18a5 5 0 0 1-5 5H22L11 44v-9H8a5 5 0 0 1-5-5V12a5 5 0 0 1 5-5z" fill="#6A2A68"/><g fill="#fff"><circle cx=14 cy=21 r=3 /><circle cx=24 cy=21 r=3 /><circle cx=34 cy=21 r=3 /></g></symbol>
+<symbol id=check viewBox="0 0 48 48"><circle cx=24 cy=24 r=22 fill="#C2806F"/><path d="M13 25l8 8 15-17" stroke="#fff" stroke-width=5 fill=none stroke-linecap=round stroke-linejoin=round /></symbol>
+</defs></svg><div id=B></div><div id=F></div>
+<script>
+const W=JSON.parse(document.currentScript.dataset.x||'null');
+const cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),ez=x=>1-Math.pow(1-cl(x),3),
+back=x=>{x=cl(x);const c=1.9;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
+const rays=()=>[...Array(12)].map((_,i)=>`<path transform="rotate(${i*30} 100 100)" d="M100 ${i%2?14:5}L107 36H93z" fill="#E39A7E" stroke="#fff" stroke-width=3 paint-order=stroke />`).join('');
+const sun=s=>`<svg width=${s} height=${s} viewBox="0 0 200 200" style="overflow:visible;filter:drop-shadow(0 0 22px rgba(255,205,160,.95))"><g class=ray>${rays()}</g><circle cx=100 cy=100 r=54 fill="url(#sg)" stroke="#fff" stroke-width=6 /></svg>`;
+const st=(x,y,r)=>`<path class=star transform="translate(${x} ${y}) scale(${r})" d="M0-10L2.6-2.6 10 0 2.6 2.6 0 10-2.6 2.6-10 0-2.6-2.6z" fill="#fff" stroke="#6A2A68" stroke-width=1 />`;
+const moon=s=>`<svg width=${s} height=${s} viewBox="0 0 200 200" style="overflow:visible;filter:drop-shadow(0 0 18px rgba(230,205,240,.95))"><path d="M124 24A78 78 0 1 0 178 128 62 62 0 0 1 124 24z" fill="url(#mg)" stroke="#fff" stroke-width=7 stroke-linejoin=round />${st(150,58,1.9)}${st(180,92,1.1)}${st(128,96,1.1)}</svg>`;
+const ic=(n,s)=>`<svg width=${s} height=${s} style="flex:none"><use href="#${n}"/></svg>`;
+const els=[];
+// layer, html, cx, cy, in, out, opt
+function E(l,h,x,y,a,b,o={}){const d=document.createElement('div');d.className='e '+(o.k||'');d.innerHTML=h;d.style.cssText+=o.s||'';document.getElementById(l).append(d);els.push({d,x,y,a,b,o,l});return d}
+const Q='¿a qué hora me tomo la pastilla de la tensión?';
+// 1 buscador
+E('F',`${ic('lupa',62)}<span id=q style="font-weight:600;font-size:35px;margin-left:18px"></span><span id=cur style="width:4px;height:46px;background:#C2806F;margin-left:3px"></span>`,540,300,-1,3.75,{k:'c',s:'width:976px;height:116px;border-radius:58px;background:#fff;justify-content:flex-start;padding:0 26px;box-shadow:0 18px 50px rgba(62,22,64,.45);border:4px solid #C2806F'});
+const card=(t,g,i)=>`<div style="width:440px;height:236px;border-radius:40px;overflow:hidden;position:relative;background:${g};border:5px solid #fff;box-shadow:0 18px 44px rgba(62,22,64,.45)"><div id=${i} style="position:absolute;left:135px;top:0">${i=='cs'?sun(160):moon(160)}</div><div style="position:absolute;left:0;right:0;bottom:0;height:66px;background:#fff;color:#3E1640;font-weight:700;font-size:36px;text-align:center;line-height:66px">${t}</div></div>`;
+E('F',card('En la mañana','linear-gradient(#F9D9C0,#FFF1E2)','cs'),300,512,2.15,3.75);
+E('F',card('En la noche','linear-gradient(#5A2A62,#B48BC0)','cm'),780,512,3.0,3.8);
+// 2 palabras detrás
+E('B','¿MAÑANA',540,420,3.8,5.75,{k:'big w',f:-1});
+E('B','O NOCHE?',540,640,4.0,5.75,{k:'big d',f:1});
+E('B',sun(230),125,860,3.95,5.75,{fl:1});E('B',moon(230),900,850,4.15,5.75,{fl:1});
+// 3 consulta
+E('F',`${ic('chat',74)}<span style="margin-left:20px;font-weight:700;font-size:44px">Me lo preguntan en consulta</span>`,540,400,5.95,8.35,{k:'c glass',s:'padding:26px 44px',fl:1});
+E('F',`${ic('check',86)}<span style="margin-left:22px;font-weight:800;font-size:60px">Buena noticia</span>`,540,400,8.6,9.85,{k:'c glass',s:'padding:26px 50px',fl:1});
+// balanza
+E('F',`<svg width=900 height=430 viewBox="0 0 900 430" style="overflow:visible"><path d="M450 90V330M380 334H520" stroke="#fff" stroke-width=22 stroke-linecap=round /><path d="M450 90V330M380 334H520" stroke="#6A2A68" stroke-width=12 stroke-linecap=round /><g id=beam><path d="M170 90H730" stroke="#fff" stroke-width=22 stroke-linecap=round /><path d="M170 90H730" stroke="#6A2A68" stroke-width=12 stroke-linecap=round /><circle cx=450 cy=90 r=20 fill="#C2806F" stroke="#fff" stroke-width=5 /></g></svg><div id=ps style="position:absolute;left:70px;top:90px;text-align:center">${sun(200)}</div><div id=pm style="position:absolute;left:630px;top:90px">${moon(200)}</div>`,540,455,9.95,15.6,{});
+E('F','Protegen igual tu corazón',540,632,13.4,15.6,{k:'c',s:'background:#3E1640;color:#fff;font-weight:700;font-size:46px;padding:16px 40px;border-radius:50px;border:4px solid #fff;box-shadow:0 14px 40px rgba(62,22,64,.5)'});
+E('F','Estudios TIME y BedMed',540,244,10.6,15.6,{k:'c',s:'background:rgba(255,255,255,.92);font-weight:600;font-size:32px;padding:10px 30px;border-radius:40px'});
+// 4 idea clave
+E('F','¿La mejor hora?',540,340,16.1,17.2,{k:'c glass',s:'padding:20px 56px;font-weight:800;font-size:66px',fl:1});
+E('B','LA QUE NO',540,415,17.45,19.5,{k:'big d',s:'font-size:182px',f:-1});
+E('B','SE OLVIDA',540,625,18.1,19.5,{k:'big w',s:'font-size:190px',f:1});
+// 5 hábito
+E('F',`${ic('pill',84)}<span style="margin-left:20px;font-weight:700;font-size:46px">Pégala a un hábito diario</span>`,540,330,19.85,22.35,{k:'c glass',s:'padding:22px 44px',fl:1});
+const pho=(u,p,t,i,z)=>`<div class=ph style="width:390px;height:430px;background-image:url(${u});background-position:${p};background-size:${z}"></div><div style="position:absolute;left:0;right:0;bottom:14px;text-align:center"><span style="display:inline-block;background:#fff;font-weight:700;font-size:38px;padding:8px 26px;border-radius:30px 30px 0 0">${t}</span></div><div style="position:absolute;${i=='s'?'left:-46px':'right:-40px'};top:-56px">${i=='s'?sun(160):moon(150)}</div>`;
+E('F',pho('cafe2.jpg','50% 55%','Tu café','s','cover'),282,452,22.5,25.6,{fl:1,r:-4});
+E('F',pho('cep.jpg','37% 40%','Tu cepillo','m','cover'),795,452,23.75,25.6,{fl:1,r:4});
+// 6 diurético / médico
+E('F',`${ic('drop',96)}<div style="margin:0 26px 0 22px;text-align:left"><div style="font-weight:800;font-size:54px;line-height:1.1">¿Es un diurético?</div><div style="font-weight:600;font-size:38px;color:#6A2A68">Suele ir mejor en la mañana</div></div>${sun(130)}`,540,400,27.3,31.5,{k:'c glass',s:'padding:28px 40px',fl:1});
+E('F',`${ic('heart',96)}<div style="margin-left:24px;text-align:left"><div style="font-weight:600;font-size:38px;color:#6A2A68">Antes de cambiar la hora,</div><div style="font-weight:800;font-size:54px;line-height:1.15">háblalo con tu médico</div></div>`,540,400,31.8,35.4,{k:'c glass',s:'padding:28px 46px',fl:1});
+// 7 equipo
+E('F',`<div style="text-align:center">${sun(230)}<div class=tg style="margin-top:6px">Equipo sol</div></div>`,275,400,36.45,40.1,{fl:1});
+E('F',`<div style="text-align:center">${moon(230)}<div class=tg style="margin-top:6px">Equipo luna</div></div>`,805,400,37.35,40.1,{fl:1});
+document.querySelectorAll('.tg').forEach(t=>t.style.cssText+='background:#fff;font-weight:800;font-size:44px;padding:8px 30px;border-radius:40px;box-shadow:0 12px 34px rgba(62,22,64,.4)');
+E('F',`${ic('chat',56)}<span style="margin-left:16px">Déjalo en los comentarios</span>`,540,612,38.2,40.1,{k:'c',s:'background:#3E1640;color:#fff;font-weight:700;font-size:40px;padding:14px 36px;border-radius:50px;border:4px solid #fff'});
+// 8 cierre
+E('F',`<div style="text-align:center"><div style="font-weight:800;font-size:58px">@drajahzeelvalero</div><div style="font-family:C;font-style:italic;font-weight:700;font-size:62px;color:#A85A4A;margin-top:2px">Sin miedo y con ciencia</div><div id=seg style="display:inline-block;margin-top:18px;background:linear-gradient(90deg,#6A2A68,#3E1640);color:#fff;font-weight:700;font-size:44px;padding:12px 70px;border-radius:24px">Seguir</div></div>`,540,420,40.0,99,{k:'c glass',s:'padding:36px 56px;background:rgba(255,255,255,.88)'});
+// subtítulos
+const cap=E('F','',540,1420,-9,999,{k:'c',s:'background:rgba(62,22,64,.86);border-radius:34px;padding:16px 38px;font-weight:800;font-size:62px;color:#fff'});
+let CAPS=[];const $=i=>document.getElementById(i);
+window.setCaps=c=>{CAPS=c};
+window.draw=(t,L)=>{
+ $('B').style.display=L=='B'?'':'none';$('F').style.display=L=='F'?'':'none';
+ for(const e of els){ if(e.d===cap||e.l!=L)continue;
+  if(t<e.a||t>e.b){e.d.style.opacity=0;continue}
+  const i=e.a<0?1:(t-e.a)/.42,o=cl((e.b-t)/.2),f=e.o.fl?Math.sin((t+e.x/200)*2.4)*9:0,r=(e.o.r||0)+(e.o.fl?Math.sin((t+e.y/99)*1.7)*1.2:0);
+  const dx=e.o.f?e.o.f*900*(1-ez((t-e.a)/.5)):0, s=e.o.f?1:(.35+.65*back(i));
+  e.d.style.opacity=Math.min(cl(i*3),o);
+  e.d.style.transform=`translate(${e.x+dx}px,${e.y+f}px) translate(-50%,-50%) rotate(${r}deg) scale(${s*(.85+.15*o)})`;
+ }
+ document.querySelectorAll('.ray').forEach(r=>r.setAttribute('transform',`rotate(${t*22} 100 100)`));
+ document.querySelectorAll('.star').forEach((s,i)=>s.style.opacity=.55+.45*Math.sin(t*5+i*2));
+ if(L=='F'){
+  const n=Math.round(cl(.12+.88*t/1.9)*Q.length);$('q').textContent=Q.slice(0,n);$('cur').style.opacity=n<Q.length||(t*2.5%1<.5)?1:0;
+  $('cs').style.top=(190-185*ez((t-2.2)/.9))+'px';$('cm').style.top=(190-185*ez((t-3.05)/.7))+'px';
+  // balanza: oscila y se equilibra al decir "protegen"
+  const k=1-ez((t-13.0)/.7),a=Math.sin((t-9.95)*2.6)*9*k;$('beam').setAttribute('transform',`rotate(${a} 450 90)`);
+  const dy=Math.sin(a*Math.PI/180)*280;$('ps').style.transform=`translateY(${-dy}px)`;$('pm').style.transform=`translateY(${dy}px)`;
+  $('seg').style.transform=`scale(${1+.05*Math.max(0,Math.sin((t-41)*5))})`;
+  const c=CAPS.find(c=>t>=c.a&&t<c.b);
+  if(c){cap.innerHTML=c.w.map(w=>t>=w.a-.04?`<span style="margin:0 9px;color:${w.k?'#F5B79F':'#fff'};display:inline-block;transform:scale(${t<w.b?1.06:1})">${w.t}</span>`:`<span style="margin:0 9px;opacity:.28">${w.t}</span>`).join('');cap.style.opacity=1;cap.style.transform=`translate(540px,1420px) translate(-50%,-50%) scale(${.92+.08*back((t-c.a)/.2)})`}else cap.style.opacity=0;
+ }};
+</script>
