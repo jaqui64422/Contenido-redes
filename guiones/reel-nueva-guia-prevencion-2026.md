@@ -54,6 +54,10 @@
 
 ---
 
+## Notas de edición
+
+- **Rótulo de la guía** (`rotulos/guia-prevencion-2026/rotulo-guia-2026.png`, fondo transparente): entra cuando dices «la nueva guía de prevención» y se queda hasta el final del puente (segundos 2 a 9, aprox.). Va debajo del texto del gancho, sin tapar la cara ni los subtítulos. Mientras esté visible, reemplaza el texto «Nueva guía 2026 · 3 claves».
+
 ## Otros ganchos para probar
 
 1. «Si caminas todos los días, ya hiciste la mitad. La nueva guía del corazón te pide algo más.»
