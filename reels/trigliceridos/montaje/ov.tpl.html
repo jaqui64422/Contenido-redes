@@ -1,0 +1,125 @@
+<!doctype html><meta charset=utf-8><style>
+@font-face{font-family:P;font-weight:800;src:url(Poppins-ExtraBold.ttf)}
+@font-face{font-family:P;font-weight:700;src:url(Poppins-Bold.ttf)}
+@font-face{font-family:P;font-weight:600;src:url(Poppins-SemiBold.ttf)}
+@font-face{font-family:P;font-weight:500;src:url(Poppins-Medium.ttf)}
+@font-face{font-family:C;font-weight:300 700;src:url(corm.ttf)}
+*{margin:0;box-sizing:border-box}
+body{width:1080px;height:1920px;overflow:hidden;background:transparent;font-family:P;color:#3E1640}
+.e{position:absolute;left:0;top:0;opacity:0;transform-origin:50% 50%;white-space:nowrap}
+.c{display:flex;align-items:center;justify-content:center;text-align:center}
+.glass{background:linear-gradient(135deg,rgba(255,255,255,.80),rgba(255,255,255,.52));border:3px solid rgba(255,255,255,.95);border-radius:60px;box-shadow:0 18px 50px rgba(62,22,64,.35),inset 0 3px 14px #fff}
+.big{font-weight:800;font-size:198px;word-spacing:16px;letter-spacing:-5px;line-height:1}
+.w{color:#fff;text-shadow:0 8px 0 #6A2A68,0 16px 40px rgba(62,22,64,.55)}
+.d{color:#3E1640;-webkit-text-stroke:12px #fff;paint-order:stroke fill;filter:drop-shadow(0 12px 22px rgba(62,22,64,.45))}
+.ph{border:14px solid #fff;border-radius:34px;box-shadow:0 26px 60px rgba(62,22,64,.5);background-size:cover}
+</style><body>
+<svg width=0 height=0 style="position:absolute"><defs>
+<radialGradient id=sg><stop offset=0 stop-color="#FFE3C2"/><stop offset=.6 stop-color="#F0AE86"/><stop offset=1 stop-color="#D98A74"/></radialGradient>
+<linearGradient id=mg x1=0 y1=0 x2=1 y2=1><stop offset=0 stop-color="#8A4488"/><stop offset=1 stop-color="#3E1640"/></linearGradient>
+<symbol id=lupa viewBox="0 0 48 48"><circle cx=20 cy=20 r=13 fill=none stroke=currentColor stroke-width=5 /><path d="M30 30L42 42" stroke=currentColor stroke-width=5 stroke-linecap=round /></symbol>
+<symbol id=heart viewBox="0 0 48 48"><path d="M24 42C6 29 4 20 6 14 9 6 19 6 24 14 29 6 39 6 42 14 44 20 42 29 24 42z" fill="#C2806F"/></symbol>
+<symbol id=pill viewBox="0 0 48 48"><g transform="rotate(-40 24 24)"><rect x=4 y=15 width=40 height=18 rx=9 fill="#fff" stroke="#3E1640" stroke-width=3 /><path d="M24 15h11a9 9 0 0 1 0 18H24z" fill="#C2806F" stroke="#3E1640" stroke-width=3 /></g></symbol>
+<symbol id=drop viewBox="0 0 48 48"><path d="M24 4C34 18 39 24 39 31a15 15 0 0 1-30 0C9 24 14 18 24 4z" fill="#6A2A68"/><path d="M17 31a8 8 0 0 0 7 8" stroke="#fff" stroke-width=3 fill=none stroke-linecap=round /></symbol>
+<symbol id=chat viewBox="0 0 48 48"><path d="M8 7h32a5 5 0 0 1 5 5v18a5 5 0 0 1-5 5H22L11 44v-9H8a5 5 0 0 1-5-5V12a5 5 0 0 1 5-5z" fill="#6A2A68"/><g fill="#fff"><circle cx=14 cy=21 r=3 /><circle cx=24 cy=21 r=3 /><circle cx=34 cy=21 r=3 /></g></symbol>
+<symbol id=check viewBox="0 0 48 48"><circle cx=24 cy=24 r=22 fill="#C2806F"/><path d="M13 25l8 8 15-17" stroke="#fff" stroke-width=5 fill=none stroke-linecap=round stroke-linejoin=round /></symbol>
+<symbol id=clip viewBox="0 0 48 48"><rect x=8 y=8 width=32 height=36 rx=5 fill="#fff" stroke="#6A2A68" stroke-width=4 /><rect x=16 y=3 width=16 height=10 rx=4 fill="#C2806F"/><path d="M15 22h18M15 29h18M15 36h11" stroke="#6A2A68" stroke-width=3.4 stroke-linecap=round /></symbol>
+<symbol id=bat viewBox="0 0 48 48"><rect x=3 y=13 width=37 height=23 rx=6 fill="#fff" stroke="#6A2A68" stroke-width=4 /><path d="M44 20v9" stroke="#6A2A68" stroke-width=5 stroke-linecap=round /><g fill="#C2806F"><rect x=8 y=18 width=7 height=13 rx=2 /><rect x=17.5 y=18 width=7 height=13 rx=2 /><rect x=27 y=18 width=7 height=13 rx=2 /></g></symbol>
+<symbol id=send viewBox="0 0 48 48"><path d="M4 23L44 5 33 43 22 29z" fill="#C2806F"/><path d="M44 5L22 29 20 42 27 35" fill="#6A2A68"/></symbol>
+<symbol id=sug viewBox="0 0 48 48"><g stroke="#6A2A68" stroke-width=2.4 stroke-linejoin=round><path d="M24 4l10 5v11l-10 5-10-5V9z" fill="#fff"/><path d="M14 9l10 5 10-5M24 14v11" fill=none /><path d="M13 23l10 5v11l-10 5-10-5V28z" fill="#fff"/><path d="M3 28l10 5 10-5M13 33v11" fill=none /><path d="M35 23l10 5v11l-10 5-10-5V28z" fill="#F5C9B5"/><path d="M25 28l10 5 10-5M35 33v11" fill=none /></g></symbol>
+<symbol id=pan viewBox="0 0 48 48"><path d="M10 42V24C2 21 3 8 14 8h20c11 0 12 13 4 16v18z" fill="#D9A074" stroke="#6A2A68" stroke-width=2.6 stroke-linejoin=round /><path d="M14 38V22c-6-2-5-10 1-10h18c6 0 7 8 1 10v16z" fill="#FFF1E2"/></symbol>
+<symbol id=copa viewBox="0 0 48 48"><path d="M12 5h24c2 13-2 22-12 22S10 18 12 5z" fill="#fff" stroke="#6A2A68" stroke-width=3 /><path d="M13 14h22c0 7-4 11-11 11s-11-4-11-11z" fill="#A0365C"/><path d="M24 27v15M15 43h18" stroke="#6A2A68" stroke-width=3.4 stroke-linecap=round /></symbol>
+<symbol id=hig viewBox="0 0 100 70"><path d="M6 32C8 10 34 4 58 8c20 3 36 8 37 17 1 10-16 14-28 19-11 5-16 19-34 20C14 65 4 50 6 32z" fill="#A04A52" stroke="#fff" stroke-width=4 /><path d="M57 9c-3 12-2 24 5 36" stroke="#7A2F3B" stroke-width=3 fill=none /><path d="M17 30c3-9 13-13 23-13" stroke="#D88C8C" stroke-width=5 fill=none stroke-linecap=round /></symbol>
+<symbol id=gota viewBox="0 0 48 48"><path d="M24 4C34 18 39 24 39 31a15 15 0 0 1-30 0C9 24 14 18 24 4z" fill="#F3C35B" stroke="#fff" stroke-width=3 /><path d="M17 31a8 8 0 0 0 7 8" stroke="#fff" stroke-width=3 fill=none stroke-linecap=round /></symbol>
+<symbol id=equis viewBox="0 0 48 48"><circle cx=24 cy=24 r=22 fill="#6A2A68"/><path d="M15 15l18 18M33 15L15 33" stroke="#fff" stroke-width=5.5 stroke-linecap=round /></symbol>
+<symbol id=papas viewBox="0 0 100 100"><g fill="#F3C35B" stroke="#C98B2E" stroke-width=2><rect x=24 y=14 width=11 height=56 rx=2 transform="rotate(-9 30 60)"/><rect x=36 y=6 width=11 height=60 rx=2 transform="rotate(-3 40 60)"/><rect x=48 y=10 width=11 height=58 rx=2 /><rect x=59 y=5 width=11 height=62 rx=2 transform="rotate(5 64 60)"/><rect x=68 y=16 width=11 height=52 rx=2 transform="rotate(11 72 60)"/></g><path d="M16 46q34 17 68 0l-8 50H24z" fill="#C2806F"/><path d="M33 56l3 38M50 58v36M67 56l-3 38" stroke="#fff" stroke-width=4 opacity=.55 /></symbol>
+</defs></svg><div id=B></div><div id=F></div>
+<script>
+const W=JSON.parse(document.currentScript.dataset.x||'null');
+const cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),ez=x=>1-Math.pow(1-cl(x),3),
+back=x=>{x=cl(x);const c=1.9;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
+const rays=()=>[...Array(12)].map((_,i)=>`<path transform="rotate(${i*30} 100 100)" d="M100 ${i%2?14:5}L107 36H93z" fill="#E39A7E" stroke="#fff" stroke-width=3 paint-order=stroke />`).join('');
+const sun=s=>`<svg width=${s} height=${s} viewBox="0 0 200 200" style="overflow:visible;filter:drop-shadow(0 0 22px rgba(255,205,160,.95))"><g class=ray>${rays()}</g><circle cx=100 cy=100 r=54 fill="url(#sg)" stroke="#fff" stroke-width=6 /></svg>`;
+const st=(x,y,r)=>`<path class=star transform="translate(${x} ${y}) scale(${r})" d="M0-10L2.6-2.6 10 0 2.6 2.6 0 10-2.6 2.6-10 0-2.6-2.6z" fill="#fff" stroke="#6A2A68" stroke-width=1 />`;
+const moon=s=>`<svg width=${s} height=${s} viewBox="0 0 200 200" style="overflow:visible;filter:drop-shadow(0 0 18px rgba(230,205,240,.95))"><path d="M124 24A78 78 0 1 0 178 128 62 62 0 0 1 124 24z" fill="url(#mg)" stroke="#fff" stroke-width=7 stroke-linejoin=round />${st(150,58,1.9)}${st(180,92,1.1)}${st(128,96,1.1)}</svg>`;
+const ic=(n,s)=>`<svg width=${s} height=${s} style="flex:none"><use href="#${n}"/></svg>`;
+const els=[];
+// layer, html, cx, cy, in, out, opt
+function E(l,h,x,y,a,b,o={}){const d=document.createElement('div');d.className='e '+(o.k||'');d.innerHTML=h;d.style.cssText+=o.s||'';document.getElementById(l).append(d);els.push({d,x,y,a,b,o,l});return d}
+
+const T=__T__,o=(k,t)=>T.off[k]+t,D='ddf',C='c46',A='87a',H='330',Z='129';
+const Q='¿por qué tengo los triglicéridos altos?';
+const chip='background:#3E1640;color:#fff;font-weight:700;font-size:42px;padding:14px 36px;border-radius:50px;border:4px solid #fff;box-shadow:0 14px 40px rgba(62,22,64,.5)';
+// 1 buscador + tarjetas
+E('F',`${ic('lupa',62)}<span id=q style="font-weight:600;font-size:39px;margin-left:18px"></span><span id=cur style="width:4px;height:46px;background:#C2806F;margin-left:3px"></span>`,540,290,-1,o(D,2.86),{k:'c',s:'width:976px;height:116px;border-radius:58px;background:#fff;justify-content:flex-start;padding:0 26px;box-shadow:0 18px 50px rgba(62,22,64,.45);border:4px solid #C2806F'});
+const card=(t,g,x)=>`<div style="width:450px;height:290px;border-radius:40px;overflow:hidden;position:relative;background:${g};border:5px solid #fff;box-shadow:0 18px 44px rgba(62,22,64,.45)">${x}<div style="position:absolute;left:0;right:0;bottom:0;height:70px;background:#fff;color:#3E1640;font-weight:700;font-size:37px;text-align:center;line-height:70px">${t}</div></div>`;
+E('F',card('Sin frituras','linear-gradient(#F9D9C0,#FFF1E2)',`<div style="position:absolute;left:135px;top:16px">${ic('papas',180)}</div><div id=eq style="position:absolute;left:265px;top:92px">${ic('equis',100)}</div>`),290,530,o(D,.62),o(D,2.86));
+E('F',card('Siguen altos','linear-gradient(#5A2A62,#B48BC0)',`<svg width=440 height=215 viewBox="0 0 440 215" style="position:absolute;left:0;top:0"><g id=bars></g><path id=fl d="M60 150L150 118 235 90 362 34M362 34l-36 0M362 34l-12 34" stroke="#fff" stroke-width=11 fill=none stroke-linecap=round stroke-linejoin=round pathLength=1 /></svg>`),790,530,o(D,1.5),o(D,2.9));
+// 2 palabras detrás
+E('B','¿QUÉ ESTÁS',540,510,o(D,2.92),T.B[0][1],{k:'big w',s:'font-size:176px',f:-1});
+E('B','TOMANDO?',540,722,o(D,3.35),T.B[0][1],{k:'big d',s:'font-size:190px',f:1});
+// 3 energía guardada
+E('F',`${ic('bat',104)}<div style="margin-left:26px;text-align:left"><div style="font-weight:600;font-size:40px;color:#6A2A68">Triglicéridos =</div><div style="font-weight:800;font-size:58px;line-height:1.15">energía guardada</div></div>`,540,430,o(C,.72),o(C,2.95),{k:'c glass',s:'padding:28px 48px',fl:1});
+// 4 azúcar, harinas, alcohol
+const tile=(i,t)=>`<div style="width:300px;height:290px;padding-top:28px;text-align:center">${ic(i,150)}<div style="font-weight:700;font-size:37px;line-height:1.1;margin-top:12px;white-space:normal">${t}</div></div>`;
+E('F','Lo que sobra…',540,268,o(C,3.0),o(C,6.3),{k:'c',s:chip});
+[['sug','Azúcar',205,3.45],['pan','Harinas refinadas',540,4.28],['copa','Alcohol',875,5.4]].forEach(([i,t,x,a])=>E('F',tile(i,t),x,510,o(C,a),o(C,6.3),{k:'glass',fl:1}));
+// 5 hígado
+E('F',`<svg width=900 height=400 viewBox="0 0 900 400" style="overflow:visible;filter:drop-shadow(0 12px 22px rgba(62,22,64,.4))"><g id=hg><use href="#hig" x=40 y=70 width=390 height=273 /></g><path d="M455 200H545M518 172l30 28-30 28" stroke="#fff" stroke-width=24 fill=none stroke-linecap=round stroke-linejoin=round /><path d="M455 200H545M518 172l30 28-30 28" stroke="#6A2A68" stroke-width=13 fill=none stroke-linecap=round stroke-linejoin=round /><g id=gts></g></svg>`,540,440,o(C,6.36),o(C,8.62));
+E('F','Tu hígado',290,660,o(C,6.5),o(C,8.62),{k:'c',s:chip});E('F','Triglicéridos',755,660,o(C,7.35),o(C,8.62),{k:'c',s:chip});
+// 6 bebidas
+const pho=(u,p,t)=>`<div class=ph style="width:318px;height:400px;background-image:url(${u});background-position:${p};background-size:cover"></div><div style="position:absolute;left:0;right:0;bottom:12px;text-align:center"><span style="display:inline-block;background:#fff;font-weight:700;font-size:37px;padding:8px 22px 4px;border-radius:26px 26px 0 0">${t}</span></div>`;
+[['jugo.jpg','60% 60%','El jugo',192,8.92,-4],['refresco.jpg','70% 60%','El refresco',540,9.6,2],['trago.jpg','40% 60%','Los traguitos',888,10.5,5]].forEach(([u,p,t,x,a,r])=>E('F',pho(u,p,t),x,505,o(C,a),T.off[A]+2/30,{fl:1,r}));
+E('F','También cuentan',540,252,o(C,11.1),T.off[A]+2/30,{k:'c',s:chip});
+// 7 examen y semáforo
+E('F',`${ic('clip',110)}<div style="margin-left:26px;text-align:left"><div style="font-weight:800;font-size:62px;line-height:1.1">Busca tu examen</div><div style="font-weight:600;font-size:40px;color:#6A2A68">Triglicéridos en ayunas</div></div>`,540,430,o(A,.3),o(A,2.3),{k:'c glass',s:'padding:28px 46px',fl:1});
+E('F','Triglicéridos en ayunas · mg/dL',540,222,o(A,2.36),o(A,99)*0+T.off[H]+1/30,{k:'c',s:'background:rgba(255,255,255,.94);font-weight:600;font-size:33px;padding:10px 32px;border-radius:40px'});
+const row=(id,c,n,t)=>`<span id=l${id} style="width:78px;height:78px;border-radius:50%;background:${c};border:6px solid #fff;flex:none"></span><span style="font-weight:800;font-size:${50}px;margin-left:24px;width:385px;text-align:left">${n}</span><span style="font-weight:700;font-size:38px;color:#6A2A68;line-height:1.1;text-align:left;white-space:normal;width:350px">${t}</span>`;
+[[1,'#4FA36B','Menos de 150','Deseable',328,2.42],[2,'#EDB63E','150 a 499','Revisa tu riesgo cardiovascular',474,4.5],[3,'#CF3A4E','500 o más','Consulta pronto',620,9.3]].forEach(([i,c,n,t,y,a])=>E('F',row(i,c,n,t),540,y,o(A,a),T.off[H]+1/30,{k:'c glass',s:'width:930px;height:128px;padding:0 34px;justify-content:flex-start;border-radius:44px;background:rgba(255,255,255,.86)'}));
+E('F','También protege tu páncreas',540,734,o(A,12.2),T.off[H]+1/30,{k:'c',s:chip+';font-size:38px;padding:10px 32px'});
+// 8 buena noticia
+E('F',`${ic('check',96)}<div style="margin-left:26px;text-align:left"><div style="font-weight:800;font-size:62px;line-height:1.1">Buena noticia</div><div id=bn style="font-weight:600;font-size:40px;color:#6A2A68">Responden a tus hábitos</div></div>`,540,430,o(H,.4),o(H,3.0),{k:'c glass',s:'padding:28px 50px',fl:1});
+E('F','Si tienes sobrepeso',540,262,o(H,3.3),o(H,9.42),{k:'c',s:chip});
+const num=(t,id,b)=>`<div style="width:440px;height:330px;padding-top:26px;text-align:center"><div style="font-weight:700;font-size:40px;color:#6A2A68">${t}</div><div style="font-weight:800;font-size:84px;letter-spacing:-3px;line-height:1.35;color:#3E1640" id=${id}></div><div style="font-weight:700;font-size:40px;color:#A85A4A">${b}</div><div style="margin:12px auto 0;width:340px;height:16px;border-radius:9px;background:#fff"><div id=${id}b style="height:16px;border-radius:9px;background:linear-gradient(90deg,#C2806F,#6A2A68);float:left"></div></div></div>`;
+E('F',num('Bajas','n1','de tu peso'),285,515,o(H,4.55),o(H,9.42),{k:'glass',s:'background:rgba(255,255,255,.86)',fl:1});
+E('F',num('Pueden bajar','n2','los triglicéridos'),795,515,o(H,6.95),o(H,9.42),{k:'glass',s:'background:rgba(255,255,255,.86)',fl:1});
+// 9 palabras detrás
+E('B','LO QUE TOMAS',540,520,o(H,9.5),T.B[1][1],{k:'big d',s:'font-size:140px',f:-1});
+E('B','Y CAMINA',540,715,o(H,10.75),T.B[1][1],{k:'big w',s:'font-size:196px',f:1});
+// 10 envío
+E('F',`${ic('send',100)}<div style="margin-left:28px;text-align:left"><div style="font-weight:800;font-size:56px;line-height:1.15">Envíaselo a quien</div><div style="font-weight:600;font-size:42px;color:#6A2A68">dejó las frituras…</div></div>`,540,400,o(Z,.1),o(Z,4.0),{k:'c glass',s:'padding:28px 48px',fl:1});
+E('F','…pero no el refresco',540,590,o(Z,2.8),o(Z,4.0),{k:'c',s:chip+';font-size:50px'});
+// 11 cierre
+E('F',`<div style="text-align:center"><div style="font-weight:800;font-size:58px">@drajahzeelvalero</div><div style="font-family:C;font-style:italic;font-weight:700;font-size:62px;color:#A85A4A;margin-top:2px">Sin miedo y con ciencia</div><div id=seg style="display:inline-block;margin-top:18px;background:linear-gradient(90deg,#6A2A68,#3E1640);color:#fff;font-weight:700;font-size:44px;padding:12px 70px;border-radius:24px">Seguir</div></div>`,540,440,o(Z,4.02),99,{k:'c glass',s:'padding:36px 56px;background:rgba(255,255,255,.88)'});
+document.getElementById('bars').innerHTML=[0,1,2,3].map(i=>`<rect id=b${i} x=${48+i*90} width=62 rx=9 fill="${i==3?'#F0AE86':'#E3C4E0'}" opacity=.85 />`).join('');
+document.getElementById('gts').innerHTML=[0,1,2,3,4].map(i=>`<use id=g${i} href="#gota" width=110 height=110 />`).join('');
+// subtítulos
+const cap=E('F','',540,1420,-9,999,{k:'c',s:'background:rgba(62,22,64,.86);border-radius:34px;padding:16px 38px;font-weight:800;font-size:62px;color:#fff'});
+let CAPS=[];const $=i=>document.getElementById(i);
+window.setCaps=c=>{CAPS=c};
+window.draw=(t,L)=>{
+ $('B').style.display=L=='B'?'':'none';$('F').style.display=L=='F'?'':'none';
+ for(const e of els){ if(e.d===cap||e.l!=L)continue;
+  if(t<e.a||t>e.b){e.d.style.opacity=0;continue}
+  const i=e.a<0?1:(t-e.a)/.42,o=cl((e.b-t)/.2),f=e.o.fl?Math.sin((t+e.x/200)*2.4)*9:0,r=(e.o.r||0)+(e.o.fl?Math.sin((t+e.y/99)*1.7)*1.2:0);
+  const dx=e.o.f?e.o.f*900*(1-ez((t-e.a)/.5)):0, s=e.o.f?1:(.35+.65*back(i));
+  e.d.style.opacity=Math.min(cl(i*3),o);
+  e.d.style.transform=`translate(${e.x+dx}px,${e.y+f}px) translate(-50%,-50%) rotate(${r}deg) scale(${s*(.85+.15*o)})`;
+ }
+ document.querySelectorAll('.ray').forEach(r=>r.setAttribute('transform',`rotate(${t*22} 100 100)`));
+ document.querySelectorAll('.star').forEach((s,i)=>s.style.opacity=.55+.45*Math.sin(t*5+i*2));
+ if(L=='F'){
+  const n=Math.round(cl(.14+.86*t/1.5)*Q.length);$('q').textContent=Q.slice(0,n);$('cur').style.opacity=n<Q.length||(t*2.5%1<.5)?1:0;
+  $('eq').style.transform=`scale(${back((t-o(D,1.0))/.35)})`;
+  [55,80,108,150].forEach((h,i)=>{const v=h*ez((t-o(D,1.6)-i*.12)/.5);$('b'+i).setAttribute('height',v);$('b'+i).setAttribute('y',215-v)});
+  $('fl').style.strokeDasharray='1 1';$('fl').style.strokeDashoffset=1-ez((t-o(D,1.85))/.6);$('fl').style.opacity=t>o(D,1.85)?1:0;
+  const hp=1+.05*Math.sin((t-o(C,6.36))*7);$('hg').setAttribute('transform',`translate(235 206) scale(${hp}) translate(-235 -206)`);
+  [[575,150],[680,95],[785,150],[628,235],[735,235]].forEach(([x,y],i)=>{const p=back((t-o(C,6.95)-i*.16)/.4);$('g'+i).setAttribute('transform',`translate(${x+55-(1-cl(p))*160} ${y+55+Math.sin(t*4+i)*6}) scale(${Math.max(0,p)}) translate(-55 -55)`)});
+  [[1,2.42,4.5],[2,4.5,9.3],[3,9.3,99]].forEach(([i,a,b])=>{const x=t-T.off[A],on=x>=a&&x<b;$('l'+i).style.boxShadow=on?`0 0 ${24+12*Math.sin(t*7)}px 8px ${['#4FA36B','#EDB63E','#CF3A4E'][i-1]}`:'none';$('l'+i).style.transform=`scale(${on?1.08+.05*Math.sin(t*7):.92})`});
+  $('bn').style.opacity=cl((t-o(H,1.25))/.25);
+  const c1=ez((t-o(H,4.7))/.9),c2=ez((t-o(H,7.7))/1.0);$('n1').textContent=`${Math.round(5*c1)}–${Math.round(10*c1)} %`;$('n2').textContent=`${Math.round(20*c2)}–${Math.round(30*c2)} %`;$('n1b').style.width=c1*34+'%';$('n2b').style.width=c2*90+'%';
+  $('seg').style.transform=`scale(${1+.05*Math.max(0,Math.sin((t-o(Z,4.3))*5))})`;
+  const c=CAPS.find(c=>t>=c.a&&t<c.b);
+  if(c){cap.innerHTML=c.w.map(w=>t>=w.a-.04?`<span style="margin:0 11px;color:${w.k?'#F5B79F':'#fff'};display:inline-block;transform:scale(${t<w.b?1.06:1})">${w.t}</span>`:`<span style="margin:0 11px;opacity:.28">${w.t}</span>`).join('');cap.style.opacity=1;cap.style.transform=`translate(540px,1420px) translate(-50%,-50%) scale(${.92+.08*back((t-c.a)/.2)})`}else cap.style.opacity=0;
+ }};
+</script>
