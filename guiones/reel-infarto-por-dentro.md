@@ -22,7 +22,7 @@
 | 10 | «¿Una presión en el pecho que no cede? No esperes en casa: ve a la emergencia.» | La doctora a cámara, tranquila |
 | 11 | «Envíaselo a quien siempre dice "eso se me pasa". Y sígueme: aquí te explico tu corazón sin miedo y con ciencia.» | La doctora a cámara |
 
-**Texto en pantalla:** 1 «Un infarto, por dentro» · 6 «20 min» · 7 «Hay tiempo de actuar» · 9 «La sangre vuelve» · 10 «Ve a la emergencia». Palabras clave en oro rosa #C2806F.
+**Texto en pantalla:** 1 «Un infarto, por dentro» · 6 «20 min» · 7 «Actuar rápido salva músculo» · 9 «La sangre vuelve» · 10 «Ve a la emergencia». Palabras clave en oro rosa #C2806F.
 
 **Ganchos alternativos (A/B):**
 1. «Tu cuerpo intenta curarte… y causa un infarto.»
