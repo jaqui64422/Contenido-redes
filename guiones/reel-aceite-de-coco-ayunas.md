@@ -1,7 +1,7 @@
 # Reel: «Aceite de coco en ayunas: ¿por qué no?»
 
 **Serie:** Sin miedo y con ciencia (mito vs. realidad)
-**Duración:** 45–50 s · **Formato:** 9:16, a cámara, con frasco y cuchara en la mano
+**Duración:** 50–55 s (unos 45 s si se omite el bloque 1) · **Formato:** 9:16, a cámara, con frasco y cuchara en la mano
 **Objetivo:** envíos (todos conocen a alguien que lo toma) y comentarios
 
 ---
@@ -51,7 +51,7 @@
 
 ---
 
-## Cierre (42–50 s)
+## Cierre (42–53 s)
 
 > «¿A ti quién te lo recomendó? Cuéntame, y envíale este video con cariño.
 > Y sígueme, que aquí revisamos los mitos sin miedo y con ciencia.»
