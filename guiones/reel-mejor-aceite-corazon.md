@@ -1,7 +1,7 @@
 # Reel: «¿Cuál es el mejor aceite para mi corazón?»
 
 **Serie:** Me lo preguntan en consulta
-**Duración:** 45–50 s · **Formato:** 9:16, a cámara, con cuatro botellas sobre la mesa
+**Duración:** unos 50 s · **Formato:** 9:16, a cámara, con cuatro botellas sobre la mesa
 **Objetivo:** envíos (a quien cocina en casa) y nuevos seguidores
 **Idea única:** el mejor es el de oliva extra virgen, pero el cambio que más cuenta es dejar las grasas sólidas
 
@@ -31,27 +31,27 @@
 
 ### 2. El alivio (14–24 s)
 
-> «¿Está muy caro? Tranquila, tranquilo. **Maíz, girasol, soya y canola** también son buenas opciones. Cuidar tu corazón no depende de una botella costosa.»
+> «¿Está muy caro? Tranquila: **maíz, girasol, soya y canola** también son buenas opciones.»
 
 - **Acción:** adelanta maíz y girasol.
 - **En pantalla:** «🥈 Maíz · girasol · soya · canola»
 
 ### 3. La sorpresa (24–34 s)
 
-> «¿Y el último? El de **coco**. Es natural, sí, pero tiene mucha grasa saturada y sube el **colesterol malo** más que los otros aceites vegetales. Déjalo para un gustico, no para todos los días.»
+> «¿Y el último? El de **coco**. Es natural, sí, pero sube el **colesterol malo** más que los otros. Déjalo para un gustico, no para todos los días.»
 
 - **Acción:** pausa breve y aparta la botella de coco hacia un lado.
 - **En pantalla:** «Coco → sube el LDL»
 
 ### 4. El truco (34–42 s)
 
-> «Y el truco no es echarle más aceite a la comida. Es usarlo **en lugar de** la mantequilla o la manteca.»
+> «El truco no es echar más aceite: es usarlo **en lugar de** la mantequilla o la manteca.»
 
 - **En pantalla:** «No es AGREGAR, es CAMBIAR 🔁»
 
 ### 5. Cierre (42–49 s)
 
-> «¿Con cuál cocinas tú? Escríbemelo. **Envíale esto a quien cocina en tu casa**, y sígueme para cuidar tu corazón sin miedo y con ciencia.»
+> «¿Con cuál cocinas tú? **Envíale esto a quien cocina en tu casa**, y sígueme para cuidar tu corazón sin miedo y con ciencia.»
 
 - **En pantalla:** «Envíaselo a quien cocina en tu casa 💌»
 
