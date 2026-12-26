@@ -14,7 +14,7 @@ def out(c,s):
     return r
 G={1:"Si tienes|diabetes,|cuidar|tu corazón|cabe en|una mano:|cinco dedos,|cinco cosas.",
 2:"El azúcar|es solo uno.|Tu corazón|necesita|los cinco.",
-3:"Tu azúcar:|hazte la|hemoglobina|glicosilada.|Ella te dice|cómo te ha ido|en los últimos|tres meses.|Tu tensión:|para la mayoría,|menos de|130 /80.|Tu colesterol|malo, el LDL:|con diabetes,|la meta suele|ser más baja.|El que casi|todos olvidan:|los riñones.|Un examen|de orina|con evaluación|de la albúmina,|al menos|una vez al año.|Yo te puedo|orientar si|tus riñones|o tus arterias|necesitan ayuda.|Y el cigarrillo:|cero.",
+3:"Tu azúcar:|hazte la|hemoglobina|glicosilada.|Ella te dice|cómo te ha ido|en los últimos|tres meses.|Tu tensión:|para la mayoría,|menos de|130 /80.|Tu colesterol|malo, el LDL:|con diabetes,|la meta suele|ser más baja.|El que casi|todos olvidan:|los riñones.|Un examen|de orina|con evaluación|de la albúmina,|al menos|una vez al año.|Ellos te pueden|orientar si|tus riñones|o tus arterias|necesitan ayuda.|Y el cigarrillo:|cero.",
 4:"Y porque|en un estudio|con más de|270 mil|personas con|diabetes tipo 2,|las que tenían|los cinco|bajo control|no tuvieron|más infartos|que las personas|sin diabetes.",
 5:"¿Cuántos dedos|tienes tú|al día?|Escríbeme|el número|y sígueme,|que en el próximo|te explico|el de los|riñones."}
 KEY=set('diabetes corazón mano cinco azúcar glicosilada tres meses tensión 130 /80 malo ldl más baja riñones orina albúmina año cigarrillo cero 270 mil infartos cuántos número sígueme arterias control'.split())
