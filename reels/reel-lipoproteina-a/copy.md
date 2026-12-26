@@ -1,6 +1,6 @@
 # Reel: «¿Colesterol normal? Aún falta 1 examen» (lipoproteína(a))
 
-**Duración:** 37 s · **Formato:** 9:16, 1080×1920
+**Duración:** 42 s · **Formato:** 9:16, 1080×1920
 
 ## Copy
 
@@ -14,7 +14,9 @@
 >
 > (Si tu resultado viene en nmol/L, los cortes son 75 y 125.)
 >
-> Basta con medirla al menos una vez en la vida. No baja con dieta ni con estatinas, pero no dejes tu tratamiento: sigue protegiendo tu corazón. Saber tu número nos ayuda a cuidar mejor lo que sí controlas: tensión, azúcar, cigarrillo y ejercicio.
+> Las guías recomiendan medirla al menos una vez en la vida. Y pídela sobre todo si en tu familia hubo un infarto joven o colesterol alto.
+>
+> No baja con dieta ni con estatinas, pero otros factores sí mejoran: las estatinas bajan tu LDL y así también baja tu riesgo. No dejes tu tratamiento sin hablarlo con tu médico.
 >
 > 📩 Envíaselo a ese familiar que siempre dice «mi colesterol está perfecto».
 >
