@@ -1,5 +1,5 @@
 import numpy as np,subprocess,glob,wave
-from plan import SEG,DUR
+from plan import SEG,DUR,D
 R=48000
 v=np.zeros(int(DUR*R)+R,np.float32);p=0;X={}
 for c,a,b,*_ in SEG:
@@ -9,7 +9,9 @@ for c,a,b,*_ in SEG:
     s=X[c][int(a*R):int(b*R)].copy();n=int(.015*R)
     s[:n]*=np.linspace(0,1,n);s[-n:]*=np.linspace(1,0,n);v[p:p+len(s)]=s;p+=int(round((b-a)*R))
 rng=np.random.default_rng(1);fx=np.zeros_like(v)
-def put(s,at,k): i=int(at*R);fx[i:i+len(s)]+=s*k
+def put(s,at,k,sh=True):
+    if sh and at>6.25:at+=D
+    i=int(at*R);fx[i:i+len(s)]+=s*k
 def pop(f=520): 
     q=np.arange(int(.13*R))/R;return np.sin(2*np.pi*(f*q+f*2.2*q*q))*np.exp(-q*34)
 def tick():
@@ -21,8 +23,8 @@ def bell(f):
 for i in range(11):put(tick(),.3+i*.112+rng.uniform(-.02,.02),.05)
 put(bell(587),.8,.05)
 for a in(2.05,2.75,11.35,12.0,37.6,38.42):put(whoosh(),a,.22)
-for a in(3.72,6.4,9.65,13.25,16.7,21.5,26.25,30.4,32.75,33.75,35.0,40.25,41.2,42.65):put(pop(),a,.10)
-put(bell(880),9.8,.05);put(pop(300),25.0,.12);put(bell(784),27.8,.07);put(bell(1047),27.9,.05);put(bell(1047),33.8,.05)
+for a in(3.7,5.4,5.85,6.4,9.65,13.25,16.7,21.5,26.25,30.4,32.75,33.75,35.0,40.25,41.2,42.65):put(pop(),a,.10)
+put(pop(),8.28,.10,False);put(whoosh(.8),8.7,.2,False);put(bell(880),9.8,.05);put(pop(300),25.0,.12);put(bell(784),27.8,.07);put(bell(1047),27.9,.05);put(bell(1047),33.8,.05)
 for i_,f_ in enumerate((587,784,1175)):put(bell(f_),46.4+.13*i_,.06)
 def wr(n,s):
     w=wave.open(n,'wb');w.setnchannels(1);w.setsampwidth(2);w.setframerate(R);w.writeframes((np.clip(s,-1,1)*32767).astype(np.int16).tobytes())

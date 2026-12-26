@@ -33,8 +33,8 @@ const cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),ez=x=>1-Math.pow(1-cl(x),3),
 back=x=>{x=cl(x);const c=1.9;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
 const ic=(n,s)=>`<svg width=${s} height=${s} style="flex:none;overflow:visible"><use href="#${n}"/></svg>`;
 const obj=(n,s)=>`<div style="filter:drop-shadow(0 12px 18px rgba(62,22,64,.45));width:${s}px;height:${s}px">${ic(n,s)}</div>`;
-const els=[];
-function E(l,h,x,y,a,b,o={}){const d=document.createElement('div');d.className='e '+(o.k||'');d.innerHTML=h;d.style.cssText+=o.s||'';document.getElementById(l).append(d);els.push({d,x,y,a,b,o,l});return d}
+const els=[],D=4.7667;
+function E(l,h,x,y,a,b,o={}){if(!o.abs){if(a>6.25)a+=D;if(b>6.25&&b<90)b+=D}const d=document.createElement('div');d.className='e '+(o.k||'');d.innerHTML=h;d.style.cssText+=o.s||'';document.getElementById(l).append(d);els.push({d,x,y,a,b,o,l});return d}
 const two=(i,a,b,s='')=>`${i}<div style="margin-left:26px;text-align:left"><div class=t1 style="${s}">${a}</div><div class=t2>${b}</div></div>`;
 const Q='¿mantequilla o margarina para mi arepa?';
 // 1 buscador + tarjetas
@@ -46,7 +46,9 @@ E('F',card('Margarina','linear-gradient(#5A2A62,#B48BC0)','tub'),780,484,.75,2.2
 E('B','LA PISTA',540,390,2.16,3.62,{k:'big w',s:'font-size:212px',f:-1});
 E('B','EN TU DEDO',540,605,2.75,3.62,{k:'big d',s:'font-size:172px',f:1});
 // 3 mantequilla (dato que no se dice en voz)
-E('F',two(obj('butter',170),'Mantequilla','Más de la mitad de su<br>grasa es saturada'),540,400,3.72,6.2,{k:'c glass',s:'padding:22px 54px 22px 36px',fl:1});
+E('F',two(obj('butter',170),'¿Más natural?','<span id=si style="display:inline-block;font-weight:800;color:#B65F4B;font-size:46px">Sí ✓</span>'),540,400,3.7,5.8,{k:'c glass',s:'padding:24px 60px 24px 36px',fl:1,abs:1});
+E('F',`<svg width=250 height=250 viewBox="0 0 250 250" style="flex:none"><circle cx=125 cy=125 r=98 fill="none" stroke="rgba(106,42,104,.16)" stroke-width=40 /><circle id=dn cx=125 cy=125 r=98 fill="none" stroke="#B65F4B" stroke-width=40 transform="rotate(-90 125 125)" stroke-dasharray="0 999"/><svg x=62 y=62 width=126 height=126 viewBox="0 0 200 200"><use href="#butter"/></svg></svg><div style="margin-left:30px;text-align:left"><div class=t2>Más de la mitad<br>de su grasa es</div><div style="font-weight:800;font-size:66px;line-height:1.15;color:#B65F4B">saturada</div></div>`,540,395,5.85,8.2,{k:'c glass',s:'padding:22px 60px 22px 30px',fl:1,abs:1});
+E('F',`<svg width=250 height=200 viewBox="0 0 250 200" style="flex:none;overflow:visible"><g fill="#E8B29B"><rect id=c1 x=10 width=46 rx=10 /><rect id=c2 x=72 width=46 rx=10 fill="#D28A73"/><rect id=c3 x=134 width=46 rx=10 fill="#B65F4B"/></g><path id=ar d="M14 104L86 66 120 82 206 22M168 18L208 20 200 58" fill="none" stroke="#3E1640" stroke-width=13 stroke-linecap=round stroke-linejoin=round pathLength=100 stroke-dasharray="0 200"/></svg><div style="margin-left:26px;text-align:left"><div class=t2>Sube el</div><div class=t1>colesterol malo</div><div class=t2 style="font-size:32px">(LDL)</div></div>`,540,395,8.28,10.22,{k:'c glass',s:'padding:26px 56px 26px 40px',fl:1,abs:1});
 // 4 margarina
 E('F',two(obj('tub',170),'Margarina','Su mala fama:<br>las grasas trans'),540,400,6.4,9.45,{k:'c glass',s:'padding:22px 60px 22px 36px',fl:1});
 E('F',`${ic('check',86)}<div style="margin-left:22px;text-align:left"><div class=t1>Hoy muchas ya</div><div class=t1 style="color:#B65F4B">no las tienen</div></div>`,540,390,9.65,11.5,{k:'c glass',s:'padding:26px 54px',fl:1});
@@ -92,11 +94,16 @@ window.draw=(t,L)=>{
  }
  if(L=='F'){
   const n=Math.round(cl(.3+.7*t/1.5)*Q.length);$('q').textContent=Q.slice(0,n);$('cur').style.opacity=n<Q.length||(t*2.5%1<.5)?1:0;
-  $('b1').style.width=560*.45*ez((t-18.0)/.8)+'px';$('b2').style.width=560*.74*ez((t-19.7)/.8)+'px';
-  $('hl').style.backgroundSize=100*ez((t-23.05)/1.2)+'% 84%';
-  const k=ez((t-27.45)/.6),a=Math.sin((t-26.25)*3.4)*8*(1-k)+10*k;$('beam').setAttribute('transform',`rotate(${a} 450 90)`);
+  $('si').style.transform=`scale(${t<5.4?0:back((t-5.4)/.35)})`;
+  $('dn').setAttribute('stroke-dasharray',`${615.8*.63*ez((t-6.3)/1.2)} 999`);
+  [[1,60],[2,95],[3,140]].forEach(([n,H],i)=>{const q=H*ez((t-8.4-i*.22)/.4);$('c'+n).setAttribute('height',q);$('c'+n).setAttribute('y',200-q)});
+  $('ar').setAttribute('stroke-dasharray',`${100*ez((t-8.75)/.8)} 200`);$('ar').style.opacity=t>8.8?1:0;
+  const u=t-D;
+  $('b1').style.width=560*.45*ez((u-18.0)/.8)+'px';$('b2').style.width=560*.74*ez((u-19.7)/.8)+'px';
+  $('hl').style.backgroundSize=100*ez((u-23.05)/1.2)+'% 84%';
+  const k=ez((u-27.45)/.6),a=Math.sin((u-26.25)*3.4)*8*(1-k)+10*k;$('beam').setAttribute('transform',`rotate(${a} 450 90)`);
   const dy=Math.sin(a*Math.PI/180)*280;$('ps').style.transform=`translateY(${-dy}px)`;$('pm').style.transform=`translateY(${dy}px)`;
-  $('seg').style.transform=`scale(${1+.05*Math.max(0,Math.sin((t-43.5)*5))})`;
+  $('seg').style.transform=`scale(${1+.05*Math.max(0,Math.sin((u-43.5)*5))})`;
   const c=CAPS.find(c=>t>=c.a&&t<c.b);
   if(c){cap.innerHTML=c.w.map(w=>t>=w.a-.04?`<span style="margin:0 9px;color:${w.k?'#F5B79F':'#fff'};display:inline-block;transform:scale(${t<w.b?1.06:1})">${w.t}</span>`:`<span style="margin:0 9px;opacity:.28">${w.t}</span>`).join('');cap.style.opacity=1;cap.style.transform=`translate(540px,1475px) translate(-50%,-50%) scale(${.92+.08*back((t-c.a)/.2)})`}else cap.style.opacity=0;
  }};

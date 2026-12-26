@@ -29,7 +29,7 @@ G=np.clip((np.arange(1920)-1540)/230,0,1);G=(G*G*(3-2*G))[:,None,None].astype(np
 PL=np.array([64,22,62],np.float32)
 def frame(f,fr,d):
     i,_,p=src(f);z=Z[i][0]+(Z[i][1]-Z[i][0])*p
-    base=tf(fr,z);k=.15 if SEG[i][0]==1 else .45;b=cv2.GaussianBlur(base,(0,0),1.8);base=cv2.addWeighted(base,1+k,b,-k,0)
+    base=tf(fr,z);k=.15 if SEG[i][0] in(1,6) else .45;b=cv2.GaussianBlur(base,(0,0),1.8);base=cv2.addWeighted(base,1+k,b,-k,0)
     bp=f'{d}/B{f:05d}.png'
     if os.path.exists(bp):
         m=np.clip(tf(mask(fr),z),0,1)[...,None]
