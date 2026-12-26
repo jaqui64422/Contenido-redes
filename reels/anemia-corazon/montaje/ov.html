@@ -34,9 +34,9 @@ const sun=s=>`<svg width=${s} height=${s} viewBox="0 0 200 200" style="overflow:
 const st=(x,y,r)=>`<path class=star transform="translate(${x} ${y}) scale(${r})" d="M0-10L2.6-2.6 10 0 2.6 2.6 0 10-2.6 2.6-10 0-2.6-2.6z" fill="#fff" stroke="#6A2A68" stroke-width=1 />`;
 const moon=s=>`<svg width=${s} height=${s} viewBox="0 0 200 200" style="overflow:visible;filter:drop-shadow(0 0 18px rgba(230,205,240,.95))"><path d="M124 24A78 78 0 1 0 178 128 62 62 0 0 1 124 24z" fill="url(#mg)" stroke="#fff" stroke-width=7 stroke-linejoin=round />${st(150,58,1.9)}${st(180,92,1.1)}${st(128,96,1.1)}</svg>`;
 const ic=(n,s)=>`<svg width=${s} height=${s} style="flex:none"><use href="#${n}"/></svg>`;
-const els=[];
+const els=[],OFF=410/30;
 // layer, html, cx, cy, in, out, opt
-function E(l,h,x,y,a,b,o={}){const d=document.createElement('div');d.className='e '+(o.k||'');d.innerHTML=h;d.style.cssText+=o.s||'';document.getElementById(l).append(d);els.push({d,x,y,a,b,o,l});return d}
+function E(l,h,x,y,a,b,o={}){const d=document.createElement('div');d.className='e '+(o.k||'');d.innerHTML=h;d.style.cssText+=o.s||'';document.getElementById(l).append(d);if(a>=6&&!o.n){a+=OFF;if(b<99)b+=OFF}els.push({d,x,y,a,b,o,l});return d}
 const Q='¿por qué me late tan rápido el corazón?';
 const hrt=(s,c='#C2806F')=>`<svg class=beat width=${s} height=${s} viewBox="0 0 48 48" style="overflow:visible;filter:drop-shadow(0 8px 14px rgba(62,22,64,.45))"><path d="M24 42C6 29 4 20 6 14 9 6 19 6 24 14 29 6 39 6 42 14 44 20 42 29 24 42z" fill="${c}" stroke="#fff" stroke-width=2.4 stroke-linejoin=round /><path d="M12 17c1-4 4-5 7-4" stroke="#fff" stroke-width=2.4 fill=none stroke-linecap=round opacity=.8 /></svg>`;
 const drp=s=>`<svg width=${s} height=${s} viewBox="0 0 48 48" style="overflow:visible;filter:drop-shadow(0 8px 14px rgba(62,22,64,.45))"><path d="M24 4C34 18 39 24 39 31a15 15 0 0 1-30 0C9 24 14 18 24 4z" fill="url(#rg)" stroke="#fff" stroke-width=2.4 /><path d="M16 31a8 8 0 0 0 7 8" stroke="#fff" stroke-width=3 fill=none stroke-linecap=round /></svg>`;
@@ -49,7 +49,15 @@ E('B','¿TU CORAZÓN',540,300,3.3,5.95,{k:'big w',s:'font-size:138px',f:-1});
 E('B','O TU SANGRE?',540,475,4.75,5.95,{k:'big d',s:'font-size:138px',f:1});
 E('B',hrt(200),860,690,3.5,5.95,{fl:1});E('B',drp(200),900,930,4.85,5.95,{fl:1});
 // 3 explicación visual + síntomas
-E('F',`<div style="display:flex;gap:8px">${rbc(42,'q0')}${rbc(42,'q1')}${rbc(42,'q2')}${rbc(42,'q1')}${rbc(42,'q2')}</div><div style="margin:0 18px 0 20px;text-align:left"><div style="font-weight:600;font-size:36px;color:#6A2A68">Con menos hemoglobina</div><div style="font-weight:800;font-size:39px;line-height:1.15">el corazón late más rápido</div></div>${hrt(80)}`,540,250,6.05,10.5,{k:'c glass',s:'padding:22px 28px',fl:1});
+const trk=`<svg width=230 height=150 viewBox="0 0 230 150" style="overflow:visible"><g class=spd stroke="#C2806F" stroke-width=7 stroke-linecap=round><path d="M-52 40H-14M-74 68H-14M-46 96H-14"/></g><rect x=2 y=14 width=146 height=98 rx=16 fill="#C4505A" stroke="#fff" stroke-width=6 /><text x=75 y=82 text-anchor=middle font-family=P font-weight=800 font-size=54 fill="#fff">O<tspan font-size=34 dy=10>2</tspan></text><path d="M148 44h36c6 0 10 2 13 7l20 30c2 3 3 6 3 10v21h-72z" fill="#6A2A68" stroke="#fff" stroke-width=6 stroke-linejoin=round /><path d="M164 58h18l14 22h-32z" fill="#F6E7F2"/><g fill="#3E1640" stroke="#fff" stroke-width=6><circle cx=46 cy=116 r=20 /><circle cx=178 cy=116 r=20 /></g><circle cx=46 cy=116 r=6 fill="#fff"/><circle cx=178 cy=116 r=6 fill="#fff"/></svg>`;
+E('F',`<div style="position:absolute;inset:0;border-radius:44px;overflow:hidden"><div style="position:absolute;left:0;right:0;bottom:0;height:62px;background:#3E1640"></div><div id=dash style="position:absolute;left:-200px;width:1500px;bottom:27px;height:8px;background:repeating-linear-gradient(90deg,#F5B79F 0 50px,transparent 50px 100px)"></div>${[0,1,2,3].map(i=>`<div class=tk style="position:absolute;left:0;bottom:34px">${trk}</div>`).join('')}</div>`,540,405,6.05,16.75,{n:1,k:'glass',s:'width:1000px;height:230px;border-radius:44px;background:rgba(255,255,255,.82)'});
+E('F',hrt(130),108,305,6.05,16.75,{n:1});
+const ti=(h,a,b)=>E('F',h,560,215,a,b,{n:1,k:'c dk',s:'font-size:46px'});
+ti('Hemoglobina = camiones',6.75,10.3);ti('Con anemia: menos camiones',10.8,12.8);ti('¿Y qué hace tu corazón?',12.9,14.5);ti('¡A dar más viajes!',14.6,16.75);
+E('B','LATE MÁS',540,300,16.95,19.6,{n:1,k:'big w',s:'font-size:190px',f:-1});
+E('B','RÁPIDO',540,485,17.35,19.6,{n:1,k:'big d',s:'font-size:205px',f:1});
+E('B',hrt(220),880,760,17.1,19.6,{n:1,fl:1});
+E('F',`${drp(84)}<div style="margin-left:22px;font-weight:800;font-size:50px">Con anemia puedes sentir</div>`,540,250,6.05,10.5,{k:'c glass',s:'padding:22px 44px',fl:1});
 [['Palpitaciones',285,390,7.45],['Cansancio',800,390,8.7],['Falta de aire',540,498,9.5]].forEach(([t,x,y,a])=>E('F',`${ic('check',58)}<span style="margin-left:18px">${t}</span>`,x,y,a,10.5,{k:'c',s:'background:#fff;font-weight:700;font-size:46px;padding:14px 34px 14px 20px;border-radius:50px;box-shadow:0 14px 36px rgba(62,22,64,.45)'}));
 // 4 corazón sano
 E('B','CORAZÓN',540,300,10.8,12.45,{k:'big w',s:'font-size:205px',f:-1});
@@ -89,17 +97,21 @@ window.draw=(t,L)=>{
  }
  document.querySelectorAll('.ray').forEach(r=>r.setAttribute('transform',`rotate(${t*22} 100 100)`));
  document.querySelectorAll('.star').forEach((s,i)=>s.style.opacity=.55+.45*Math.sin(t*5+i*2));
- document.querySelectorAll('.beat').forEach(e=>{const v=t<3?1.1+.9*cl((t-.7)/1.6):1.35,p=(t*v)%1;e.style.transform=`scale(${1+.13*Math.exp(-p*7)+.07*Math.exp(-Math.pow((p-.28)*9,2))})`});
+ document.querySelectorAll('.beat').forEach(e=>{const v=t<3?1.1+.9*cl((t-.7)/1.6):t>14.6&&t<19.7?2.3:1.35,p=(t*v)%1;e.style.transform=`scale(${1+.13*Math.exp(-p*7)+.07*Math.exp(-Math.pow((p-.28)*9,2))})`});
  if(L=='F'){
   const n=Math.round(cl(.15+.85*t/1.5)*Q.length);$('q').textContent=Q.slice(0,n);$('cur').style.opacity=n<Q.length||(t*2.5%1<.5)?1:0;
   $('esc').style.strokeDashoffset=270*(1-cl((t-.5)/1.3));
   $('bpm').textContent=Math.round(78+50*ez((t-.7)/1.6));
-  document.querySelectorAll('.q1').forEach(e=>e.style.opacity=1-.8*cl((t-6.5)/.25));document.querySelectorAll('.q2').forEach(e=>e.style.opacity=1-.8*cl((t-6.85)/.25));
+  const gone=k=>cl((t-(k==1?11.4:11.75))/.3),ph=170*(t-6)+(t>14.6?500*(t-14.6):0);
+  document.querySelectorAll('.tk').forEach((e,i)=>{const x=((ph+i*310+60)%1240+1240)%1240-240,g=i%2?gone(i):0;e.style.transform=`translate(${x}px,${Math.sin(t*(t>14.6?30:14)+i)*2.5-g*40}px)`;e.style.opacity=1-g});
+  document.querySelectorAll('.spd').forEach(e=>e.style.opacity=cl((t-14.7)/.2));$('dash').style.transform=`translateX(${-(ph*.0+0)}px)`;
+  {const t0=t;t=t-OFF;
   document.querySelectorAll('.bar').forEach((e,i)=>e.style.height=(46+i*46)*back((t-15.0-i*.24)/.4)+4+'px');
   $('tank').style.width=(12+68*ez((t-25.3)/1.1))+'%';
   document.querySelector('.ck1').style.transform=`scale(${Math.max(0,t<23.7?0:back((t-23.7)/.35))})`;document.querySelector('.ck2').style.transform=`scale(${Math.max(0,t<24.95?0:back((t-24.95)/.35))})`;
-  const M='«Estoy cansada…»';$('msg').textContent=t<34.1?'•'.repeat(1+Math.floor(t*4)%3):M.slice(0,Math.ceil(cl((t-34.1)/.6)*M.length));
+  const M='«Estoy cansada…»';$('msg').textContent=t<34.1?'•'.repeat(1+Math.floor(Math.max(0,t)*4)%3):M.slice(0,Math.ceil(cl((t-34.1)/.6)*M.length));
   $('seg').style.transform=`scale(${1+.05*Math.max(0,Math.sin((t-36)*5))})`;
+  t=t0}
   const c=CAPS.find(c=>t>=c.a&&t<c.b);
   if(c){cap.innerHTML=c.w.map(w=>t>=w.a-.04?`<span style="margin:0 9px;color:${w.k?'#F5B79F':'#fff'};display:inline-block;transform:scale(${t<w.b?1.06:1})">${w.t}</span>`:`<span style="margin:0 9px;opacity:.28">${w.t}</span>`).join('');cap.style.opacity=1;cap.style.transform=`translate(540px,1420px) translate(-50%,-50%) scale(${.92+.08*back((t-c.a)/.2)})`}else cap.style.opacity=0;
  }};

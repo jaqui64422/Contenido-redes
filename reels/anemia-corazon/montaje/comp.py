@@ -2,9 +2,9 @@ import sys,os,subprocess,cv2,numpy as np,glob
 import mediapipe as mp
 from mediapipe.tasks.python import vision,BaseOptions
 from plan import SEG,START
-V={i:f'../w/c{i}.mp4' for i in range(1,6)}
+V={i:f'../w/c{i}.mp4' for i in range(1,7)}
 seg=vision.ImageSegmenter.create_from_options(vision.ImageSegmenterOptions(base_options=BaseOptions(model_asset_path="seg.tflite"),output_confidence_masks=True))
-Z=[[(0,1,1.03),(3.3,1.05,1.07)],[(0,1,1.03),(4.6,1.06,1.08)],[(0,1.0,1.02),(4.05,1.06,1.08)],[(0,1,1.03),(7.0,1.06,1.07),(9.0,1.0,1.02)],[(0,1.04,1.06),(3.65,1.0,1.03)]]
+Z=[[(0,1,1.03),(3.3,1.05,1.07)],[(0,1,1.03)],[(0,1.05,1.07)],[(0,1.0,1.02),(2.35,1.06,1.08)],[(0,1,1.03),(4.6,1.06,1.08)],[(0,1.0,1.02),(4.05,1.06,1.08)],[(0,1,1.03),(7.0,1.06,1.07),(9.0,1.0,1.02)],[(0,1.04,1.06),(3.65,1.0,1.03)]]
 def src(f):
     for i,((c,a,b),s) in enumerate(zip(SEG,START)):
         if f<s+b-a: return i,min(a+f-s,222 if c==5 else 9999)
@@ -30,7 +30,7 @@ def tf(x,z):
 lut=np.clip(255*((np.arange(256)/255-.5)*1.05+.515),0,255)
 LUT=np.dstack([np.clip(lut*k,0,255) for k in(1.0,1.0,.99)]).astype(np.uint8)
 def frame(f,fr,d):
-    z=zoom(*src(f))+(.0006*(f-1155) if f>1155 else 0)
+    z=zoom(*src(f))+(.0006*(f-1565) if f>1565 else 0)
     base=tf(fr,z);b=cv2.GaussianBlur(base,(0,0),1.6);base=cv2.addWeighted(base,1.15,b,-.15,0)
     base=cv2.LUT(base,LUT)
     bp=f'{d}/B{f:05d}.png'
