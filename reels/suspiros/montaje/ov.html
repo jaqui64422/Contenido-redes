@@ -1,0 +1,119 @@
+<!doctype html><meta charset=utf-8><style>
+@font-face{font-family:P;font-weight:800;src:url(Poppins-ExtraBold.ttf)}
+@font-face{font-family:P;font-weight:700;src:url(Poppins-Bold.ttf)}
+@font-face{font-family:P;font-weight:600;src:url(Poppins-SemiBold.ttf)}
+@font-face{font-family:P;font-weight:500;src:url(Poppins-Medium.ttf)}
+@font-face{font-family:C;font-weight:300 700;src:url(corm.ttf)}
+*{margin:0;box-sizing:border-box}
+body{width:1080px;height:1920px;overflow:hidden;background:transparent;font-family:P;color:#3E1640}
+.e{position:absolute;left:0;top:0;opacity:0;transform-origin:50% 50%;white-space:nowrap}
+.c{display:flex;align-items:center;justify-content:center;text-align:center}
+.glass{background:linear-gradient(135deg,rgba(255,255,255,.80),rgba(255,255,255,.52));border:3px solid rgba(255,255,255,.95);border-radius:60px;box-shadow:0 18px 50px rgba(62,22,64,.35),inset 0 3px 14px #fff}
+.big{font-weight:800;font-size:198px;word-spacing:16px;letter-spacing:-5px;line-height:1}
+.w{color:#fff;text-shadow:0 8px 0 #6A2A68,0 16px 40px rgba(62,22,64,.55)}
+.d{color:#3E1640;-webkit-text-stroke:12px #fff;paint-order:stroke fill;filter:drop-shadow(0 12px 22px rgba(62,22,64,.45))}
+.ph{border:14px solid #fff;border-radius:34px;box-shadow:0 26px 60px rgba(62,22,64,.5);background-size:cover}
+</style><body>
+<svg width=0 height=0 style="position:absolute"><defs>
+<radialGradient id=sg><stop offset=0 stop-color="#FFE3C2"/><stop offset=.6 stop-color="#F0AE86"/><stop offset=1 stop-color="#D98A74"/></radialGradient>
+<linearGradient id=mg x1=0 y1=0 x2=1 y2=1><stop offset=0 stop-color="#8A4488"/><stop offset=1 stop-color="#3E1640"/></linearGradient>
+<symbol id=lupa viewBox="0 0 48 48"><circle cx=20 cy=20 r=13 fill=none stroke=currentColor stroke-width=5 /><path d="M30 30L42 42" stroke=currentColor stroke-width=5 stroke-linecap=round /></symbol>
+<symbol id=heart viewBox="0 0 48 48"><path d="M24 42C6 29 4 20 6 14 9 6 19 6 24 14 29 6 39 6 42 14 44 20 42 29 24 42z" fill="#C2806F"/></symbol>
+<symbol id=pill viewBox="0 0 48 48"><g transform="rotate(-40 24 24)"><rect x=4 y=15 width=40 height=18 rx=9 fill="#fff" stroke="#3E1640" stroke-width=3 /><path d="M24 15h11a9 9 0 0 1 0 18H24z" fill="#C2806F" stroke="#3E1640" stroke-width=3 /></g></symbol>
+<symbol id=drop viewBox="0 0 48 48"><path d="M24 4C34 18 39 24 39 31a15 15 0 0 1-30 0C9 24 14 18 24 4z" fill="#6A2A68"/><path d="M17 31a8 8 0 0 0 7 8" stroke="#fff" stroke-width=3 fill=none stroke-linecap=round /></symbol>
+<symbol id=chat viewBox="0 0 48 48"><path d="M8 7h32a5 5 0 0 1 5 5v18a5 5 0 0 1-5 5H22L11 44v-9H8a5 5 0 0 1-5-5V12a5 5 0 0 1 5-5z" fill="#6A2A68"/><g fill="#fff"><circle cx=14 cy=21 r=3 /><circle cx=24 cy=21 r=3 /><circle cx=34 cy=21 r=3 /></g></symbol>
+<symbol id=check viewBox="0 0 48 48"><circle cx=24 cy=24 r=22 fill="#C2806F"/><path d="M13 25l8 8 15-17" stroke="#fff" stroke-width=5 fill=none stroke-linecap=round stroke-linejoin=round /></symbol>
+
+<linearGradient id=hg x1=0 y1=0 x2=1 y2=1><stop offset=0 stop-color="#E9A48E"/><stop offset=1 stop-color="#A94F5C"/></linearGradient>
+<linearGradient id=lg x1=0 y1=0 x2=0 y2=1><stop offset=0 stop-color="#F6C3B4"/><stop offset=1 stop-color="#D07F86"/></linearGradient>
+<symbol id=bolt viewBox="0 0 48 48"><path d="M28 3L9 27h12l-3 18 21-26H26z" fill="#C2806F" stroke="#3E1640" stroke-width=3 stroke-linejoin=round /></symbol>
+<symbol id=spiral viewBox="0 0 48 48"><path d="M24 25c1-3 6-2 6 2 0 6-9 8-13 3-5-7 1-17 10-16 11 1 15 14 8 22-8 9-24 7-29-4-4-11 2-24 14-27" fill=none stroke="#6A2A68" stroke-width=4.5 stroke-linecap=round /></symbol>
+<symbol id=bat viewBox="0 0 48 48"><rect x=3 y=13 width=37 height=22 rx=6 fill="#fff" stroke="#3E1640" stroke-width=3.5 /><rect x=41 y=20 width=5 height=8 rx=2 fill="#3E1640"/><rect x=8 y=18 width=8 height=12 rx=2 fill="#C2806F"/></symbol>
+<symbol id=plane viewBox="0 0 48 48"><path d="M3 22L45 4 34 43 21 30z" fill="#fff" stroke="#3E1640" stroke-width=2.6 stroke-linejoin=round /><path d="M45 4L21 30v12l6-7z" fill="#C2806F" stroke="#3E1640" stroke-width=2.6 stroke-linejoin=round /></symbol>
+</defs></svg><div id=B></div><div id=F></div>
+<script>
+const W=JSON.parse(document.currentScript.dataset.x||'null');
+const cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),ez=x=>1-Math.pow(1-cl(x),3),
+back=x=>{x=cl(x);const c=1.9;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
+const rays=()=>[...Array(12)].map((_,i)=>`<path transform="rotate(${i*30} 100 100)" d="M100 ${i%2?14:5}L107 36H93z" fill="#E39A7E" stroke="#fff" stroke-width=3 paint-order=stroke />`).join('');
+const sun=s=>`<svg width=${s} height=${s} viewBox="0 0 200 200" style="overflow:visible;filter:drop-shadow(0 0 22px rgba(255,205,160,.95))"><g class=ray>${rays()}</g><circle cx=100 cy=100 r=54 fill="url(#sg)" stroke="#fff" stroke-width=6 /></svg>`;
+const st=(x,y,r)=>`<path class=star transform="translate(${x} ${y}) scale(${r})" d="M0-10L2.6-2.6 10 0 2.6 2.6 0 10-2.6 2.6-10 0-2.6-2.6z" fill="#fff" stroke="#6A2A68" stroke-width=1 />`;
+const moon=s=>`<svg width=${s} height=${s} viewBox="0 0 200 200" style="overflow:visible;filter:drop-shadow(0 0 18px rgba(230,205,240,.95))"><path d="M124 24A78 78 0 1 0 178 128 62 62 0 0 1 124 24z" fill="url(#mg)" stroke="#fff" stroke-width=7 stroke-linejoin=round />${st(150,58,1.9)}${st(180,92,1.1)}${st(128,96,1.1)}</svg>`;
+const ic=(n,s)=>`<svg width=${s} height=${s} style="flex:none"><use href="#${n}"/></svg>`;
+const els=[];
+// layer, html, cx, cy, in, out, opt
+function E(l,h,x,y,a,b,o={}){const d=document.createElement('div');d.className='e '+(o.k||'');d.innerHTML=h;d.style.cssText+=o.s||'';document.getElementById(l).append(d);els.push({d,x,y,a,b,o,l});return d}
+
+const HP="M100 176C20 122 8 82 18 54 30 22 76 18 100 56 124 18 170 22 182 54 192 82 180 122 100 176z";
+const heart=s=>`<svg width=${s} height=${s} viewBox="0 0 200 200" style="overflow:visible;filter:drop-shadow(0 8px 18px rgba(62,22,64,.45))"><g class=beat><path d="${HP}" fill="url(#hg)" stroke="#fff" stroke-width=9 paint-order=stroke /><path class=ecg pathLength=100 d="M36 98H70L80 76 96 124 108 88 116 98H164" fill=none stroke="#fff" stroke-width=8 stroke-linecap=round stroke-linejoin=round /></g></svg>`;
+const LU='M88 62C66 22 40 40 26 84 14 122 10 164 24 172 44 182 88 166 90 146z';
+const lungs=s=>`<svg width=${s} height=${s} viewBox="0 0 200 200" style="overflow:visible;filter:drop-shadow(0 8px 18px rgba(62,22,64,.45))"><g class=lu><path d="M100 12V74M100 70L72 98M100 70L128 98" stroke="#fff" stroke-width=24 stroke-linecap=round fill=none /><g><path class=lp d="${LU}" fill="url(#lg)" stroke="#fff" stroke-width=8 stroke-linejoin=round /></g><g transform="translate(200 0) scale(-1 1)"><path class=lp d="${LU}" fill="url(#lg)" stroke="#fff" stroke-width=8 stroke-linejoin=round /></g><path d="M100 12V74M100 70L72 98M100 70L128 98" stroke="#6A2A68" stroke-width=12 stroke-linecap=round fill=none /></g></svg>`;
+const Q='yo suspiro mucho… ¿será el corazón?';
+// 1 buscador + soplos
+E('F',`${ic('lupa',62)}<span id=q style="font-weight:600;font-size:42px;margin-left:18px"></span><span id=cur style="width:4px;height:50px;background:#C2806F;margin-left:3px"></span>`,540,330,-1,4.0,{k:'c',s:'width:976px;height:120px;border-radius:60px;background:#fff;justify-content:flex-start;padding:0 28px;box-shadow:0 18px 50px rgba(62,22,64,.45);border:4px solid #C2806F'});
+E('F',[...Array(5)].map((_,i)=>`<svg class=puff width=230 height=90 viewBox="0 0 230 90" style="position:absolute;left:0;top:0;overflow:visible"><path d="M6 46C40 6 70 84 108 46S180 10 196 40c8 22-22 30-26 10" fill=none stroke="#6A2A68" stroke-opacity=.35 stroke-width=19 stroke-linecap=round /><path d="M6 46C40 6 70 84 108 46S180 10 196 40c8 22-22 30-26 10" fill=none stroke="#fff" stroke-width=12 stroke-linecap=round /></svg>`).join(''),0,0,.12,2.5,{raw:1,s:'width:1080px;height:1920px'});
+// 2 palabras detras
+E('B','¿ES TU',540,395,4.15,7.06,{k:'big w',f:-1});
+E('B','CORAZÓN?',540,592,4.4,7.06,{k:'big d',s:'font-size:190px',f:1});
+E('B',heart(230),165,860,4.5,7.06,{fl:1});E('B',lungs(205),955,785,5.6,7.06,{fl:1});
+// 3 consulta
+E('F',`${ic('chat',74)}<span style="margin-left:20px;font-weight:700;font-size:44px">Me lo preguntan en consulta</span>`,540,400,7.2,8.72,{k:'c glass',s:'padding:26px 44px',fl:1});
+E('F',`<div style="position:relative;width:860px;height:250px;background:#fff;border-radius:48px 48px 48px 10px;border:4px solid #C2806F;box-shadow:0 18px 50px rgba(62,22,64,.45);text-align:left;padding:34px 44px"><div id=dots style="position:absolute;left:60px;top:92px;display:flex;gap:20px"><i class=dt></i><i class=dt></i><i class=dt></i></div><div id=msg style="font-weight:700;font-size:52px;line-height:1.22">Dra., yo suspiro mucho…<br><span style="color:#A85A4A">¿tengo un problema<br>cardíaco?</span></div></div>`,540,400,8.8,11.85,{fl:1});
+// 4 normal, reloj, pulmones
+E('F',`${ic('check',86)}<span style="margin-left:22px;font-weight:800;font-size:60px">Suspirar es normal</span>`,540,400,12.05,13.35,{k:'c glass',s:'padding:26px 50px',fl:1});
+E('F',`<svg width=290 height=290 viewBox="0 0 200 200" style="flex:none;overflow:visible"><circle cx=100 cy=100 r=94 fill="#fff" stroke="#6A2A68" stroke-width=7 />${[...Array(12)].map((_,i)=>`<circle class=hr cx=${100+74*Math.sin((i+1)*Math.PI/6)} cy=${100-74*Math.cos((i+1)*Math.PI/6)} r=8 />`).join('')}<path id=hand d="M100 100V44" stroke="#C2806F" stroke-width=8 stroke-linecap=round /><circle cx=100 cy=100 r=9 fill="#3E1640"/></svg><div style="margin-left:38px;text-align:left"><div style="line-height:1"><span id=cnt style="display:inline-block;width:190px;font-weight:800;font-size:150px;letter-spacing:-6px;color:#A85A4A">0</span></div><div style="font-weight:800;font-size:56px;line-height:1.1;white-space:nowrap">suspiros por hora</div><div style="font-weight:600;font-size:36px;color:#6A2A68;margin-top:6px">aprox. · casi sin darte cuenta</div></div>`,540,405,13.4,17.5,{k:'c glass',s:'padding:22px 44px 22px 30px'});
+E('F',`${lungs(300)}<div style="margin-left:46px;text-align:left"><div style="font-weight:600;font-size:42px;color:#6A2A68">Tus pulmones</div><div style="font-weight:800;font-size:66px;line-height:1.1">se vuelven<br>a abrir</div></div>`,540,405,17.6,20.94,{k:'c glass',s:'padding:16px 60px 16px 46px'});
+// 5 mas
+E('B','¿SUSPIRAS',540,395,21.8,23.62,{k:'big w',s:'font-size:176px',f:-1});
+E('B','MUCHO MÁS?',540,592,22.4,23.62,{k:'big d',s:'font-size:156px;letter-spacing:-6px',f:1});
+const cd=(n,t,x,a,r)=>E('F',`<div style="width:308px;height:300px;border-radius:44px;background:#fff;border:5px solid #C2806F;box-shadow:0 18px 44px rgba(62,22,64,.45);padding-top:30px;text-align:center"><div class=wg>${ic(n,150)}</div><div style="font-weight:800;font-size:46px;margin-top:14px">${t}</div></div>`,x,410,a,26.62,{fl:1,r});
+cd('bolt','Estrés',200,23.78,-4);cd('spiral','Ansiedad',540,24.6,0);cd('bat','Cansancio',880,25.4,4);
+// 6 lista
+const row=(i,t)=>`<div class=rw style="display:flex;align-items:center;margin-top:12px"><svg width=60 height=60 viewBox="0 0 48 48" style="flex:none"><circle cx=24 cy=24 r=20 fill="#fff" stroke="#6A2A68" stroke-width=3.5 /><g class=tk>${'<circle cx=24 cy=24 r=22 fill="#C2806F"/>'}<path class=tp pathLength=100 d="M13 25l8 8 15-17" stroke="#fff" stroke-width=5 fill=none stroke-linecap=round stroke-linejoin=round /></g></svg><span style="font-weight:700;font-size:40px;margin-left:20px">${t}</span></div>`;
+E('F',`<div style="font-weight:800;font-size:50px;color:#A85A4A;text-align:left">Cuéntame si…</div>${row(0,'Te falta el aire al caminar o acostarte')}${row(1,'Se te hinchan los pies')}${row(2,'Sientes palpitaciones')}`,540,410,27.35,34.15,{k:'glass',s:'padding:24px 40px 30px;background:rgba(255,255,255,.88)'});
+E('B','REVISAMOS',540,395,34.2,36.03,{k:'big w',s:'font-size:168px',f:-1});
+E('B','TU CORAZÓN',540,592,34.6,36.03,{k:'big d',s:'font-size:158px',f:1});
+E('B',heart(230),165,860,34.8,36.03,{fl:1});
+// 7 enviar + cierre
+E('F',`<svg width=1080 height=700 style="position:absolute;left:0;top:0;overflow:visible"><path id=tr d="" fill=none stroke="#fff" stroke-width=9 stroke-dasharray="4 24" stroke-linecap=round /></svg><div id=pl style="position:absolute;left:0;top:0">${ic('plane',170)}</div>`,0,0,36.05,38.5,{raw:1,s:'width:1080px;height:1920px'});
+E('F','Envíaselo a quien suspira todo el día',540,540,36.4,38.5,{k:'c',s:'background:#3E1640;color:#fff;font-weight:700;font-size:42px;padding:16px 40px;border-radius:50px;border:4px solid #fff;box-shadow:0 14px 40px rgba(62,22,64,.5)'});
+E('F',`<div style="text-align:center"><div style="font-weight:800;font-size:58px">@drajahzeelvalero</div><div style="font-family:C;font-style:italic;font-weight:700;font-size:62px;color:#A85A4A;margin-top:2px">Sin miedo y con ciencia</div><div id=seg style="display:inline-block;margin-top:18px;background:linear-gradient(90deg,#6A2A68,#3E1640);color:#fff;font-weight:700;font-size:44px;padding:12px 70px;border-radius:24px">Seguir</div></div>`,540,410,38.55,99,{k:'c glass',s:'padding:36px 56px;background:rgba(255,255,255,.88)'});
+document.querySelectorAll('.dt').forEach(d=>d.style.cssText='width:34px;height:34px;border-radius:50%;background:#B48BC0;display:block');
+document.querySelectorAll('.tk').forEach(d=>d.style.cssText='transform-origin:24px 24px');
+document.querySelectorAll('.lp').forEach(d=>d.style.cssText='transform-origin:90px 90px');
+document.querySelectorAll('.beat').forEach(d=>d.style.cssText='transform-origin:100px 100px');
+// subtítulos
+const cap=E('F','',540,1420,-9,999,{k:'c',s:'background:rgba(62,22,64,.86);border-radius:34px;padding:16px 38px;font-weight:800;font-size:62px;color:#fff'});
+let CAPS=[];const $=i=>document.getElementById(i);
+window.setCaps=c=>{CAPS=c};
+window.draw=(t,L)=>{
+ $('B').style.display=L=='B'?'':'none';$('F').style.display=L=='F'?'':'none';
+ for(const e of els){ if(e.d===cap||e.l!=L)continue;
+  if(t<e.a||t>e.b){e.d.style.opacity=0;continue}
+  const i=e.a<0?1:(t-e.a)/.42,o=cl((e.b-t)/.2),f=e.o.fl?Math.sin((t+e.x/200)*2.4)*9:0,r=(e.o.r||0)+(e.o.fl?Math.sin((t+e.y/99)*1.7)*1.2:0);
+  const dx=e.o.f?e.o.f*900*(1-ez((t-e.a)/.5)):0, s=e.o.f?1:(.35+.65*back(i));
+  e.d.style.opacity=Math.min(cl(i*3),o);if(e.o.raw)continue;
+  e.d.style.transform=`translate(${e.x+dx}px,${e.y+f}px) translate(-50%,-50%) rotate(${r}deg) scale(${s*(.85+.15*o)})`;
+ }
+ const all=q=>document.querySelectorAll(q);
+ const ph=(t%.9)/.9,bt=1+.09*Math.exp(-Math.pow((ph-.12)/.07,2))+.06*Math.exp(-Math.pow((ph-.36)/.08,2));
+ all('.beat').forEach(d=>d.style.transform=`scale(${bt})`);
+ all('.ecg').forEach(d=>{d.setAttribute('stroke-dasharray','100 100');d.setAttribute('stroke-dashoffset',100-100*cl(ph*1.5))});
+ const op=t>17?ez((t-18.6)/1.6):.6+.4*Math.sin(t*2.5);
+ all('.lp').forEach(d=>{d.style.transform=`scale(${.66+.4*op+(t>20.2?.03*Math.sin(t*5):0)})`;d.style.filter=t>17?`saturate(${.25+.95*op})`:''});
+ if(L=='F'){
+  const n=Math.round(cl(.12+.88*t/1.9)*Q.length);$('q').textContent=Q.slice(0,n);$('cur').style.opacity=n<Q.length||(t*2.5%1<.5)?1:0;
+  all('.puff').forEach((d,i)=>{const s=(t-.15-i*.34)/1.0,v=s>0&&s<1,D=i%2?1:-1;d.style.opacity=v?Math.sin(Math.PI*s)*.95:0;
+   d.style.transform=D>0?`translate(${780+ez(s)*70}px,${1080-i*70-s*50}px) scale(${.7+.6*s})`:`translate(${250-ez(s)*190}px,${1080-i*70-s*50}px) scale(${.7+.6*s}) scaleX(-1)`});
+  const m=t>9.45;$('dots').style.opacity=m?0:1;$('msg').style.opacity=cl((t-9.45)/.2);all('.dt').forEach((d,i)=>d.style.transform=`translateY(${-14*Math.max(0,Math.sin(t*11-i*.9))}px)`);
+  const k=Math.floor(cl((t-13.65)/1.75)*12+1e-6);$('cnt').textContent=k;$('cnt').style.transform=`scale(${k==12?1+.18*Math.exp(-(t-15.4)*5):1})`;$('cnt').style.transformOrigin='0 70%';
+  $('hand').setAttribute('transform',`rotate(${cl((t-13.65)/1.75)*360} 100 100)`);all('.hr').forEach((d,i)=>d.setAttribute('fill',i<k?'#C2806F':'#E6D5E8'));
+  all('.wg').forEach((d,i)=>d.style.transform=i==0?`rotate(${Math.sin(t*16)*5}deg)`:i==1?`rotate(${t*70}deg)`:`scale(${1+.05*Math.sin(t*5)})`);
+  [28.85,31.35,32.95].forEach((a,i)=>{const s=(t-a)/.3;all('.tk')[i].style.transform=`scale(${s<0?0:back(s)})`;const p=all('.tp')[i];p.setAttribute('stroke-dasharray','100 100');p.setAttribute('stroke-dashoffset',100-100*cl((s-.3)/.9));all('.rw')[i].style.opacity=s<0?.5:1});
+  const F=x=>[-140+1330*x,430-150*Math.sin(x*3)+36*Math.sin(x*9)],q=cl((t-36.1)/2.2),x=q+.10*Math.sin(q*6.283),[X,Y]=F(x),[X2,Y2]=F(x+.02);
+  $('pl').style.transform=`translate(${X-85}px,${Y-85}px) rotate(${Math.atan2(Y2-Y,X2-X)*57.3+20}deg)`;let pth='';for(let u=Math.max(0,x-.45);u<x-.06;u+=.02){const[a,b]=F(u);pth+=(pth?'L':'M')+a+' '+b}$('tr').setAttribute('d',pth);
+  $('seg').style.transform=`scale(${1+.05*Math.max(0,Math.sin((t-39)*5))})`;
+  const c=CAPS.find(c=>t>=c.a&&t<c.b);
+  if(c){cap.innerHTML=c.w.map(w=>t>=w.a-.04?`<span style="margin:0 9px;color:${w.k?'#F5B79F':'#fff'};display:inline-block;transform:scale(${t<w.b?1.06:1})">${w.t}</span>`:`<span style="margin:0 9px;opacity:.28">${w.t}</span>`).join('');cap.style.opacity=1;cap.style.transform=`translate(540px,1420px) translate(-50%,-50%) scale(${.92+.08*back((t-c.a)/.2)})`}else cap.style.opacity=0;
+ }};
+</script>
