@@ -26,10 +26,23 @@ def tf(x,z):
     return cv2.warpAffine(x,M,(1080,1920),flags=cv2.INTER_CUBIC,borderMode=cv2.BORDER_REPLICATE)
 lut=np.clip(255*((np.arange(256)/255-.5)*1.05+.515),0,255)
 LUT=np.dstack([np.clip(lut*k,0,255) for k in(.975,1.0,1.02)]).astype(np.uint8)
+BR=(262,357);_b={}
+def broll(f):
+    # video de apoyo: 24 fps a 0,8x, un fotograma por cada fotograma del reel
+    if not _b:
+        q=cv2.VideoCapture('broll.mov');i=0
+        while True:
+            ok,x=q.read()
+            if not ok:break
+            _b[i]=x;i+=1
+    n=f-BR[0];x=_b[min(n,len(_b)-1)];z=1+.05*n/95;M=np.float32([[z,0,540-540*z],[0,z,700-700*z]])
+    return cv2.warpAffine(x,M,(1080,1920),flags=cv2.INTER_CUBIC)
 def frame(f,fr,d):
     i,_,p=src(f);z=Z[i][0]+(Z[i][1]-Z[i][0])*p
     base=tf(fr,z);b=cv2.GaussianBlur(base,(0,0),1.6);base=cv2.addWeighted(base,(1.55 if i in(2,4,5) else 1.25),b,(-.55 if i in(2,4,5) else -.25),0)
     base=cv2.LUT(base,LUT)
+    if BR[0]<=f<BR[1]:
+        k=min(1,(f-BR[0]+1)/5);base=cv2.addWeighted(broll(f),k,base,1-k,0)
     bp=f'{d}/B{f:05d}.png'
     if os.path.exists(bp):
         m=np.clip(tf(mask(fr),z),0,1)[...,None]

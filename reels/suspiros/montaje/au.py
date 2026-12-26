@@ -17,7 +17,7 @@ for k in S:S[k]/=np.abs(S[k]).max()
 def put(k,at,g):s=S[k];i=int(at*R);s=s[:len(fx)-i];fx[i:i+len(s)]+=s*g
 ty=S['typing'][:int(1.9*R)].copy();ty[-4800:]*=np.linspace(1,0,4800);S['typing']=ty
 put('typing',.05,.10)
-for a in(4.12,4.37,21.77,22.37,34.17,34.57,36.05):put('whoosh',a,.20)
+for a in(4.12,4.37,8.62,21.77,22.37,34.17,34.57,36.05):put('whoosh',a,.20)
 for a in(7.2,8.8,13.4,17.6,23.78,24.6,25.4,27.35,36.4,38.55):put('pop',a,.16)
 for i in range(12):put('pop2',13.65+1.75*(i+1)/12,.07)
 for a in(12.1,15.4,28.85,31.35,32.95):put('ding',a,.11)
