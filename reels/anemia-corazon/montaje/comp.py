@@ -29,7 +29,20 @@ def tf(x,z):
     return cv2.warpAffine(x,np.float32([[z,0,0],[0,z,0]]),(1080,1920),flags=cv2.INTER_CUBIC,borderMode=cv2.BORDER_REPLICATE)
 lut=np.clip(255*((np.arange(256)/255-.5)*1.05+.515),0,255)
 LUT=np.dstack([np.clip(lut*k,0,255) for k in(1.0,1.0,.99)]).astype(np.uint8)
+BN=88;_b=[]
+def broll(f):
+    # video de las escaleras a 1.4x, con acercamiento suave
+    if not _b:
+        q=cv2.VideoCapture('../w/b.mp4')
+        while 1:
+            ok,x=q.read()
+            if not ok:break
+            _b.append(x)
+    x=_b[min(len(_b)-1,round(f/30*1.4*24))];z=1.5*(1+.05*f/BN)
+    x=cv2.warpAffine(x,np.float32([[z,0,540-360*z],[0,z,700-466.7*z]]),(1080,1920),flags=cv2.INTER_CUBIC,borderMode=cv2.BORDER_REPLICATE)
+    return np.clip(255*(np.arange(256)/255)**.84,0,255).astype(np.uint8)[x]
 def frame(f,fr,d):
+    if f<BN: return over(broll(f),f'{d}/F{f:05d}.png')
     z=zoom(*src(f))+(.0006*(f-1565) if f>1565 else 0)
     base=tf(fr,z);b=cv2.GaussianBlur(base,(0,0),1.6);base=cv2.addWeighted(base,1.15,b,-.15,0)
     base=cv2.LUT(base,LUT)
@@ -50,7 +63,7 @@ if __name__=='__main__':
         ims=[]
         for t in sys.argv[3:]:
             f=round(float(t)*30);ims.append(cv2.resize(frame(f,get(f),d),(432,768),interpolation=cv2.INTER_AREA))
-        n=8;ims+=[ims[0]*0]*(-len(ims)%n);cv2.imwrite('still.jpg',np.vstack([np.hstack(ims[i:i+n]) for i in range(0,len(ims),n)]))
+        n=4;ims+=[ims[0]*0]*(-len(ims)%n);cv2.imwrite('still.jpg',np.vstack([np.hstack(ims[i:i+n]) for i in range(0,len(ims),n)]))
     else:
         a,b=int(sys.argv[2]),int(sys.argv[3])
         ff=subprocess.Popen(['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','bgr24','-s','1080x1920','-r','30','-i','-','-c:v','libx264','-threads','2','-preset','fast','-crf','15','-pix_fmt','yuv420p','-vf','scale=out_color_matrix=bt709:out_range=tv','-colorspace','bt709','-color_primaries','bt709','-color_trc','bt709',sys.argv[4]],stdin=subprocess.PIPE)

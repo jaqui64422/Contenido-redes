@@ -16,7 +16,7 @@ def P(n,at,db,cut=None,peak=False,new=0):
     if peak: at-=np.argmax(np.convolve(abs(x),np.ones(960)/960,'same'))/R
     i=max(0,int(at*R));x=x[:len(fx)-i];fx[i:i+len(x)]+=x*10**(db/20)
 P('tecl',.03,-13,1.4);P('pop1',.52,-14);P('lat',1.3,-13,1.5)
-P('wh1',3.4,-14,peak=True);P('wh2',4.85,-14,peak=True);P('gota',5.0,-15)
+P('wh2',2.95,-15,peak=True);P('wh1',3.4,-14,peak=True);P('wh2',4.85,-14,peak=True);P('gota',5.0,-15)
 P('pop1',6.07,-15)
 P('pop1',6.8,-15,new=1);P('wh2',7.6,-17,peak=True,new=1);P('pop1',10.9,-15,new=1);P('pop2',11.45,-13,new=1);P('pop2',11.8,-13,new=1);P('pop1',12.95,-15,new=1)
 P('pop1',14.65,-15,new=1);P('wh1',15.3,-15,peak=True,new=1);P('wh2',15.9,-17,peak=True,new=1);P('wh1',17.05,-14,peak=True,new=1);P('wh2',17.5,-14,peak=True,new=1);P('lat',17.7,-13,1.6,new=1)
