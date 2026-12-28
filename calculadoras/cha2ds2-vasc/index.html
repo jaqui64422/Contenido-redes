@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Calculadora CHA₂DS₂-VASc</title>
+<meta name="claude:search" content="Calculadora en español del puntaje CHA2DS2-VASc para personas con fibrilación auricular. Se responden preguntas sencillas y el puntaje de 0 a 9 se actualiza al momento, con las letras que suman, el riesgo anual de ACV y lo que recomiendan las guías sobre anticoagulantes. Diseño claro en ciruela y oro rosa, para pacientes y médicos.">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,700;1,600&family=Cinzel:wght@500&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#FBF6F4,#1E0D1D);--card:light-dark(#fff,#2B1429);--ink:light-dark(#3E1640,#F6E9EE);--soft:light-dark(#74546C,#CDB3C2);--line:light-dark(#E6D2D0,#573055);--tint:light-dark(#F6EAE6,#3A1C38);--rose:light-dark(#9E5A52,#E3A595)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Poppins,system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1040px;margin:0 auto;padding-inline:18px}
+header{background:linear-gradient(160deg,light-dark(#F4E6E2,#33152F),var(--bg) 75%);padding:28px 0 14px}
+.firma{font:500 13px Cinzel,serif;letter-spacing:.12em;color:var(--rose);margin:0 0 12px}
+h1{font:700 clamp(32px,6vw,48px)/1.06 'Cormorant Garamond',Georgia,serif;margin:0 0 10px;text-wrap:balance}
+h1 em{color:var(--rose);font-weight:600}
+h2{font:700 25px/1.2 'Cormorant Garamond',Georgia,serif;margin:0 0 6px}
+p{margin:0 0 10px}.lead{color:var(--soft);max-width:60ch}
+main{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:20px;padding-block:12px 32px;align-items:start}
+.card{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:22px 20px}
+.res{position:sticky;top:16px}
+.q{padding:14px 0;border-top:1px solid var(--line)}
+.q:first-child{padding-top:0;border:0}
+.q b{font-weight:500}.q small{display:block;color:var(--soft);font-size:14px;line-height:1.45}
+.row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:14px;align-items:center}
+.seg{display:flex;flex-wrap:wrap;gap:8px}.q>.seg{margin-top:10px}.q>.seg button{flex:1 1 auto}
+button{min-height:44px;min-width:52px;padding:8px 14px;border-radius:999px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);font:500 15px Poppins,sans-serif;cursor:pointer}
+button[aria-pressed=true]{background:var(--ink);color:var(--card);border-color:var(--ink)}
+:focus-visible{outline:3px solid #C2806F;outline-offset:2px}
+.note{font-size:14.5px;background:var(--tint);border-radius:14px;padding:11px 14px;margin:12px 0 0}
+.tiles{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:5px;margin:0 0 14px}
+.tiles span{display:grid;place-items:center;border-radius:12px;border:1.5px dashed var(--line);color:var(--soft);padding:8px 0;font:700 25px/1 'Cormorant Garamond',serif}
+.tiles i{font:500 13px/1 Poppins,sans-serif;margin-top:6px}
+.tiles .on{background:linear-gradient(160deg,#6A2A68,#3E1640);border:1.5px solid #6A2A68;color:#fff}
+.big{font:700 86px/.9 'Cormorant Garamond',serif;font-variant-numeric:lining-nums;margin:2px 0 8px}.big small{font-size:28px;color:var(--soft)}
+.act{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}.act button{flex:1 1 150px}
+#copy{background:linear-gradient(135deg,#6A2A68,#3E1640);border:0;color:#fff}
+.bar{display:none}
+footer{font-size:14px;color:var(--soft);padding-bottom:40px}footer a{color:var(--rose)}
+@media(max-width:760px){main{grid-template-columns:minmax(0,1fr)}.res{position:static}
+.bar{display:flex;position:sticky;bottom:0;z-index:2;justify-content:space-between;align-items:center;gap:12px;background:var(--ink);color:var(--card);padding:10px 18px;text-decoration:none;font-weight:500}
+.bar b{font:700 30px/1 'Cormorant Garamond',serif;font-variant-numeric:lining-nums}}
+</style></head><body>
+<header><div class="wrap">
+<p class="firma">DRA. JAHZEEL VALERO · CARDIOLOGÍA</p>
+<h1>Fibrilación auricular: conoce tu puntaje <em>CHA₂DS₂-VASc</em></h1>
+<p class="lead">Ayuda a decidir, junto a tu médico, si necesitas un anticoagulante para prevenir un ACV. Se responde en un minuto y sin exámenes.</p>
+</div></header>
+<main class="wrap">
+<section class="card" id="form" aria-label="Preguntas"></section>
+<section class="card res" id="res" aria-label="Resultado">
+<div class="tiles" id="tiles" aria-hidden="true"></div>
+<div id="out" aria-live="polite"></div>
+<div class="act"><button id="copy" type="button">Copiar resultado</button><button id="reset" type="button">Empezar de nuevo</button></div>
+</section>
+</main>
+<a class="bar" id="bar" href="#res"><span id="bart"></span><b id="barn"></b></a>
+<footer class="wrap">
+<p>El puntaje no aplica igual si tienes una prótesis valvular mecánica, estenosis mitral moderada o grave, miocardiopatía hipertrófica o amiloidosis cardíaca. En esos casos la decisión de anticoagular no depende de este número.</p>
+<p>Fuentes: tasas de ACV isquémico de la <a href="https://pubmed.ncbi.nlm.nih.gov/22246443/" target="_blank" rel="noopener">cohorte sueca de FA (Friberg, 2012)</a>; umbrales de las guías de fibrilación auricular ACC/AHA/ACCP/HRS 2023 y ESC 2024.</p>
+<p>Es una herramienta orientativa y no sustituye la consulta médica. Tus respuestas no se guardan ni se envían.</p>
+</footer>
+<script>
+// Tasa anual de ACV isquémico (%) sin anticoagulante, por puntaje 0-9. Friberg et al., Eur Heart J 2012.
+const RATE=[0.2,0.6,2.2,3.2,4.8,7.2,9.7,11.2,10.8,12.2];
+const YN=[['0','No'],['1','Sí']];
+const Q=[
+ {k:'fa',t:'¿Te diagnosticaron fibrilación auricular?',s:'Una arritmia en la que el corazón late de forma irregular. También cuenta el flutter auricular.',o:YN},
+ {k:'val',t:'¿Tienes una válvula mecánica o estenosis mitral moderada o grave?',o:YN},
+ {k:'age',t:'¿Qué edad tienes?',o:[['0','Menos de 65'],['1','65 a 74'],['2','75 o más']],wide:1},
+ {k:'sex',t:'Sexo',o:[['1','Mujer'],['0','Hombre']],wide:1},
+ {k:'c',t:'Insuficiencia cardíaca',s:'O un corazón que bombea con menos fuerza (fracción de eyección de 40 % o menos).',o:YN,n:'insuficiencia cardíaca'},
+ {k:'h',t:'Hipertensión',s:'Cuenta aunque la tengas controlada con tratamiento.',o:YN,n:'hipertensión'},
+ {k:'d',t:'Diabetes',s:'Tipo 1 o tipo 2.',o:YN,n:'diabetes'},
+ {k:'s',t:'ACV, AIT o embolia previa',s:'AIT: un «amago» de ACV que se quitó solo.',o:YN,n:'ACV, AIT o embolia previa'},
+ {k:'v',t:'Enfermedad vascular',s:'Infarto, enfermedad arterial de las piernas o placa en la aorta.',o:YN,n:'enfermedad vascular'}];
+// Puntaje: ACV/AIT/embolia y edad ≥75 valen 2; el resto, 1.
+function score(a){
+ const p={c:+a.c,h:+a.h,a2:a.age==='2'?2:0,d:+a.d,s:2*a.s,v:+a.v,a1:a.age==='1'?1:0,sc:+a.sex};
+ const total=Object.values(p).reduce((x,y)=>x+y,0);
+ return {p,total,va:total-p.sc}; // va = CHA₂DS₂-VA (sin sexo), equivale a los cortes hombre/mujer de EE. UU.
+}
+{
+const $=i=>document.getElementById(i),es=x=>x.toLocaleString('es',{minimumFractionDigits:1});
+const T=[['C','c'],['H','h'],['A₂','a2'],['D','d'],['S₂','s'],['V','v'],['A','a1'],['Sc','sc']];
+let a={},sum='';
+$('form').innerHTML=Q.map(q=>{
+ const seg=`<div class="seg" role="group" aria-labelledby="t-${q.k}">${q.o.map(([v,l])=>`<button type="button" id="${q.k}-${v}" data-k="${q.k}" data-v="${v}">${l}</button>`).join('')}</div>`;
+ const txt=`<div id="t-${q.k}"><b>${q.t}</b>${q.s?`<small>${q.s}</small>`:''}</div>`;
+ return `<div class="q ${q.wide?'':'row'}">${txt}${seg}</div>`}).join('');
+function draw(){
+ document.querySelectorAll('[data-k]').forEach(b=>b.setAttribute('aria-pressed',a[b.dataset.k]===b.dataset.v));
+ const n=x=>({...{c:0,h:0,d:0,s:0,v:0,age:'0',sex:0},...x}),{p,total,va}=score(n(a));
+ const stop=a.fa==='0'||a.val==='1',left=Q.filter(q=>a[q.k]==null).length;
+ $('tiles').innerHTML=T.map(([l,k])=>`<span class="${p[k]&&!stop?'on':''}">${l}<i>${p[k]&&!stop?'+'+p[k]:'0'}</i></span>`).join('');
+ $('copy').hidden=stop||left>0;$('reset').hidden=!Object.keys(a).length;$('copy').textContent='Copiar resultado';
+ $('barn').textContent=stop?'':left?`${Q.length-left}/${Q.length}`:total;
+ $('bart').textContent=stop?'Ver mensaje':left?'Preguntas respondidas':'Tu puntaje · ver resultado';
+ if(a.fa==='0'){$('out').innerHTML='<h2>Este puntaje no es para ti</h2><p>Solo se usa en personas con fibrilación auricular. Si sientes palpitaciones o tu pulso es irregular, coméntalo con tu médico: un electrocardiograma suele aclarar la duda.</p>';return}
+ if(a.val==='1'){$('out').innerHTML='<h2>En tu caso no hace falta el puntaje</h2><p>Con fibrilación auricular y una válvula mecánica o estenosis mitral moderada o grave, las guías recomiendan anticoagular sin importar el número. El medicamento habitual es la warfarina, con control de INR.</p><p class="note">Si ya la tomas, no la suspendas por tu cuenta. Habla con tu cardiólogo.</p>';return}
+ if(left){$('out').innerHTML=`<h2>Tu resultado aparecerá aquí</h2><p>${left===Q.length?'Cada letra que se enciende suma puntos.':left===1?'Falta 1 respuesta.':`Faltan ${left} respuestas.`}</p>`;return}
+ const f=Q.filter(q=>q.n&&a[q.k]==='1').map(q=>`${q.n} (+${q.k==='s'?2:1})`);
+ if(p.a2)f.unshift('75 años o más (+2)');if(p.a1)f.unshift('65 a 74 años (+1)');if(p.sc)f.push('sexo femenino (+1)');
+ const r=RATE[total],tier=Math.min(va,2);
+ const C=[
+  ['Riesgo bajo','Con este puntaje, las guías no recomiendan anticoagulante de rutina.'+(p.sc?' Ser mujer, por sí solo, no cambia la decisión.':'')+' Repite el cálculo cada año o si aparece un factor nuevo.'],
+  ['Riesgo intermedio','Las guías consideran razonable usar un anticoagulante. Es una decisión para conversar con tu médico, según tu caso y tu riesgo de sangrado.'],
+  ['Vale la pena protegerte','Las guías recomiendan un anticoagulante, salvo que haya una razón médica para no usarlo. La buena noticia: reduce mucho el riesgo de ACV. Tu médico elige cuál te conviene.']][tier];
+ $('out').innerHTML=`<div class="big">${total} <small>de 9</small></div><h2>${C[0]}</h2><p>${C[1]}</p>
+ <p>${r<1?`Sin anticoagulante, <b>menos de 1 de cada 100</b> personas con este puntaje tiene un ACV en un año (${es(r)} %).`:`Sin anticoagulante, <b>unas ${Math.round(r)} de cada 100</b> personas con este puntaje tienen un ACV en un año (${es(r)} %).`}</p>
+ ${f.length?`<p><b>Lo que suma:</b> ${f.join(', ')}.</p>`:''}
+ <p class="note">La aspirina no reemplaza al anticoagulante en la fibrilación auricular. Si ya tomas uno, no lo suspendas sin hablar con tu médico.</p>
+ <p class="note">Cara torcida, debilidad en un brazo o dificultad para hablar, de repente: ve a emergencia de inmediato.</p>
+ <p class="note"><b>Para tu médico:</b> CHA₂DS₂-VA (ESC 2024, sin sexo) = ${va}.</p>`;
+ sum=`CHA₂DS₂-VASc: ${total}/9${f.length?` — ${f.join(', ')}`:''}. CHA₂DS₂-VA: ${va}/8. ACV isquémico sin anticoagulante: ${es(r)} % anual (Friberg 2012).`;
+}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-k]');if(b){a[b.dataset.k]=b.dataset.v;draw()}});
+$('reset').addEventListener('click',()=>{a={};draw();scrollTo(0,0)});
+$('copy').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(sum);$('copy').textContent='Copiado'}catch{$('copy').textContent='No se pudo copiar'}});
+$('bar').addEventListener('click',e=>{e.preventDefault();$('res').scrollIntoView()});
+const hot=window.claude?.hot,start=d=>{a=d?.a||a;draw()};
+draw();hot?.snapshot?.(()=>({a}));hot?.ready?hot.ready(start):start(hot?.data);
+}
+</script></body></html>
