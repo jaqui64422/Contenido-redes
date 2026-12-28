@@ -7,7 +7,7 @@ C = src[src.index("# ---------- subtítulos"):src.index("# ---------- eventos")]
 exec(A); exec(B); exec(C)
 IN = D + "v2/in.mp4"; OUT = D + "v2/silent.mp4"
 DUR = 17.27; HOLD = 1.2; TOTAL = DUR + HOLD; NF = int(round(TOTAL * FPS))
-PROG_OFF, PROG_TOTAL = 30.70, 30.70 + 17.27 + HOLD
+PROG_OFF, PROG_TOTAL = 2.57 + 30.70, 2.57 + 30.70 + 17.27 + HOLD
 TAG = brand_tag()
 
 words = json.load(open(D + "v2/words.json"))

@@ -10,7 +10,7 @@ DUR = 30.70
 HOLD = 0.0                      # el cierre continúa en el clip 2
 TOTAL = DUR + HOLD
 NF = int(round(TOTAL * FPS))
-PROG_OFF, PROG_TOTAL = 0.0, 30.70 + 17.27 + 1.2
+PROG_OFF, PROG_TOTAL = 2.57, 2.57 + 30.70 + 17.27 + 1.2
 
 F = D + "fonts/"
 def pop(s): return ImageFont.truetype(F + "Poppins-ExtraBold.ttf", s)
