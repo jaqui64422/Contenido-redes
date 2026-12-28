@@ -253,6 +253,33 @@ dec = subprocess.Popen(["ffmpeg", "-v", "error", "-i", IN, "-f", "rawvideo", "-p
 enc = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
                         "-c:v", "libx264", "-preset", "medium", "-crf", "18", "-pix_fmt", "yuv420p", OUT], stdin=subprocess.PIPE)
 FX, FY = 0.50, 0.42   # centro del rostro
+# ---------- tomas de apoyo (B-roll) sobre la voz ----------
+BROLL = [(12.68, 16.40, D + "broll/hablar.mp4"), (19.14, 23.60, D + "broll/cantar.mp4"), (24.08, 28.40, D + "broll/ahogo.mp4")]
+_bdec = {}
+def broll_frame(t):
+    for k, (a, b, path) in enumerate(BROLL):
+        if a <= t < b:
+            if k not in _bdec:
+                _bdec[k] = [subprocess.Popen(["ffmpeg", "-v", "error", "-i", path, "-vf", "fps=30,scale=720:1280", "-f", "rawvideo",
+                                              "-pix_fmt", "rgb24", "-"], stdout=subprocess.PIPE), None, -1]
+            dproc = _bdec[k]
+            want = int(round((t - a) * FPS))
+            while dproc[2] < want:
+                buf = dproc[0].stdout.read(W * H * 3)
+                if len(buf) == W * H * 3: dproc[1] = buf
+                dproc[2] += 1
+            im = Image.frombytes("RGB", (W, H), dproc[1])
+            z = 1.0 + 0.06 * (t - a) / (b - a)
+            cw, chh = W / z, H / z
+            return im.resize((W, H), Image.BICUBIC, box=((W - cw) / 2, (H - chh) / 2, (W + cw) / 2, (H + chh) / 2))
+    return None
+def ilus_tag():
+    f = popm(18); s_ = "Imagen ilustrativa"; w = text_w(f, s_) + 28; h = 34
+    c = Image.new("RGBA", (w, h), (0, 0, 0, 0)); d = ImageDraw.Draw(c)
+    d.rounded_rectangle([0, 0, w - 1, h - 1], 17, fill=(30, 10, 30, 150))
+    d.text((w / 2, h / 2), s_, font=f, fill=(255, 255, 255, 230), anchor="mm")
+    return c
+ILUS = ilus_tag()
 last = None
 only = [float(a) for a in sys.argv[1:]]
 for n in range(NF):
@@ -268,7 +295,11 @@ for n in range(NF):
         cw, chh = W / z, H / z
         x0 = min(max(FX * W - cw / 2, 0), W - cw); y0 = min(max(FY * H - chh / 2, 0), H - chh)
         src = src.resize((W, H), Image.BICUBIC, box=(x0, y0, x0 + cw, y0 + chh))
+    bimg = broll_frame(t)
+    in_broll = bimg is not None
+    if in_broll: src = bimg
     fr = src.convert("RGBA")
+    if in_broll: place(fr, ILUS, W - 20 - ILUS.width / 2, 120, 1, 1)
     # degradado suave abajo para legibilidad
     # gancho
     s, a = anim(t, 0.1, 4.35); place(fr, HOOK, W / 2, 260, s, a)
@@ -292,7 +323,8 @@ for n in range(NF):
             s = back((t - ta) / 0.35)
             fade = 1.0 if t < 28.9 else max(0, (29.2 - t) / 0.3)
             alpha = (1.0 if active else 0.75) * fade
-            y = 170 + k * (ROW_H + 12) + ROW_H / 2
+            y0 = 515 if in_broll else 170          # en las tomas de apoyo, abajo para no tapar caras
+            y = y0 + k * (ROW_H + 12) + ROW_H / 2
             place(fr, shadowed(img, off=4, blur=8, alpha=80), W / 2, y, s * (1.0 if active else 0.96), alpha)
     s, a = anim(t, 29.36, TOTAL + 1, din=0.45); place(fr, ENDC, W / 2, 285, s, a)
     draw_subs(fr, t)
