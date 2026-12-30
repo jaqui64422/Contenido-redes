@@ -1,47 +1,47 @@
 # Reel: «Tienes entre 30 y 40 y el colesterol alto: esto hacemos en consulta»
 
 **Serie:** Me lo preguntan en consulta
-**Duración:** 55–60 s · **Formato:** 9:16, a cámara, con texto en pantalla
+**Duración:** unos 60 s · **Formato:** 9:16, a cámara, con texto en pantalla
 **Objetivo:** comentarios y nuevos seguidores
 
 ## Guion para leer
 
-**Hook (0–4 s)**
+**Hook (0–6 s)**
 > ¿Tienes entre 30 y 40 años y el colesterol alto? Esto es lo que hacemos contigo en consulta.
 
-**Atrape (4–10 s)**
-> Y no, no empezamos por la pastilla. Son cuatro pasos, y el tercero a muchos nunca se lo han pedido.
+**Atrape (6–14 s)**
+> No empezamos por la pastilla. Son cuatro pasos, y el tercero a muchos nunca se lo han pedido.
 
-**Paso 1 (10–17 s)**
-> Uno: miro tu LDL, el colesterol malo, y busco si algo lo está subiendo, como la tiroides.
+**Paso 1 (14–19 s)**
+> Uno: miro tu LDL, el colesterol malo, y busco qué lo está subiendo.
 
-**Paso 2 (17–25 s)**
-> Dos: te pregunto por tu familia. ¿Tu papá o un hermano tuvo un infarto antes de los 55? ¿Tu mamá o una hermana, antes de los 65?
+**Paso 2 (19–29 s)**
+> Dos: tu familia. ¿Tu papá o un hermano tuvo un infarto antes de los 55? ¿Tu mamá o una hermana, antes de los 65?
 
-**Paso 3 (25–33 s)**
-> Tres, el que te prometí: la lipoproteína(a). Se hereda, y basta medirla una vez en la vida.
+**Paso 3 (29–35 s)**
+> Tres: la lipoproteína(a). Se hereda, y suele bastar con medirla una vez en la vida.
 
-**Paso 4 (33–40 s)**
-> Cuatro: calculo tu riesgo, pero no solo a 10 años. A tu edad, también a 30.
+**Paso 4 (35–41 s)**
+> Cuatro: calculo tu riesgo a 10 años y, a tu edad, también a 30.
 
-**La respuesta (40–51 s)**
-> ¿Y la pastilla? Depende. Muchos empiezan con hábitos y repetimos el examen. Si tu LDL sigue en 160 o más, conversamos si te conviene. Y desde 190, lo habitual es tratarlo.
+**La respuesta (41–52 s)**
+> ¿Y la pastilla? Depende. Muchos empiezan con hábitos. Si tu LDL sigue en 160 o más, conversamos si te conviene. Desde 190, lo habitual es tratarlo.
 
-**Cierre (51–58 s)**
+**Cierre (52–62 s)**
 > Saberlo a los 35 es una ventaja. ¿Ya te midieron la lipoproteína(a)? Escríbeme sí o no, y sígueme para entender tus exámenes sin miedo.
 
 ## Plano y texto en pantalla
 
 | Tiempo | Qué se ve | Texto en pantalla |
 |---|---|---|
-| 0–4 s | Tú con un examen de laboratorio en la mano, ya hablando | ¿30–40 años y COLESTEROL ALTO? |
-| 4–10 s | Plano más cerrado; muestras 4 dedos | 4 pasos · ojo con el 3 👀 |
-| 10–17 s | Señalas el LDL en el examen | 1. Tu LDL y su causa |
-| 17–25 s | Mirada directa, tono de consulta | 2. Tu familia: <55 él · <65 ella |
-| 25–33 s | Pausa breve antes del nombre; acercamiento | 3. LIPOPROTEÍNA(a) · 1 vez en la vida |
-| 33–40 s | Calculadora o computadora | 4. Tu riesgo a 10 y a 30 años |
-| 40–51 s | Dejas el examen en la mesa y hablas con calma | ¿Pastilla? DEPENDE · 160 conversamos · 190 lo habitual es tratar |
-| 51–58 s | Sonrisa, plano medio | ¿Te la midieron? SÍ o NO 👇 |
+| 0–6 s | Tú con un examen de laboratorio en la mano, ya hablando | ¿30–40 años y COLESTEROL ALTO? |
+| 6–14 s | Plano más cerrado; muestras 4 dedos | 4 pasos · ojo con el 3 👀 |
+| 14–19 s | Señalas el LDL en el examen | 1. Tu LDL y su causa |
+| 19–29 s | Mirada directa, tono de consulta | 2. Tu familia: <55 él · <65 ella |
+| 29–35 s | Pausa breve antes del nombre; acercamiento | 3. LIPOPROTEÍNA(a) · 1 vez en la vida |
+| 35–41 s | Calculadora o computadora | 4. Tu riesgo a 10 y a 30 años |
+| 41–52 s | Dejas el examen en la mesa y hablas con calma | ¿Pastilla? DEPENDE · 160 conversamos · 190 lo habitual es tratar |
+| 52–62 s | Sonrisa, plano medio | ¿Te la midieron? SÍ o NO 👇 |
 
 El examen que salga en cámara debe ser de muestra, sin datos de ningún paciente.
 
