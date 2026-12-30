@@ -1,0 +1,42 @@
+<!DOCTYPE html><html lang="es"><meta charset="utf-8"><style>
+@font-face{font-family:C;font-weight:700;src:url(cormorant-garamond-latin-700-normal.woff2)}
+@font-face{font-family:C;font-weight:600;font-style:italic;src:url(cormorant-garamond-latin-600-italic.woff2)}
+*{margin:0;box-sizing:border-box}
+body{width:430px;height:932px;overflow:hidden;position:relative;font-family:C;color:#3E1640;
+background:radial-gradient(330px 300px at 95% 36%,#b57fd0 0,#b57fd000 100%),radial-gradient(380px 330px at 0 62%,#e6cdf5 0,#e6cdf500 100%),radial-gradient(360px 300px at 100% 92%,#6A2A68 0,#6A2A6800 100%),linear-gradient(178deg,#35113a 0,#5a2360 22%,#8f56a4 42%,#c9a3e0 66%,#a873bd 84%,#4d1c52 100%)}
+.h{position:absolute}
+.t{position:absolute;border-radius:30px;overflow:hidden;
+background:linear-gradient(140deg,#ffffff70,#f1e0fb3a 45%,#e2c6f34d);
+backdrop-filter:blur(13px) saturate(1.35);
+box-shadow:0 14px 30px #2f0d3340,inset 0 0 0 1px #ffffff66,inset 1.5px 1.5px 1px #ffffffb0,inset -12px -14px 26px #ffffff1f}
+.d{background:linear-gradient(140deg,#6A2A68c4,#3E1640b8);box-shadow:0 14px 30px #2f0d3350,inset 0 0 0 1px #e6cdf54d,inset 1.5px 1.5px 1px #f3e2fc90}
+.l{background:linear-gradient(140deg,#ffffffd9,#f8eefdb8 60%,#f1e0fbc4)}
+.fel{position:absolute;left:26px;top:12px;font:italic 600 58px/1 C;color:#fff}
+.num{position:absolute;left:0;right:0;top:51px;text-align:center;font:700 176px/1 C;font-feature-settings:"lnum";letter-spacing:-.035em;color:#fff;text-shadow:0 6px 22px #3E164066}
+.msg{position:absolute;left:24px;top:50%;transform:translateY(-50%);font:italic 600 28px/1.05 C;color:#fff}
+</style><body>
+<svg width="0" height="0" style="position:absolute"><defs>
+<path id="p" d="M50 91C43 84 6 61 6 33C6 17 17 8 29 8C39 8 46 14 50 22C54 14 61 8 71 8C83 8 94 17 94 33C94 61 57 84 50 91Z"/>
+<clipPath id="k"><use href="#p"/></clipPath>
+<radialGradient id="A" cx=".32" cy=".24" r=".85"><stop offset="0" stop-color="#f6e6ff"/><stop offset=".35" stop-color="#cf9fe8"/><stop offset=".75" stop-color="#9a5cb8"/><stop offset="1" stop-color="#6f3589"/></radialGradient>
+<radialGradient id="B" cx=".32" cy=".24" r=".85"><stop offset="0" stop-color="#c986cf"/><stop offset=".35" stop-color="#863a88"/><stop offset=".75" stop-color="#561f58"/><stop offset="1" stop-color="#35113a"/></radialGradient>
+<filter id="b" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3"/></filter><filter id="s" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="1.1"/></filter></defs></svg>
+<script>
+const H=(g,x,y,w,r,o='')=>`<svg class="h" viewBox="0 0 100 100" style="left:${x}px;top:${y}px;width:${w}px;transform:rotate(${r}deg);filter:drop-shadow(0 ${w*.07}px ${w*.09}px #2f0d3366)${o}">
+<use href="#p" fill="url(#${g})"/><g clip-path="url(#k)">
+<use href="#p" fill="none" stroke="#2f0d33" stroke-opacity=".38" stroke-width="9" filter="url(#b)" transform="translate(-3 -4)"/>
+<path d="M88 40C84 60 64 76 50 86" stroke="#f3d9ff" stroke-opacity=".75" stroke-width="3.5" fill="none" stroke-linecap="round" filter="url(#b)"/>
+<ellipse cx="27" cy="23" rx="12" ry="6.5" transform="rotate(-35 27 23)" fill="#fff" opacity=".85" filter="url(#s)"/>
+<ellipse cx="69" cy="19" rx="8" ry="3.6" transform="rotate(-12 69 19)" fill="#fff" opacity=".5" filter="url(#s)"/></g></svg>`;
+const T=(c,x,y,w,h,i='')=>`<div class="t ${c}" style="left:${x}px;top:${y}px;width:${w}px;height:${h}px">${i}</div>`;
+document.body.insertAdjacentHTML('beforeend',
+ H('A',300,205,150,18)+H('B',-48,395,170,-20)+H('A',150,470,120,10)+H('B',275,520,190,14)+H('A',-40,690,170,-14)+H('A',250,745,130,16)
+ +H('B',20,60,46,-18,' blur(1.5px)')+H('A',372,95,34,16,' blur(1px)')+H('A',330,860,54,-14,' blur(1px)')+H('B',70,858,44,14,' blur(1px)')
+ +T('',20,292,390,214,'<div class="fel">Feliz</div><div class="num">2027</div>')
+ +T('l',20,518,262,242,'<img src="logo.png" style="position:absolute;left:19px;top:20px;width:224px">')
+ +T('d',294,518,116,115)
+ +T('',294,645,116,115,`<svg viewBox="0 0 116 115" style="position:absolute;inset:0"><path d="M0 60H28C33 60 34 52 38 52S43 60 48 60L52 67L58 26L66 88L71 60H78C83 60 84 50 89 50S95 60 99 60H116" fill="none" stroke="#fff" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/></svg>`)
+ +T('d',20,772,390,82,'<div class="msg">Salud, calma y mucho amor</div>')
+ +H('A',309,531,86,-8)+H('A',341,258,78,14)+H('B',350,788,42,12).replace('#B','#A')
+);
+</script></body></html>
