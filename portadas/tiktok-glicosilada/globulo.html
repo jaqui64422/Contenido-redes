@@ -1,0 +1,14 @@
+<!doctype html><meta charset=utf-8><style>*{margin:0;background:transparent}canvas{display:block}</style><body><script src="three.min.js"></script><script>
+const N=+location.hash.slice(1),T=THREE;T.ColorManagement.enabled=true;let sd=5;const R=()=>(sd=(sd*16807)%2147483647)/2147483647;
+const r=new T.WebGLRenderer({antialias:true,alpha:true,preserveDrawingBuffer:true});r.setClearColor(0,0);r.setSize(900,900);r.outputEncoding=T.sRGBEncoding;r.toneMapping=T.ACESFilmicToneMapping;document.body.append(r.domElement);
+const s=new T.Scene(),c=new T.PerspectiveCamera(30,1,.1,50);c.position.set(0,0,5.6);
+s.add(new T.HemisphereLight(0xffeee8,0x5a1238,.42));let l=new T.DirectionalLight(0xfff4ec,1.75);l.position.set(-4,3.4,1.6);s.add(l);l=new T.DirectionalLight(0xff9ad0,.7);l.position.set(4,-2,2);s.add(l);
+const f=x=>.62*Math.sqrt(Math.max(0,1-x*x))*(.1+2.5*x*x-1.45*x**4)*.8;
+const pr=[];for(let i=0;i<=80;i++)pr.push(new T.Vector2(i/80*1.15,f(i/80)*1.15));for(let i=79;i>=0;i--)pr.push(new T.Vector2(pr[i].x,-pr[i].y));
+const G=new T.Group();G.add(new T.Mesh(new T.LatheGeometry(pr,140),new T.MeshPhysicalMaterial({color:0xb51226,roughness:.3,clearcoat:.8,clearcoatRoughness:.25,emissive:0x3a0208,side:T.DoubleSide})));
+// terrones de azucar sobre la superficie
+const K=.2,cv=document.createElement('canvas');cv.width=cv.height=256;const x=cv.getContext('2d');x.fillStyle='#fff';x.fillRect(0,0,256,256);for(let i=0;i<5200;i++){const v=205+R()*50|0;x.fillStyle=`rgb(${v},${v-3},${v-6})`;x.fillRect(R()*256,R()*256,3,3)}
+const tx=new T.CanvasTexture(cv);tx.encoding=T.sRGBEncoding;const m=new T.MeshStandardMaterial({map:tx,bumpMap:tx,bumpScale:.012,roughness:.75,emissive:0x2a2420});
+const sh=new T.Shape(),h=K/2-.02;sh.moveTo(-h,-h);sh.lineTo(h,-h);sh.lineTo(h,h);sh.lineTo(-h,h);const cg=new T.ExtrudeGeometry(sh,{depth:K-.04,bevelSize:.02,bevelThickness:.02,bevelSegments:4});cg.center();{const u=cg.attributes.uv;for(let i=0;i<u.count;i++)u.setXY(i,u.getX(i)*5+.5,u.getY(i)*5+.5)}
+const P=[];let t=0;while(P.length<N&&t++<20000){const q=Math.sqrt(R())*.93,a=R()*7,y=f(q)*1.15,v=new T.Vector3(Math.cos(a)*q*1.15,y+.055,Math.sin(a)*q*1.15);if(P.some(o=>o.distanceTo(v)<.27))continue;P.push(v);const o=new T.Mesh(cg,m);o.position.copy(v);const e=.01,sl=(f(Math.min(.99,q+e))-f(q-e))/(2*e);o.quaternion.setFromUnitVectors(new T.Vector3(0,0,1),new T.Vector3(-sl*Math.cos(a),1,-sl*Math.sin(a)).normalize());o.rotateZ(R()*3);o.scale.setScalar(.85+R()*.3);G.add(o)}
+G.rotation.set(.98,0,-.2);s.add(G);r.render(s,c);document.title='ok'</script>
