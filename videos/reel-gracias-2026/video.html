@@ -1,0 +1,61 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><link rel="stylesheet" href="fuentes/fuentes.css"><style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1920px;overflow:hidden;background:#2A0E2D;font-family:Poppins;position:relative}
+canvas,.abs{position:absolute;left:0;top:0}
+#foto{position:absolute;width:640px;height:640px;left:0;top:0;border-radius:50%;padding:10px;background:linear-gradient(135deg,#EBD3F8,#A86BC8 45%,#F3E4FB);box-shadow:0 0 90px rgba(196,140,232,.5),0 30px 60px rgba(0,0,0,.4)}
+#foto img{width:100%;display:block;border-radius:50%}
+.b{position:absolute;left:0;top:0;width:940px;padding:30px 35px 34px;border-radius:46px;background:linear-gradient(150deg,rgba(255,255,255,.86),rgba(240,226,250,.68));backdrop-filter:blur(16px);border:2.5px solid rgba(205,165,235,.95);box-shadow:0 26px 60px rgba(15,2,18,.45),inset 0 2px 0 #fff;transform-origin:50% 100%}
+.b:after{content:"";position:absolute;left:50%;bottom:-25px;margin-left:-26px;border:26px solid transparent;border-bottom:0;border-top-color:rgba(240,226,250,.8)}
+.h{display:flex;align-items:center;gap:18px;margin-bottom:20px}
+.av{width:66px;height:66px;border-radius:50%;background:linear-gradient(135deg,#6A2A68,#3E1640);display:flex;align-items:center;justify-content:center}
+.tapa{height:34px;border-radius:17px;background:#9A62B8}
+.cap{position:relative;width:870px}.cap img{display:block;position:relative;z-index:1;width:870px}
+.hl{position:absolute;height:46px;border-radius:12px;background:#DDB4F7;transform-origin:0 50%}
+.t{position:absolute;left:0;width:1080px;text-align:center;color:#fff;font-family:'Cormorant Garamond';font-weight:700;line-height:1;text-shadow:0 4px 30px rgba(20,4,24,.7)}
+.t i{color:#DDB8F5}
+.p{font-family:Poppins;font-weight:600;line-height:1.35}
+.pill{display:inline-block;background:linear-gradient(135deg,#B07AD0,#7D4498);padding:20px 46px;border-radius:60px;color:#fff;text-shadow:none}
+.c{font-family:Cinzel;font-weight:600;letter-spacing:.22em}
+</style></head><body><canvas id="cv" width="1080" height="1920"></canvas><div id="foto"><img src="foto.png"></div><div id="bs"></div>
+<div class="t" id="h0" style="top:270px;font-size:128px">Este año,<br>mis uvas</div>
+<div class="t" id="h1" style="top:535px;font-size:150px"><i>son para ti 🍇</i></div>
+<div class="t p" id="h2" style="top:1390px;font-size:38px"><span class="pill">12 uvas · 12 deseos</span></div>
+<div class="t" id="k0" style="top:275px;font-size:92px">Gracias por<br><i>cada mensaje</i></div>
+<div class="t" id="g0" style="top:290px;font-size:98px">Me motivan a dar más</div>
+<div class="t" id="g1" style="top:1330px;font-size:112px"><i>para cuidar más<br>corazones en 2027</i></div>
+<div class="t" id="f0" style="top:275px;font-size:148px">¡Feliz <i>2027!</i></div>
+<div class="t p" id="f1" style="top:1045px;font-size:46px">Que se cumplan todos tus deseos,<br><span style="font-family:'Cormorant Garamond';font-style:italic;font-weight:700;font-size:78px;color:#DDB8F5;line-height:1.1">sin miedo y con ciencia</span></div>
+<div class="t p" id="f2" style="top:1245px;font-size:42px">¿Qué pides con tu primera uva?<br><span class="pill" style="margin-top:22px;font-size:40px">Escríbemelo y sígueme 💜</span></div>
+<div class="t c" id="f3" style="top:1475px;font-size:30px">DRA. JAHZEEL VALERO<br><span style="font-size:23px;color:#DDB8F5;line-height:1.9">CARDIÓLOGA</span></div>
+<script>
+const heart='<svg width="36" viewBox="0 0 24 24"><path fill="#DDB8F5" d="M12 21s-7.5-4.6-10-9.3C.4 8.3 2.4 4 6.3 4c2.2 0 3.6 1.3 5.7 3.4C14.1 5.3 15.5 4 17.7 4c3.9 0 5.9 4.3 4.3 7.7C19.5 16.4 12 21 12 21z"/></svg>';
+// [archivo, inicio, fin, resaltados[x,y,ancho], x/y/giro/escala en el collage]
+const M=[['m1',2.9,5.7,[[434,2,418]],[290,500,-5]],['m2',5.7,9.1,[[386,46,302]],[785,545,4]],['m3',9.1,12.9,[[566,2,240],[4,47,340]],[265,760,4]],
+['m4',12.9,18.5,[[380,182,474],[4,227,160]],[815,850,-4]],['m5',18.5,21.7,[[4,48,402]],[280,1130,-4]],['m6',21.7,25,[[528,48,210],[4,93,258]],[790,1190,5]]];
+const DUR=35,$=i=>document.getElementById(i),cl=x=>Math.max(0,Math.min(1,x)),E=x=>1-Math.pow(1-cl(x),3),S=x=>{x=cl(x);return x*x*(3-2*x)},
+B=x=>{x=cl(x);const c=1.4;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)},L=(a,b,x)=>a+(b-a)*x;
+M.forEach((m,i)=>{const d=document.createElement('div');d.className='b';d.innerHTML=`<div class="h"><div class="av">${heart}</div><div class="tapa" style="width:${[250,330,300,270,310,240][i]}px"></div></div><div class="cap">${m[3].map(h=>`<div class="hl" style="left:${h[0]}px;top:${h[1]}px;width:${h[2]}px"></div>`).join('')}<img src="recortes/${m[0]}.png"></div>`;$('bs').append(d);m.el=d});
+function rnd(s){let a=s;return()=>{a=(a*16807)%2147483647;return a/2147483647}}
+const r=rnd(77),BK=[...Array(46)].map(()=>[r()*1080,r()*1920,8+r()*60,r()*6.3,12+r()*30,.05+r()*.16,r()]);
+const FW=[[.15,210,330],[.8,890,240],[1.6,860,1560],[25.3,180,300],[26.3,910,330],[29.5,200,560],[30,880,420],[30.8,540,200],[31.7,190,980],[32.4,900,900],[33.3,540,250]];
+function bg(t){const x=$('cv').getContext('2d');let g=x.createLinearGradient(0,0,500,1920);g.addColorStop(0,'#5A2159');g.addColorStop(.5,'#3E1640');g.addColorStop(1,'#260B2A');x.fillStyle=g;x.fillRect(0,0,1080,1920);
+g=x.createRadialGradient(850,350+40*Math.sin(t*.5),0,850,350,850);g.addColorStop(0,'rgba(176,110,214,.34)');g.addColorStop(1,'rgba(176,110,214,0)');x.fillStyle=g;x.fillRect(0,0,1080,1920);
+for(const b of BK){const y=((b[1]-t*b[4])%2040+2040)%2040-60,X=b[0]+20*Math.sin(t*.6+b[3]);x.globalAlpha=b[5]*(.65+.35*Math.sin(t*1.5+b[3]));x.fillStyle=b[6]>.5?'#C99BEA':'#D9A8E0';x.beginPath();x.arc(X,y,b[2],0,7);x.fill()}
+FW.forEach((f,k)=>{const a=(t-f[0])/1.9;if(a<0||a>1)return;const q=rnd(100+k*37);for(let i=0;i<54;i++){const an=i/54*6.283+q()*.1,v=(140+170*q())*E(a),X=f[1]+Math.cos(an)*v,Y=f[2]+Math.sin(an)*v+90*a*a;x.globalAlpha=(1-a)*.95;x.fillStyle=['#F6E9FF','#C98FF0','#E3B4EE'][i%3];x.beginPath();x.arc(X,Y,4.5*(1-a*.5),0,7);x.fill()}});x.globalAlpha=1}
+function txt(id,t,a,b){const e=$(id),i=E((t-a)/.5),o=b?1-S((t-b)/.35):1;e.style.opacity=i*o;e.style.transform=`translateY(${(1-i)*46-(1-o)*30}px)`}
+window.seek=t=>{bg(t);
+ // foto: grande -> pequeña -> collage -> final
+ const K=[[0,540,1040,1],[2.5,540,1040,1.03],[3.1,540,1330,.56],[25,540,1330,.56],[25.7,540,880,.86],[29.3,540,880,.9],[30,540,740,.86],[35,540,740,.9]];
+ let k=0;while(k<K.length-2&&t>=K[k+1][0])k++;const u=S((t-K[k][0])/(K[k+1][0]-K[k][0])),A=K[k],Z=K[k+1];
+ let s=L(A[3],Z[3],u);M.forEach(m=>{const d=t-m[1]-.15;if(d>0&&d<.5)s*=1+.05*Math.sin(d/.5*3.1416)});
+ $('foto').style.transform=`translate(${L(A[1],Z[1],u)-320}px,${L(A[2],Z[2],u)-320}px) scale(${s})`;
+ M.forEach((m,i)=>{const e=m.el,h=e.offsetHeight,a=m[1],b=m[2];let op=0,tr='';
+  if(t<25.1){const p=B((t-a)/.6),o=S((t-b+.32)/.32);op=cl((t-a)/.2)*(1-o);const y=1090-h-(h<330?90:0)+8*Math.sin((t-a)*1.7)-o*230;tr=`translate(70px,${y+(1-p)*230}px) scale(${L(.35,1,p)*(1-.15*o)}) rotate(${(1-p)*(i%2?6:-6)+.5*Math.sin(t*1.3)}deg)`}
+  else{const c=m[4],p=B((t-25.3-i*.12)/.6),o=S((t-29.2)/.5);op=cl((t-25.3-i*.12)/.25)*(1-o)*.93;e.style.transformOrigin='50% 50%';tr=`translate(${c[0]-470}px,${c[1]-h/2+7*Math.sin(t*1.4+i)}px) rotate(${c[2]}deg) scale(${.5*p*(1-.3*o)})`}
+  if(t<25.1)e.style.transformOrigin='50% 100%';
+  e.style.opacity=op;e.style.visibility=op>0?'visible':'hidden';e.style.transform=tr;
+  const D=[.8,1,1.1,1.7,.8,1][i];e.querySelectorAll('.hl').forEach((q,j)=>q.style.transform=`scaleX(${S((t-a-D-j*.4)/.45)})`)});
+ // collage: la foto queda delante de las viñetas
+ $('foto').style.zIndex=t>25.1?2:0;$('bs').style.position='relative';$('bs').style.zIndex=1;document.querySelectorAll('.t').forEach(e=>e.style.zIndex=3);
+ txt('h0',t,-.35,2.5);txt('h1',t,.35,2.5);txt('h2',t,.9,2.4);txt('k0',t,3,24.8);txt('g0',t,25.7,29.1);txt('g1',t,27,29.1);txt('f0',t,29.8);txt('f1',t,30.5);txt('f2',t,31.3);txt('f3',t,31.9)};
+window.DUR=DUR;seek(0)</script></body></html>
