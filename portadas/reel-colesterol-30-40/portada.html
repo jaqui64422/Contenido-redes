@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,700;1,600;1,700&family=Cinzel:wght@500;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* Zona visible en la cuadrícula del perfil (3:4): de y=240 a y=1680 */
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1920px;overflow:hidden}
+.c{position:relative;width:1080px;height:1920px;overflow:hidden;
+ background:radial-gradient(1100px 900px at 85% 8%,#F3E3EC 0%,rgba(243,227,236,0) 60%),
+            radial-gradient(900px 800px at 0% 95%,#F6E4DC 0%,rgba(246,228,220,0) 60%),#FBF6F3;
+ font-family:Poppins,sans-serif;color:#3E1640}
+.serie{position:absolute;top:272px;left:0;right:0;text-align:center;
+ font-family:Cinzel;font-weight:500;font-size:26px;letter-spacing:.32em;color:#B06F66;white-space:nowrap}
+.serie:before,.serie:after{content:"";display:inline-block;width:60px;height:2px;background:#C2806F;vertical-align:middle;margin:0 22px}
+h1{position:absolute;top:335px;left:0;right:0;text-align:center;font-family:'Cormorant Garamond';font-weight:700;font-size:196px;line-height:.86;color:#54205A;letter-spacing:-.01em}
+h1 em{display:block;font-variant-numeric:lining-nums;font-style:italic;color:#B06F66}
+.sub{position:absolute;top:888px;left:0;right:0;text-align:center;font-size:46px;font-weight:500;color:#4A2148}
+.sub b{font-weight:700;color:#A9645B}
+/* examen */
+.hoja{position:absolute;top:985px;left:80px;width:500px;height:500px;border-radius:26px;background:#fff;transform:rotate(-3deg);
+ box-shadow:0 30px 60px rgba(62,22,64,.2),inset 0 0 0 2px #EADAE3;padding:36px 38px}
+.hoja h2{font-family:Cinzel;font-weight:700;font-size:27px;letter-spacing:.1em;color:#6A2A68;padding-bottom:18px;border-bottom:3px solid #C2806F;margin-bottom:12px}
+.f{display:flex;justify-content:space-between;align-items:center;font-size:32px;font-weight:500;color:#7D6079;height:72px;padding:0 18px}
+.f.ldl{height:128px;margin:4px 0;border-radius:22px;background:#F8E6E0;color:#3E1640;font-weight:700;font-size:44px}
+.f.ldl span:last-child{font-size:92px;color:#A9645B;letter-spacing:-2px}
+.ring{position:absolute;top:158px;right:22px;width:224px;height:154px;overflow:visible}
+.ej{position:absolute;bottom:14px;left:56px;font-size:20px;color:#8A6C85}
+/* pasos */
+.pasos{position:absolute;top:1010px;left:640px;width:370px}
+.pasos p{font-weight:700;font-size:40px;color:#54205A;margin-bottom:16px}
+.nums{display:flex;gap:14px}
+.nums i{font-style:normal;width:78px;height:78px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:38px;background:#fff;color:#6A2A68;box-shadow:inset 0 0 0 3px #D9B9CB}
+.nums i.x{background:linear-gradient(135deg,#6A2A68,#3E1640);color:#fff;box-shadow:0 10px 22px rgba(62,22,64,.3);transform:scale(1.16)}
+.foto{position:absolute;top:1185px;left:612px;width:410px;height:410px;filter:drop-shadow(0 18px 30px rgba(62,22,64,.2))}
+.badge{position:absolute;top:1510px;left:130px;transform:rotate(-3deg);border:3px dashed #C2806F;color:#A9645B;font-family:'Cormorant Garamond';font-style:italic;font-weight:700;font-size:48px;padding:4px 32px 8px;border-radius:50px;background:#FFFBF9}
+.pie{position:absolute;top:1622px;left:0;right:0;text-align:center;font-family:Cinzel;font-weight:500;font-size:25px;letter-spacing:.33em;color:#6A2A68}
+</style></head><body><div class="c">
+<div class="serie">Me lo preguntan en consulta</div>
+<h1>¿Colesterol<br>alto a los <em>30 y tantos?</em></h1>
+<div class="sub">Esto hacemos contigo <b>en consulta</b></div>
+
+<div class="hoja">
+ <h2>PERFIL LIPÍDICO</h2>
+ <div class="f"><span>Total</span><span>245</span></div>
+ <div class="f ldl"><span>LDL</span><span>165</span></div>
+ <div class="f"><span>HDL</span><span>50</span></div>
+ <div class="f"><span>Triglicéridos</span><span>150</span></div>
+ <svg class="ring" viewBox="0 0 224 154"><path d="M150 8C70 -4 8 32 8 80c0 44 50 68 108 66 62-2 102-34 100-74C214 30 160 6 96 14" fill="none" stroke="#C2806F" stroke-width="6" stroke-linecap="round"/></svg>
+ <div class="ej">Examen de ejemplo · mg/dL</div>
+</div>
+
+<div class="pasos"><p>Son 4 pasos</p><div class="nums"><i>1</i><i>2</i><i class="x">?</i><i>4</i></div></div>
+<img class="foto" src="foto.png">
+<div class="badge">Sin miedo y con ciencia</div>
+<div class="pie">DRA. JAHZEEL VALERO · CARDIÓLOGA</div>
+</div></body></html>
