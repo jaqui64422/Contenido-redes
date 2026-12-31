@@ -1,0 +1,103 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><title>Mi planificador 2027 · animación</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Allura&family=DM+Serif+Display&family=Montserrat:wght@500;600;700&display=swap">
+<style>
+:root{--ink:#3B1641;--soft:#6d4b73;--lila:#E9DDF5;--rosa:#FCF3F7;--oro:#C2806F;--oroc:#E5B9A6;--orod:#96534A}
+*{box-sizing:border-box;margin:0}body{width:1080px;height:1920px;overflow:hidden;font:500 30px/1.35 Montserrat;color:var(--ink);background:var(--lila)}
+#st{position:relative;width:1080px;height:1920px;overflow:hidden}#st>*{position:absolute}
+h1,h2,.s{font-family:"DM Serif Display";font-weight:400;line-height:1.05}.al{font-family:Allura;line-height:1}
+.full{inset:0}.dark{background:radial-gradient(900px 900px at 50% 38%,#5a2a60,#3B1641 75%);color:#fff;text-align:center}
+.dark>*{position:absolute;left:0;right:0}
+#app{background:radial-gradient(900px 800px at 90% 5%,#fdeef4,transparent 65%),radial-gradient(900px 900px at 0 100%,#f8e2da,transparent 60%),var(--lila)}
+.cap{position:absolute;left:70px;right:70px;top:235px;height:190px;display:flex;align-items:center;justify-content:center;text-align:center;font-size:72px}
+.cap em{font-style:normal;color:var(--orod)}
+#ph{position:absolute;left:140px;top:450px;width:800px;height:1170px;border-radius:64px;background:var(--rosa);border:10px solid var(--ink);overflow:hidden;box-shadow:0 40px 90px #3b164155}
+#hd{position:absolute;inset:0 0 auto;height:300px;background:var(--lila);border-bottom:3px solid var(--oro);padding:26px 40px}
+#hd .al{font-size:56px;color:var(--orod)}#hd h1{font-size:62px;margin-top:2px}#hd p{font-size:25px;color:var(--soft);margin-top:4px}
+#hd svg{position:absolute;left:40px;bottom:14px;width:700px;overflow:visible}
+svg path{stroke-linecap:round;stroke-linejoin:round}
+.v{position:absolute;left:0;top:300px;width:780px;height:850px;padding:22px 28px}
+.card{background:#fff;border:3px solid var(--oroc);border-radius:36px;padding:22px 28px}
+.card h2{font-size:42px}
+.li{display:flex;gap:20px;align-items:center;height:94px;border-top:2px solid #f0dfe0;position:relative}.li:first-of-type{border-top:0}
+.ck{width:48px;height:48px;border-radius:50%;border:4px solid var(--oro);flex:none;display:grid;place-items:center;overflow:hidden}
+.ck svg{width:30px}.li b{font-weight:600;font-size:31px;display:inline-block;position:relative}.li b i{position:absolute;left:0;top:54%;height:3px;background:var(--ink)}
+.li small{display:block;font-size:23px;color:var(--soft)}.dot{display:inline-block;width:15px;height:15px;border-radius:50%;margin-right:9px}
+.chips{display:flex;flex-wrap:wrap;gap:12px;margin:16px 0}.chips span{border:3px solid var(--oro);border-radius:99px;padding:9px 23px;font-size:26px;font-weight:600}
+.ag{display:flex;gap:18px;margin-top:10px}.ag svg{width:58px}
+#wheel{display:block;width:510px;margin:-4px auto 0;overflow:visible}#wheel text{font:600 18px Montserrat;fill:var(--ink);text-anchor:middle}
+#paso{display:flex;gap:12px;margin-top:14px}#inp{flex:1;border:3px solid var(--oroc);border-radius:24px;padding:14px 20px;font-size:26px;height:70px;white-space:nowrap}
+#btn{background:var(--ink);color:#fff;border-radius:99px;font-weight:600;font-size:25px;height:70px;padding:0 26px;display:grid;place-items:center;white-space:nowrap}
+#tap{position:absolute;width:90px;height:90px;margin:-45px;border-radius:50%;background:#c2806f66;border:4px solid #fff;box-shadow:0 0 0 3px #c2806f88}
+#btnf{display:inline-block;background:linear-gradient(135deg,#E5B9A6,#C2806F);color:var(--ink);border-radius:99px;padding:26px 54px;font-weight:700;font-size:42px}
+</style></head><body><div id="st">
+<div id="app" class="full"><div id="caps"></div>
+ <div id="ph"><div class="v" id="vR"><svg id="wheel" viewBox="0 0 400 400"></svg>
+   <div class="card" id="car" style="margin-top:14px;padding:18px 26px"><h2 style="font-size:38px">Disfrutar pide un poco de cariño</h2><p style="font-size:25px;color:var(--soft);margin-top:4px">¿Hace cuánto no vas al cine?</p><div id="paso"><div id="inp"></div><div id="btn">Llevar a mi agenda</div></div></div></div>
+  <div class="v" id="vD"><div class="card"><h2>Mis tres prioridades</h2><div id="tk" style="margin-top:6px"></div></div>
+   <div class="card" style="margin-top:20px"><h2>Me cuido yo</h2><div class="chips" id="chips"></div><b id="aT" style="font-weight:600;font-size:27px"></b><div class="ag" id="ag"></div></div></div>
+  <div id="hd"><div class="al">Buenos días, Jahzeel</div><h1 id="ti"></h1><p id="re"></p>
+   <svg viewBox="0 0 600 70"><path d="M3 40H90l10-10 10 10h22l8 9 12-44 13 60 9-25h38l12-12 12 12H330l8 9 12-44 13 60 9-25h38l12-12 12 12H556" fill="none" stroke="#cdb6e0" stroke-width="2.5"/><path id="pu" pathLength="100" stroke-dasharray="100 200" d="M3 40H90l10-10 10 10h22l8 9 12-44 13 60 9-25h38l12-12 12 12H330l8 9 12-44 13 60 9-25h38l12-12 12 12H556" fill="none" stroke="#C2806F" stroke-width="5"/><path id="co" d="M576 55C560 43 556 36 556 30c0-11 15-14 20-3 5-11 20-8 20 3 0 6-4 13-20 25Z" stroke="#C2806F" stroke-width="2.5"/></svg></div>
+  <div id="tap"></div></div><div id="fx"></div></div>
+<div id="hook" class="full dark"><h1 id="k1" style="top:530px;font-size:118px">Cuido corazones<br>todo el día.</h1>
+ <svg id="kl" style="top:860px;width:1080px" viewBox="0 0 1080 220"><path id="kp" pathLength="100" stroke-dasharray="100 200" fill="none" stroke="#E5B9A6" stroke-width="7" d="M-10 120H330l24-24 24 24h50l18 20 30-110 32 165 22-75h70l26-28 26 28H1090"/></svg>
+ <div id="k2" class="al" style="top:1110px;font-size:230px;color:#E5B9A6">¿Y el mío?</div></div>
+<div id="fin" class="full dark"><svg id="fh" style="top:300px;left:440px;width:200px" viewBox="550 10 52 50"><path d="M576 55C560 43 556 36 556 30c0-11 15-14 20-3 5-11 20-8 20 3 0 6-4 13-20 25Z" fill="#C2806F"/></svg>
+ <div id="f1" class="al" style="top:545px;font-size:150px;color:#E5B9A6">Y tú…</div>
+ <h1 id="f2" style="top:715px;font-size:112px">¿qué harás hoy<br>por tu corazón?</h1>
+ <div id="f3" style="top:1040px"><span id="btnf">Escríbeme tu prioridad n.º 1</span></div>
+ <div id="f4" style="top:1250px"><div class="s" style="font-size:56px">Dra. Jahzeel Valero</div><div style="font-size:33px;color:#E5B9A6;margin-top:10px;font-weight:600">Cardióloga · Sin miedo y con ciencia</div></div></div>
+</div><script>
+const $=i=>document.getElementById(i),cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),p=(t,a,d)=>cl((t-a)/d);
+const o=x=>1-(1-x)**3,io=x=>x<.5?4*x**3:1-(-2*x+2)**3/2,bk=x=>x<=0?0:x>=1?1:1+2.2*(x-1)**3+1.2*(x-1)**2;
+const beat=(t,a)=>{const x=t-a;return x<0||x>.9?0:Math.exp(-((x-.12)**2)/.004)+.6*Math.exp(-((x-.38)**2)/.004)};
+const RU=[['Familia','#C2806F',8],['Pareja','#C2517F',8],['Salud','#8A63C0',7],['Consulta','#3B1641',9],['Mi marca','#E08FB0',8],['Aprender','#B99AD8',8],['Disfrutar','#E5B9A6',4],['Finanzas','#7A3B78',7]];
+const pt=(R,a)=>{a=(a-90)*Math.PI/180;return(200+R*Math.cos(a)).toFixed(1)+' '+(200+R*Math.sin(a)).toFixed(1)},sec=(R,i)=>`M200 200L${pt(R,i*45)}A${R} ${R} 0 0 1 ${pt(R,i*45+45)}Z`;
+$('wheel').innerHTML=RU.map((a,i)=>`<path d="${sec(160,i)}" fill="${a[1]}" opacity=".13"/>`).join('')+RU.map((a,i)=>`<path id="s${i}" fill="${a[1]}"/>`).join('')+[2,4,6,8,10].map(n=>`<circle cx="200" cy="200" r="${n*16}" fill="none" stroke="${n>9?'#C2806F':'#fff'}" stroke-width="${n>9?2.5:1}"/>`).join('')+RU.map((a,i)=>`<path d="M200 200L${pt(160,i*45)}" stroke="#fff" stroke-width="2.5"/>`).join('')+`<path id="hi" d="${sec(160,6)}" fill="none" stroke="#96534A" stroke-width="5"/>`+RU.map((a,i)=>{const b=i>1&&i<6,r=b?184:171;return`<path id="arc${i}" fill="none" d="M${pt(r,i*45+(b?45:0))}A${r} ${r} 0 0 ${b?0:1} ${pt(r,i*45+(b?0:45))}"/><text><textPath href="#arc${i}" startOffset="50%">${a[0]}</textPath></text>`}).join('')+'<circle cx="200" cy="200" r="15" fill="#fff" stroke="#C2806F" stroke-width="2"/><path d="M200 208c-8-6-9-9-9-11 0-5 7-6 9-1 2-5 9-4 9 1 0 2-1 5-9 11Z" fill="#C2806F"/>';
+const TK=[['Consulta de la mañana','Consulta · 8:00 a. m.','#3B1641',11.9],['Grabar mi reel','Contenido · 2:00 p. m.','#C2517F',12.8],['Ir al cine con los míos','Para mí · 7:00 p. m.','#E0A100',17.3]];
+$('tk').innerHTML=TK.map((a,i)=>`<div class="li" id="t${i}"><div class="ck" id="c${i}"><svg viewBox="0 0 24 24"><path id="m${i}" pathLength="10" stroke-dasharray="10 20" d="M4 13l5 5L20 6" fill="none" stroke="#fff" stroke-width="4"/></svg></div><div><b>${a[0]}<i id="l${i}"></i></b><small><span class="dot" style="background:${a[2]}"></span>${a[1]}</small></div></div>`).join('');
+const CH=[['Caminar 30 minutos',14.1],['Leer un rato',14.5],['Dormir 7 horas',14.9],['Tiempo en familia',15.3]];
+$('chips').innerHTML=CH.map((a,i)=>`<span id="h${i}">${a[0]}</span>`).join('');
+$('ag').innerHTML=[...Array(8)].map((_,i)=>`<svg viewBox="0 0 26 34"><clipPath id="q${i}"><path d="M4.5 4h17l-2.6 26H7Z"/></clipPath><rect id="w${i}" x="0" width="26" height="30" fill="#B99AD8" clip-path="url(#q${i})"/><path d="M3 3h20l-3 28H6Z" fill="none" stroke="#C2806F" stroke-width="2"/></svg>`).join('');
+const CP=[[4.1,7.1,'Cada mes miro cómo<br>está <em>mi vida entera</em>'],[7.1,11,'¿Un área pide cariño?<br><em>Va a mi agenda</em>'],[11,13.7,'Solo <em>tres prioridades</em><br>al día'],[13.7,16.8,'Y en la lista<br><em>también estoy yo</em>'],[16.8,20,'Disfrutar<br><em>también es cuidarme</em>']];
+$('caps').innerHTML=CP.map((c,i)=>`<div class="cap s" id="cp${i}"><div>${c[2]}</div></div>`).join('');
+$('fx').innerHTML=[...Array(14)].map((_,i)=>`<svg id="x${i}" style="position:absolute;width:${34+i%4*12}px" viewBox="550 10 52 50"><path d="M576 55C560 43 556 36 556 30c0-11 15-14 20-3 5-11 20-8 20 3 0 6-4 13-20 25Z" fill="${['#C2806F','#C2517F','#B99AD8'][i%3]}"/></svg>`).join('');
+const TAPS=[[9.85,625,990],[11.9,80,442],[12.8,80,538],[17.3,80,633]];
+window.DUR=25;
+window.render=t=>{
+ // gancho
+ const k=$('hook'),kx=io(p(t,3.4,.8));k.style.visibility=kx<1?'visible':'hidden';k.style.clipPath=`circle(${(1-kx)*1350}px at 540px 1000px)`;
+ $('k1').style.transform=`translateY(${(1-o(p(t,-.15,.6)))*50}px) scale(${1+t*.008})`;
+ $('kp').style.strokeDashoffset=100-io(p(t,.2,1.6))*100;$('k2').style.opacity=p(t,1.5,.25);$('k2').style.transform=`scale(${.7+.3*bk(p(t,1.5,.5))+.05*beat(t,2.2)})`;
+ // textos
+ CP.forEach((c,i)=>{const e=$('cp'+i),a=p(t,c[0],.35),b=i<4?p(t,c[1]-.2,.2):0;e.style.opacity=a*(1-b);e.style.transform=`translateY(${(1-o(a))*36-b*24}px)`});
+ // teléfono
+ $('ph').style.transform=`translateY(${(1-o(p(t,3.5,.9)))*260}px) scale(${1+.018*(beat(t,18)+beat(t,19))})`;
+ const s=io(p(t,10.15,.7));$('vR').style.transform=`translateX(${-s*800}px)`;$('vD').style.transform=`translateX(${(1-s)*800}px)`;
+ $('ti').textContent=s<.5?'La rueda de mi vida':'Lunes 4 de enero';
+ const ar=RU.filter((_,i)=>t>4.6+i*.2).length,n=TK.filter(a=>t>=a[3]).length;
+ $('re').textContent=s<.5?(ar<8?`${ar} de 8 áreas valoradas`:'Tu rueda está completa'):n<3?`${n} de 3 actividades completadas`:'Todo completado';
+ let pr=s<.5?RU.reduce((q,_,i)=>q+o(p(t,4.6+i*.2,.4)),0)/8*(1-s*2):TK.reduce((q,a)=>q+io(p(t,a[3]+.05,.7)),0)/3;
+ $('pu').style.strokeDashoffset=100-pr*100;$('pu').style.opacity=pr>.003?1:0;
+ const lleno=s<.5?p(t,6.4,.3)*(1-s*2):p(t,17.95,.3);$('co').style.fill=`rgba(194,128,111,${lleno})`;$('co').style.transformOrigin='576px 36px';$('co').style.transform=`scale(${1+.5*(beat(t,18)+beat(t,19))+.2*beat(t,6.4)})`;
+ // rueda
+ RU.forEach((a,i)=>$('s'+i).setAttribute('d',sec(Math.max(.1,a[2]*16*bk(p(t,4.6+i*.2,.5))),i)));
+ $('hi').style.opacity=t>7.1?.55+.45*Math.cos((t-7.1)*5):0;
+ const c=p(t,7.2,.5);$('car').style.opacity=c;$('car').style.transform=`translateY(${(1-bk(c))*80}px)`;
+ const w='Ir al cine con los míos',m=Math.floor(w.length*p(t,8.1,1.3));$('inp').innerHTML=w.slice(0,m)+(t>7.8&&t<9.7&&Math.floor(t*3)%2?'|':'')||'&nbsp;';
+ $('inp').style.fontSize='25px';$('btn').style.transform=`scale(${1-.08*Math.exp(-((t-9.85)**2)/.008)})`;
+ // prioridades
+ TK.forEach((a,i)=>{const d=p(t,a[3],.25);$('c'+i).style.background=`rgba(194,128,111,${d})`;$('c'+i).style.transform=`scale(${1+.35*Math.sin(Math.PI*p(t,a[3],.4))})`;$('m'+i).style.strokeDashoffset=10-10*o(p(t,a[3]+.05,.3));$('m'+i).style.opacity=d;$('l'+i).style.width=o(p(t,a[3]+.15,.4))*100+'%'});
+ const q=p(t,10.8,.6);$('t2').style.opacity=q;$('t2').style.transform=`translateX(${(1-bk(q))*140}px)`;$('t2').style.background=`rgba(233,221,245,${q*(1-p(t,11.5,.6))})`;
+ CH.forEach((a,i)=>{const d=p(t,a[1],.2),e=$('h'+i);e.style.background=`rgba(59,22,65,${d})`;e.style.color=d>.5?'#fff':'';e.style.borderColor=d>.5?'#3B1641':'';e.style.transform=`scale(${1+.09*Math.sin(Math.PI*p(t,a[1],.35))})`});
+ let g=0;for(let i=0;i<8;i++){const d=o(p(t,15.5+i*.12,.35));g+=t>=15.5+i*.12+.1;$('w'+i).setAttribute('y',32-29*d)}$('aT').textContent=`Agua: ${g} de 8 vasos`;
+ // toque
+ const T=$('tap'),z=TAPS.find(a=>t>a[0]-.5&&t<a[0]+.35);T.style.opacity=0;if(z){const a=o(p(t,z[0]-.5,.4)),b=p(t,z[0],.35);T.style.opacity=a*(1-b);T.style.left=z[1]+'px';T.style.top=z[2]+(1-a)*90+'px';T.style.transform=`scale(${1-.25*Math.exp(-((t-z[0])**2)/.004)+b*.7})`}
+ // corazones
+ for(let i=0;i<14;i++){const e=$('x'+i),a=p(t,18+i*.05,1.9),an=-Math.PI*(.12+.76*((i*5)%14)/13);e.style.opacity=a>0?Math.min(1,a*8)*(1-a**2):0;e.style.left=835+Math.cos(an)*o(a)*(260+i%3*110)-25+'px';e.style.top=680+Math.sin(an)*o(a)*(300+i%4*90)+a*a*180+'px';e.style.transform=`rotate(${(i%5-2)*12}deg)`}
+ // cierre
+ const f=io(p(t,19.9,.8));$('fin').style.visibility=f>0?'visible':'hidden';$('fin').style.clipPath=`circle(${f*1650}px at 835px 700px)`;
+ $('fh').style.transform=`scale(${bk(p(t,20.3,.5))*(1+.16*(beat(t,21)+beat(t,22.1)+beat(t,23.2)+beat(t,24.2)))})`;
+ [['f1',20.5],['f2',20.8],['f3',21.5],['f4',22]].forEach(([i,a])=>{const x=p(t,a,.5);$(i).style.opacity=x;$(i).style.transform=`translateY(${(1-o(x))*50}px)`});
+};
+render(0);if(!/render/.test(location.search)){const t0=performance.now();(function l(){render((performance.now()-t0)/1000%DUR);requestAnimationFrame(l)})()}
+</script></body></html>
