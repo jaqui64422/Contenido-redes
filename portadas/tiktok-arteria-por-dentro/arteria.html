@@ -1,0 +1,23 @@
+<!doctype html><meta charset=utf-8><style>*{margin:0}body{background:#2c0d2f}canvas{display:block}</style><body><script src="three.min.js"></script><script>
+const W=1080,H=1300,T=THREE;T.ColorManagement.enabled=true;let sd=7;const R=()=>(sd=(sd*16807)%2147483647)/2147483647;
+const r=new T.WebGLRenderer({antialias:true,preserveDrawingBuffer:true});r.setSize(W,H);r.outputEncoding=T.sRGBEncoding;r.toneMapping=T.ACESFilmicToneMapping;r.toneMappingExposure=1.0;document.body.append(r.domElement);
+const s=new T.Scene();s.background=new T.Color(0x35103a);s.fog=new T.Fog(0x4a0f2c,9,26);
+const c=new T.PerspectiveCamera(42,W/H,.1,100);c.position.set(-1.7,1.2,11.6);c.lookAt(0,-1.0,0);
+s.add(new T.HemisphereLight(0xffe6dc,0x5a1c4a,.75));
+let l=new T.DirectionalLight(0xfff1e8,1.7);l.position.set(-4,6,9);s.add(l);l=new T.PointLight(0xff9a7a,1.6,18);l.position.set(0,.5,-3);s.add(l);l=new T.DirectionalLight(0xe08fd0,.8);l.position.set(6,-2,3);s.add(l);
+// curva de la arteria
+const cv=new T.CatmullRomCurve3([[0,0,0],[0,0,-4],[.6,.3,-8],[2.4,1,-13],[5.5,2,-18]].map(p=>new T.Vector3(...p)));
+const M=(col,ro,o={})=>new T.MeshPhysicalMaterial({color:col,roughness:ro,clearcoat:.7,clearcoatRoughness:.3,side:T.DoubleSide,...o});
+const ri=2.05;
+const tube=(rad,m,bump)=>{const g=new T.TubeGeometry(cv,240,rad,160,false),p=g.attributes.position,n=g.attributes.normal;for(let i=0;i<p.count;i++){const a=(i%161)/160*Math.PI*2,u=Math.floor(i/161);const b=bump*(Math.sin(a*14+Math.sin(u*.12)*1.2)*.6+Math.sin(u*.55)*.5)*Math.min(1,u/8);p.setXYZ(i,p.getX(i)-n.getX(i)*b,p.getY(i)-n.getY(i)*b,p.getZ(i)-n.getZ(i)*b)}g.computeVertexNormals();s.add(new T.Mesh(g,m))};
+tube(ri,M(0xe0697a,.35),.05);tube(3.3,M(0x8a3a6e,.5),.05);
+// corte de la pared por capas
+const ring=(a,b,col,z,dep)=>{const sh=new T.Shape();sh.absarc(0,0,b,0,Math.PI*2,false);const h=new T.Path();h.absarc(0,0,a,0,Math.PI*2,true);sh.holes.push(h);const m=new T.Mesh(new T.ExtrudeGeometry(sh,{depth:dep,bevelEnabled:true,bevelSize:.05,bevelThickness:.06,bevelSegments:5,curveSegments:160}),M(col,.42));m.position.z=z;s.add(m)};
+ring(ri+.02,ri+.2,0xf7b9a8,-.1,.22);ring(ri+.27,ri+.95,0xc04a62,-.12,.12);ring(ri+1.02,ri+1.3,0x9c5288,-.14,.14);
+// fibras musculares
+for(let k=0;k<6;k++){const m=new T.Mesh(new T.TorusGeometry(ri+.35+k*.105,.045,14,200),M(k%2?0xd96878:0xa93a56,.4));m.position.z=.08;s.add(m)}
+// globulos rojos
+const pr=[];for(let i=0;i<=40;i++){const x=i/40;pr.push(new T.Vector2(x*.5,.5*Math.sqrt(Math.max(0,1-x*x))*(.2+2*x*x-1.12*x**4)*.62))}for(let i=39;i>=0;i--){const q=pr[i];pr.push(new T.Vector2(q.x,-q.y))}
+const g=new T.LatheGeometry(pr,56),rm=M(0xc4152a,.32,{emissive:0x3a0208});
+const put=[];let tr=0;while(put.length<74&&tr++<9000){const z=-13*Math.pow(R(),1.1)+.9,a=R()*7,q=Math.sqrt(R())*(ri-.52);const t=Math.max(0,Math.min(1,-z/19)),b=z>0?new T.Vector3():cv.getPointAt(t);const v=new T.Vector3(b.x+Math.cos(a)*q,b.y+Math.sin(a)*q,z);if(put.some(o=>o.distanceTo(v)<.8))continue;put.push(v);const m=new T.Mesh(g,rm);m.position.copy(v);m.rotation.set(R()*6,R()*6,R()*6);m.scale.setScalar(.92+R()*.2);s.add(m)}
+r.render(s,c);document.title='ok'</script>
