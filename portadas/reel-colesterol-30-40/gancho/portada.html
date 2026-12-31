@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,700;1,700&family=Cinzel:wght@600&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+<style>
+/* Zona visible en la cuadrícula del perfil (3:4): de y=240 a y=1680 */
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1920px;overflow:hidden}
+.c{position:relative;width:1080px;height:1920px;overflow:hidden;background:#F0E3F8;font-family:Poppins,sans-serif}
+.c>*{position:absolute}
+.base{left:-260px;top:1130px;width:1600px;height:1400px;border-radius:50% 50% 0 0/22% 22% 0 0;background:#4A1B4D}
+.tema{top:282px;left:0;right:0;text-align:center}
+.tema span{display:inline-block;background:#54205A;color:#F0E3F8;font-weight:700;font-size:50px;line-height:1;padding:24px 44px;border-radius:60px}
+h1{top:408px;left:0;right:0;text-align:center;font-family:'Cormorant Garamond';font-weight:700;font-size:204px;line-height:.9;letter-spacing:-.01em;color:#54205A}
+h1 em{display:block;font-size:276px;line-height:.8;color:#9450B8}
+.foto{left:70px;top:930px;width:650px;height:650px;filter:drop-shadow(0 22px 34px rgba(40,10,44,.3))}
+.pill{left:700px;top:905px;width:330px;height:330px}
+.nota{left:738px;top:1290px;width:300px;color:#F0E3F8;font-weight:600;font-size:40px;line-height:1.25}
+.nota b{display:block;font-family:'Cormorant Garamond';font-style:italic;font-weight:700;font-size:96px;line-height:1;font-variant-numeric:lining-nums;white-space:nowrap;color:#E3A998}
+.pie{top:1615px;left:0;right:0;text-align:center;font-family:Cinzel;font-weight:600;font-size:26px;letter-spacing:.3em;color:#E6CDF5}
+</style></head><body><div class="c">
+<div class="base"></div>
+<div class="tema"><span>Colesterol alto a los 35</span></div>
+<h1>¿Ya me toca<em>pastilla?</em></h1>
+<img class="foto" src="foto.png" alt="">
+<svg class="pill" viewBox="0 0 330 330"><g transform="rotate(-38 165 165)">
+ <rect x="25" y="105" width="280" height="120" rx="60" fill="#fff"/>
+ <path d="M165 105H85a60 60 0 0 0 0 120h80z" fill="#9450B8"/>
+ <rect x="25" y="105" width="280" height="120" rx="60" fill="none" stroke="#C2806F" stroke-width="6"/>
+ <path d="M165 105v120" stroke="#C2806F" stroke-width="6"/>
+ <path d="M74 130h66" stroke="#E6CDF5" stroke-width="12" stroke-linecap="round"/></g></svg>
+<div class="nota">Lo decidimos<br>juntos en <b>4 pasos</b></div>
+<div class="pie">DRA. JAHZEEL VALERO · CARDIÓLOGA</div>
+</div></body></html>
