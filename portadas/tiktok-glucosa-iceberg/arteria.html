@@ -1,0 +1,12 @@
+<!doctype html><meta charset=utf-8><style>*{margin:0;background:transparent}canvas{display:block}</style><body><script src="three.min.js"></script><script>
+const W=1080,H=1300,T=THREE;T.ColorManagement.enabled=true;let sd=23;const R=()=>(sd=(sd*16807)%2147483647)/2147483647;
+const r=new T.WebGLRenderer({antialias:true,alpha:true,preserveDrawingBuffer:true});r.setClearColor(0,0);r.setSize(W,H);r.outputEncoding=T.sRGBEncoding;r.toneMapping=T.ACESFilmicToneMapping;document.body.append(r.domElement);
+const s=new T.Scene(),c=new T.PerspectiveCamera(26,W/H,.1,60);c.position.set(0,.6,17);c.lookAt(0,0,0);
+s.add(new T.HemisphereLight(0xffffff,0x8a4fb0,.34));let l=new T.DirectionalLight(0xfff3ec,1.25);l.position.set(-7,5,2.5);s.add(l);l=new T.DirectionalLight(0xff9cc4,.5);l.position.set(5,-3,5);s.add(l);
+// perfil [altura, radio]; la linea de agua esta en y=1.15
+const pf=[[2.95,.02],[2.6,.3],[2.15,.55],[1.7,.95],[1.15,1.5],[.6,2.05],[0,2.2],[-.7,2.0],[-1.4,1.55],[-2.1,1.0],[-2.7,.45],[-3.0,.03]];
+const N=15,p=[],ix=[];pf.forEach(([y,q],j)=>{for(let i=0;i<N;i++){const a=(i+(j%2)*.5+(R()-.5)*.55)/N*Math.PI*2,k=q*(1+(R()-.5)*.44)*(.9+.06*Math.cos(a*2+1));const px=Math.cos(a)*k+.25*Math.sin(y*1.3),pz=Math.sin(a)*k*.85;p.push(px,y+(j&&j<pf.length-1?(R()-.5)*.26:0),pz)}});
+for(let j=0;j<pf.length-1;j++)for(let i=0;i<N;i++){const a=j*N+i,b=j*N+(i+1)%N,d=a+N,e=b+N;j%2?ix.push(a,b,e,a,e,d):ix.push(a,b,d,b,e,d)}
+let g=new T.BufferGeometry();g.setAttribute('position',new T.Float32BufferAttribute(p,3));g.setIndex(ix);g=g.toNonIndexed();g.computeVertexNormals();
+s.add(new T.Mesh(g,new T.MeshPhysicalMaterial({color:0xece2f8,roughness:.38,clearcoat:.6,clearcoatRoughness:.3,flatShading:true,side:T.DoubleSide})));
+r.render(s,c);document.title='ok'</script>
